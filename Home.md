@@ -415,20 +415,6 @@ Balancing with splitters is not limited to only two belts. Many in the Factorio 
 ## Splitter Filtering.
 A splitter can be set up to reserve one of its two outputs to a specific item, while all other items are directed to the other output. This is very useful for sorting out belts that have various items on them or that have their lanes get mixed up. Note that one output being full will likely block the other output too because the splitter has no internal buffer.
 
-
-
-# Chapter 10: Transport belts part 2: Underground belts and splitters.
-
-## Transport belt types and capacities.
-While a regular transport belt (yellow) can move 15 items per second, fast transport belts (red) move 30 and express transport belts (blue) move 45. An alternative to using faster belts is using multiple slower belts in parallel with splitters used to balance them.
-
-## Underground belts.
-Underground belts are items that allow you to build straight belt segments underground. The advantage of having belts go underground is that they can pass under obstacles without colliding with them and multiple underground belts on the same tile will not collide with each other either. The item that is named as the underground belt is actually a 1x1 underground belt entrance chute with its front face having a belt going into it and its back face disappearing into the ground. The chute can face any of 4 directions and it can also be flipped to become an exit chut instead, with its front face having a belt moving outside instead of inside.
-
-Underground segments are formed automatically and for free when you place an entrance chute and an exit chute in a valid configuration. For tier one (yellow) underground belts, the underground segment can be up to four tiles long before becoming invalid. The surface tiles above the underground belt segments are not interacted with, and are often used to run perpendicular belts that would otherwise collide with the belt segment that is now underground.
-
-
-
 # Chapter 11: Assembling machines and automated production.
 
 ## Assembling machines.
