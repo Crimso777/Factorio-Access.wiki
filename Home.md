@@ -341,19 +341,20 @@ Productivity modules have the most complex effects and they can only be used in 
 
 
 
-# Chapter X: Future topics and editors' corner
+# Chapter X: Future topics
 
 Note: The priority should be given to currently underfilled chapters.
 
 List of future topics:
-	- Logistics robots part 1: Personal logistics with logistics robots.
-	- Blueprints.
-	- Construction robots.
-	- Nuclear power.
-	- Logistics robots part 2: Logistics systems
-	- Personal equipment part 2
 
-Editors' checks for each entry (retroactive and future):
--Entry titles should be in sentence case and end with a full stop. Nouns should have singular names rather than plural.
--Have the dimensions and possible rotations of the machine been specified?
--Is the machine actually described? E.g. Inserters are robotic arms.
+	- Logistics robots part 1: Personal logistics with logistics robots.
+
+	- Blueprints.
+
+	- Construction robots.
+
+	- Nuclear power.
+
+	- Logistics robots part 2: Logistics systems
+
+	- Personal equipment part 2
