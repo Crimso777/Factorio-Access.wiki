@@ -1,4 +1,3 @@
-# Wiki intro
 Welcome to the Factorio Access wiki! Here we introduce the basics of Factorio, including topics like resources, research, and machines. Entries in this wiki start from the basics and then include various details. More mechanics are unlocked in the game as you go deeper through the research tree, but for now the wiki is limited to the early game. The wiki is also a work in progress so we will continue making improvement and your suggestions and feedback are welcome! Discussions about the wiki can be made on Factorio Access Discord server!
 
 While entries in the wiki can be read individually, but they have also been placed under chapters that are ordered by how soon you are expected to encounter the subject of each entry.
