@@ -1,6 +1,6 @@
 # Welcome to the wiki
 
-Welcome to the Factorio Access wiki! Here we introduce the basics of Factorio, including topics like resources, research, and machines. Entries in this wiki start from the basics and then include various details. More mechanics are unlocked in the game as you go deeper through the research tree, but for now the wiki is limited to the early game. The wiki is also a work in progress so we will continue making improvement and your suggestions and feedback are welcome! Discussions about the wiki can be made on Factorio Access Discord server!
+Welcome to the Factorio Access wiki! This page discusses what Factorio is about, how to install Factorio and add the Factorio Access mod to it, and what the Factorio Access controls are. After that the basics of Factorio are introduced, including topics like resources, research, and machines. Entries in this wiki start from the basics and then include various details. More mechanics are unlocked in the game as you go deeper through the research tree, but for now the wiki is limited to the early game. The wiki is also a work in progress so we will continue making improvement and your suggestions and feedback are welcome! Discussions about the wiki can be made on Factorio Access Discord server!
 
 While entries in the wiki can be read individually, but they have also been placed under chapters that are ordered by how soon you are expected to encounter the subject of each entry.
 
@@ -15,6 +15,25 @@ Your ultimate goal is to build yourself a new rocket so that you can leave the p
 The good news is that you are a very skilled engineer who can craft a lot of things quickly by hand, and you also know enough basic crafting recipes to get your first lab running.
 
 The first thing you will need to do is to mine some metals and start smelting them. You have some fuel burning machines available to you at the start and a steady coal supply would be useful. You will need to gather some resources and do some crafting by hand. This way you can build your first electric power system, which will support your first research labs. As you do research, you will unlock new technologies that will help you automate the production of further research, and other technologies that will unlock new mechanics.
+
+
+
+# Installing Factorio and Factorio Access
+
+To install the full version, follow the instructions for .zip install.
+
+To update to the most recent patch, follow instructions for patch install
+
+
+## zip install
+
+
+
+
+
+# Controls
+
+
 
 
 
