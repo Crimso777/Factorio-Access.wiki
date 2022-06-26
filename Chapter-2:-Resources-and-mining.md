@@ -1,43 +1,41 @@
-# Chapter 2: Resources and mining
-
-## Resources
+# Resources
 You can find several resources around you on Nauvis. First of all, you can salvage parts of your shipwreck. Then you have trees and rocks that you can chop or mine, and lakes with fish in them. Finally, there are patches of various ores.
 
-## Ores
+# Ores
 Ores can be found in large patches on the ground. Ore can be mined by hand or using a mining drill, and sometimes these patches are covered by trees. Ore patches can be directly next to one other, but their ore tiles will never mix.
 
-## Mining
+# Mining
 Ores can be mined by hand at ore patches, one piece at a time, while some ores can be collected from mining large rocks. Alternatively, ores can be mined using mining drills, which include the smaller and slower burner mining drills and the larger and faster electric mining drills. A mining drill can only be placed if its collection area contains any ores and it will keep mining ores one piece at a time until their collection area is depleted. If there are multiple types of ore patches within a mining drill's collection area, it will produce multiple ore types, which can cause problems unless the ores produced are separated using some sort of filtering.
 
-## Iron
+# Iron
 Iron ore can be smelted in furnaces to get iron plates, which are the key raw material for crafting almost anything. Smelting five iron plates yields one steel plate, and steel is needed for a lot of things too. In Factorio, you can never have enough iron.
 
-## Copper
+# Copper
 Copper ore can be smelted in furnaces to get copper plates, which are mostly turned into copper wire, used to craft power poles and various circuits.
 
-## Coal
+# Coal
 Coal can be mined and directly used as a fuel in any burner device like furnaces, boilers, and vehicles. Coal is also used for making plastic and various explosives.
 
-## Stone
+# Stone
 Stone is used to craft basic furnaces, stone bricks, and landfill. Bricks are needed to craft walls, paths, concrete, and some buildings and machines.
 
-## Uranium
+# Uranium
 Uranium is a mid-game resource used for nuclear applications, including energy and weapons. Mining uranium ore requires an electric mining drill that is being fed sulphuric acid via pipes. Chemical science must be unlocked to process uranium in centrifuges.
 
-## Oil
+# Oil
 Oil is a resource that spawns in patches as well, with each patch having a handful of oil pools. Uniquely, instead of mining drills it requires pumpjacks to extract, and pumpjacks output directly into pipes. While the pumpjacks lose yield over time, they never completely run out.
 
 Oil spawns far away from the starting area by design and it can be transported as a fluid using pipes or trains. It can also be put in barrels to be transported in item form.
 
 Oil processing is unlocked in the mid-game and it is necessary to do chemical science and later science. Oil-derived products include lubricant, solid fuel, sulfur, and plastic.
 
-## Water
+# Water
 Lakes of water come in all shapes and sizes on Nauvis. Water can be extracted infinitely from any water tile using an offshore pump, which uniquely requires no fuel or electricity and it outputs vast amounts of water into pipes.
 
 You can’t pass through water bodies, except for shallow water, which does not appear with default settings.
 
-## Tree
+# Tree
 Trees can be found alone or in groups of varying sizes. They can easily be chopped to give you wood. There is no way to regrow them.
 
-## Rock
+# Rock
 Rocks can be found in some areas. They can be mined to give you large amounts of stone at once. Huge rocks also give you good amounts of coal, which can help a lot at the start of the game.
