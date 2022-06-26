@@ -1,1 +1,1 @@
-Welcome to the Factorio-Access wiki!
+Welcome to the Factorio Access wiki!
