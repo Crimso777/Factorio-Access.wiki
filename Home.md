@@ -1,3 +1,5 @@
+# Welcome to the wiki
+
 Welcome to the Factorio Access wiki! Here we introduce the basics of Factorio, including topics like resources, research, and machines. Entries in this wiki start from the basics and then include various details. More mechanics are unlocked in the game as you go deeper through the research tree, but for now the wiki is limited to the early game. The wiki is also a work in progress so we will continue making improvement and your suggestions and feedback are welcome! Discussions about the wiki can be made on Factorio Access Discord server!
 
 While entries in the wiki can be read individually, but they have also been placed under chapters that are ordered by how soon you are expected to encounter the subject of each entry.
@@ -5,6 +7,7 @@ While entries in the wiki can be read individually, but they have also been plac
 
 
 # Factorio intro
+
 Factorio is a game where you build your own factory piece by piece. You assume the role of an engineer whose spaceship has crashlanded onto an alien planet called Nauvis. There are various ores, trees, rocks, and lakes around you. In addition, sometimes there are dispersed communities of large alien ground insects collectively known as “biters”.
 
 Your ultimate goal is to build yourself a new rocket so that you can leave the planet. However, your engineering database does not have the technology available for building a rocket. In fact, you have hardly any technologies available to you at all! Therefore, you will first have to set up some self-sufficient research labs and unlock all the technologies you need, one by one.
