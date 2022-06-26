@@ -3,7 +3,7 @@ Welcome to the Factorio Access wiki! Here we introduce the basics of Factorio, i
 While entries in the wiki can be read individually, but they have also been placed under chapters that are ordered by how soon you are expected to encounter the subject of each entry.
 
 # Chapters
-1. [Gameplay basics](https://github.com/Crimso777/Factorio-Access/wiki/Wiki-intro#chapter-1-gameplay-basics)
+1. [Gameplay basics](https://github.com/Crimso777/Factorio-Access/wiki#chapter-1-gameplay-basics)
 2. [Resources and mining](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2:-Resources-and-mining)
 3. Basic burner devices
 4. Inserters part 1: Inserter logic and burner inserters
