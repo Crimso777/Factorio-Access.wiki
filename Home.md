@@ -1,4 +1,4 @@
-# Welcome to the wiki
+# Welcome to the wiki.
 
 Welcome to the Factorio Access wiki! This page discusses what Factorio is about, how to install Factorio and add the Factorio Access mod to it, and what the Factorio Access controls are. After that the basics of Factorio are introduced, including topics like resources, research, and machines. Entries in this wiki start from the basics and then include various details. More mechanics are unlocked in the game as you go deeper through the research tree, but for now the wiki is limited to the early game. The wiki is also a work in progress so we will continue making improvement and your suggestions and feedback are welcome! Discussions about the wiki can be made on Factorio Access Discord server!
 
@@ -6,7 +6,7 @@ While entries in the wiki can be read individually, but they have also been plac
 
 
 
-# Factorio intro
+# Factorio intro.
 
 Factorio is a game where you build your own factory piece by piece. You assume the role of an engineer whose spaceship has crashlanded onto an alien planet called Nauvis. There are various ores, trees, rocks, and lakes around you. In addition, sometimes there are dispersed communities of large alien ground insects collectively known as “biters”.
 
@@ -18,14 +18,14 @@ The first thing you will need to do is to mine some metals and start smelting th
 
 
 
-# Installing Factorio and Factorio Access
+# Installing Factorio and Factorio Access.
 
 To install the full version, follow the instructions below for the .zip file install.
 
 To update to the most recent patch, follow the instructions below for the patch install.
 
 
-## .zip file install
+## .zip file install.
 
 1. Download "Factorio Access.zip"
 2. Open the .zip file and copy its contents
@@ -36,7 +36,7 @@ To update to the most recent patch, follow the instructions below for the patch 
 
 
 
-## Patch install
+## Patch install.
 
 1. Download control.lua, data.lua, and config.ini 
 2. Navigate to your Factorio folder
@@ -48,7 +48,7 @@ To update to the most recent patch, follow the instructions below for the patch 
 8. All done!  You can now run launcher.exe in admin mode to play the game with the new patch
 
 
-# Factorio Access controls
+# Factorio Access controls.
 
 Movement:  W A S D
 
@@ -159,71 +159,71 @@ Set Quickbar #: CONTROL any number
 
 
 
-# Chapter 1: Gameplay basics
+# Chapter 1: Gameplay basics.
 
-## Items
+## Items.
 Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, process them, or use them. Engineers, chests, and machines can hold various items, each with their own inventory. In addition, items can be placed on the ground as small individual entities and some items such as machines can be deployed at full size.
 
-## Inventory
+## Inventory.
 The engineer has a fairly large inventory that can hold thousands of items. The inventory is divided into a few dozen slots, where each slot can only hold a single item type at a time. Items of the same type are stacked together into the first available slot. Once a stack is full, items of the same type will start filling a new slot. Maximum stack sizes vary per item. As notable examples, ores have a stack size of 50, and metal plates have a stack size of 100. Also, the engineer's inventory is automatically sorted by item type.
 
 Other entities in the game have inventories too. For example, chests can hold lots of different items of any type, while machines tend to have inventory slots reserved for items with special functions, like a furnace having one slot each for the ore input, smelted output, and fuel.
 
-## Machines and buildings
+## Machines and buildings.
 Machines are the entities you build to help you move and make items and various machines are needed to eventually build a rocket. Most machines can be crafted by hand and be carried in stacks just like other items. Machines can vary in size from 1x1 to 9x9 when placed, with the larger machines often being called buildings despite them not being enterable. Therefore the guide may use the terms machine and building interchangeably.
 
 Most machines require energy to work, either in the form of burner fuels or in the form of electricity.
 
 At the start of the game, the machine recipes available to you include several burner devices, as well as transport belts, labs, and also the machines used for setting up steam power.
 
-## Technology and Progression
+## Technology and progression.
 The first few hours of Factorio are about getting your bearings and then setting up your first electricity production and your first science labs. After that, the big picture of your progress is best represented by how far you have advanced through the technology tree, which has several partially-interconnected branches that eventually lead up to unlocking the rocket silo that builds space rockets. Therefore, progress in Factorio is dependent on doing research, and doing research is dependent on keeping your labs supplied with electricity and research equipment. The research equipment is in the form of science packs, which are experiment kits that are crafted using various items. Since subsequent technologies require greater and greater numbers of science packs to research, the engineer needs to build up a a collection of support buildings, which tends to evolve into a large automated factory. 
 
 As research continues, almost every new technology unlocked introduces new items or systems that tend to be required for the production of more advanced science packs. Therefore at heart of Factorio's progression is the engineer alternating between the phase of unlocking new systems and playing around with them, and the phase of using the newest systems to research and unlock the next systems. Meanwhile, the engineer's overall technology level can be referenced using which science pack is currently required by the labs. There are five main science pack types that are unlocked mostly in order, while the military science packs emerges early on in the game as an optional parallel path to follow. As for pinpointing where you are along the tech tree, while there is limited consensus about this, the early game of Factorio is often said to cover progress from the start up until when you begin oil processing. Similarly, the late game is said to begin when you have started the production of all five main science packs and the construction of the space rocket (which is a separate, final task) looms on the horizon.
 
 
-# Chapter 2: Resources and mining
+# Chapter 2: Resources and mining.
 
-## Resources
+## Resources.
 You can find several resources around you on Nauvis. First of all, you can salvage parts of your shipwreck. Then you have trees and rocks that you can chop or mine, and lakes with fish in them. Finally, there are patches of various ores.
 
-## Ores
+## Ores.
 Ores can be found in large patches on the ground. Ore can be mined by hand or using a mining drill, and sometimes these patches are covered by trees. Ore patches can be directly next to one other, but their ore tiles will never mix.
 
-## Mining
+## Mining.
 Ores can be mined by hand at ore patches, one piece at a time, while some ores can be collected from mining large rocks. Alternatively, ores can be mined using mining drills, which include the smaller and slower burner mining drills and the larger and faster electric mining drills. A mining drill can only be placed if its collection area contains any ores and it will keep mining ores one piece at a time until their collection area is depleted. If there are multiple types of ore patches within a mining drill's collection area, it will produce multiple ore types, which can cause problems unless the ores produced are separated using some sort of filtering.
 
-## Iron
+## Iron.
 Iron ore can be smelted in furnaces to get iron plates, which are the key raw material for crafting almost anything. Smelting five iron plates yields one steel plate, and steel is needed for a lot of things too. In Factorio, you can never have enough iron.
 
-## Copper
+## Copper.
 Copper ore can be smelted in furnaces to get copper plates, which are mostly turned into copper wire, used to craft power poles and various circuits.
 
-## Coal
+## Coal.
 Coal can be mined and directly used as a fuel in any burner device like furnaces, boilers, and vehicles. Coal is also used for making plastic and various explosives.
 
-## Stone
+## Stone.
 Stone is used to craft basic furnaces, stone bricks, and landfill. Bricks are needed to craft walls, paths, concrete, and some buildings and machines.
 
-## Uranium
+## Uranium.
 Uranium is a mid-game resource used for nuclear applications, including energy and weapons. Mining uranium ore requires an electric mining drill that is being fed sulphuric acid via pipes. Chemical science must be unlocked to process uranium in centrifuges.
 
-## Oil
+## Oil.
 Oil is a resource that spawns in patches as well, with each patch having a handful of oil pools. Uniquely, instead of mining drills it requires pumpjacks to extract, and pumpjacks output directly into pipes. While the pumpjacks lose yield over time, they never completely run out.
 
 Oil spawns far away from the starting area by design and it can be transported as a fluid using pipes or trains. It can also be put in barrels to be transported in item form.
 
 Oil processing is unlocked in the mid-game and it is necessary to do chemical science and later science. Oil-derived products include lubricant, solid fuel, sulfur, and plastic.
 
-## Water
+## Water.
 Lakes of water come in all shapes and sizes on Nauvis. Water can be extracted infinitely from any water tile using an offshore pump, which uniquely requires no fuel or electricity and it outputs vast amounts of water into pipes.
 
 You can’t pass through water bodies, except for shallow water, which does not appear with default settings.
 
-## Tree
+## Tree.
 Trees can be found alone or in groups of varying sizes. They can easily be chopped to give you wood. There is no way to regrow them.
 
-## Rock
+## Rock.
 Rocks can be found in some areas. They can be mined to give you large amounts of stone at once. Huge rocks also give you good amounts of coal, which can help a lot at the start of the game.
 
 
@@ -428,10 +428,10 @@ Editor's note: This entry is yet to be written. It is meant to focus on tips on 
 
 
 # Chapter 12: Cars and Trains.
-## Burner vehicles .
+## Burner vehicles.
 Burner vehicles in Factorio include cars, trains, and tanks. They are powered by burner fuels, which get consumed when the vehicle is accelerating. More processed fuels offer bonuses to the acceleration and top speed of burner vehicles. Picking up the vehicles deletes partially consumed fuels.
  
-## Car
+## Car.
 A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer. It has a machine gun on its roof that has a 50% higher rate of fire and two tiles longer range when compared to a handheld submachine gun. The car's trunk has 80 inventory slots of storage and inserters can interact with a car as with a chest. It can also be moved on top of transport belts.
  
 Colliding with objects is a common concern with cars, whether accidental or intentional. Both the car and the object collided with may take damage. The damage is dependent on the speed of the car and the health of the target; small biters and trees can be safely rammed but colliding with big biters can easily destroy the vehicle and its contents. If the car is destroyed, its inventory is destroyed with it, though the player gets ejected and not killed.
@@ -467,19 +467,19 @@ A fluid wagon is a vehicle with no engine that has three large cylindrical fluid
 
 Fluid wagons can be loaded using pumps that are facing them and unloaded using pumps that are facing away from them although they are very sensitive to alignment and activating the pump requires for the train to be either in manual mode or parked at a station in automatic mode.
 
-## Train scheduling
+## Train scheduling.
 This entry is yet to be written.
 
 
 
 
 
-# Chapter 13: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels.
+# Chapter 13 in progress: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels.
 This chapter is yet to be written.
 
 
 
-# Chapter 14: Oil processing part 1: Transporting oil, basic oil processing, and early oil products.
+# Chapter 14 in progress: Oil processing part 1: Transporting oil, basic oil processing, and early oil products.
 
 ## Oil processing basics.
 Oil processing begins at oil refineries. Basic oil processing is the first available recipe, and it turns oil into petroleum gas. Petroleum gas is moved through pipes to chemical plants. In there, petroleum gas is turned into either solid fuel, sulfur, or plastic bars. These products have various uses, but sulfur and plastic bars are needed for chemical science packs.
@@ -491,12 +491,12 @@ Chemical plants and 3x3 buildings that work just like assembling machines but th
 
 
 
-# Chapter 15: Electricity part 2: Solar power, accumulators, and substations.
+# Chapter 15 in progress: Electricity part 2: Solar power, accumulators, and substations.
 This chapter is yet to be written.
 
 
 
-# Chapter 16: Personal equipment part 1: Basics and early equipment.
+# Chapter 16 in progress: Personal equipment part 1: Basics and early equipment.
 This chapter is yet to be written.
 
 
@@ -517,7 +517,7 @@ Productivity modules have the most complex effects and they can only be used in 
 
 
 
-# Chapter X: Future topics
+# Chapter X: Future topics.
 
 Note: The priority should be given to currently underfilled chapters.
 
