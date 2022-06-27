@@ -1,3 +1,7 @@
+# [Go to the previous page called "Chapter 9: Inserters part 2: Electric inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-9%3A-Inserters-part-2%3A-Electric-inserters)
+
+
+
 # Transport belt types and capacities
 While a regular transport belt (yellow) can move 15 items per second, fast transport belts (red) move 30 and express transport belts (blue) move 45. An alternative to using faster belts is using multiple slower belts in parallel with splitters used to balance them.
 
@@ -25,3 +29,7 @@ Balancing with splitters is not limited to only two belts. Many in the Factorio 
 
 # Splitter Filtering
 A splitter can be set up to reserve one of its two outputs to a specific item, while all other items are directed to the other output. This is very useful for sorting out belts that have various items on them or that have their lanes get mixed up. Note that one output being full will likely block the other output too because the splitter has no internal buffer.
+
+
+
+# [Go to the next page called "Chapter 11: Assembling machines and automated production"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11%3A-Assembling-machines-and-automated-production)
