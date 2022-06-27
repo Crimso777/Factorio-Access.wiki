@@ -1,4 +1,4 @@
-# [Go to the previous page called "Chapter 6: Fluid handling part 1: Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6%3A-Fluid-handling-part-1%3A-Fluid-behavior-and-pipes)
+# [Previous page: "Chapter 6: Fluid handling part 1: Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6%3A-Fluid-handling-part-1%3A-Fluid-behavior-and-pipes)
 
 
 
@@ -20,4 +20,4 @@ A boiler is a 3x2 burner device that can be fed water from its left and right si
 
 
 
-# [Go to the next page called "Chapter 8: Technology tree, labs, and science packs"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8%3A-Technology-tree%2C-labs%2C-and-science-packs)
+# [Next page: "Chapter 8: Technology tree, labs, and science packs"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8%3A-Technology-tree%2C-labs%2C-and-science-packs)
