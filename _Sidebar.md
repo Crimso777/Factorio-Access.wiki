@@ -14,9 +14,9 @@
 
 [[Chapter 4: Inserters part 1: Inserter logic and burner inserters]]
 
-[[Chapter 5: Transport belts part 1 - Segments, lanes, and other basics]]
+[[Chapter 5: Transport belts part 1: Segments, lanes, and other basics]]
 
-[[Chapter 6: Fluid handling part 1 - fluid behavior and pipes]]
+[[Chapter 6: Fluid handling part 1: Fluid behavior and pipes]]
 
 [[Chapter 7: Electricity part 1 - basics, power distribution, and steam power]]
 
