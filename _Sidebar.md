@@ -1,3 +1,5 @@
+# Table of contents
+
 [[Home]]
 
 [[Installing Factorio and Factorio Access]]
