@@ -295,7 +295,8 @@ Regular pipe units are 1x1 and are placed on the surface. They automatically con
 ## Pipe to ground / underground pipe
 Pipe to ground units are 1x1 and are also placed on the surface. They have fronts, which are the only faces where other pipes can connect, and they have backs which disappear into the ground. These pipes to ground allow you to build underground pipe segments. The underground segments must be straight and they are defined when the back faces of two pipes to ground are facing each other. Underground pipe segments are built for free and can be up to 10 tiles long and they can overlap with each other without mixing fluids. The engineer is able to walk and place other things over underground pipe segments.
 
-
+## Offshore pump
+These unique pumps require no fuel or electricity to operate. Its size is 2x2 and it can only be placed next to water tiles. It has pipes that disappear into the water and it outputs 1200 units of water out of its side that faces away from the waterfront, through a pipe interface that connects to only one of the two tiles on that face.
 
 # Chapter 7: Electricity part 1 - basics, power distribution, and steam power
 
