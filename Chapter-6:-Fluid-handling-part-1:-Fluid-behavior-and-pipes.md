@@ -1,3 +1,7 @@
+# [Go to the previous page called "Chapter 5: Transport belts part 1: Segments, lanes, and other basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-5%3A-Transport-belts-part-1%3A-Segments%2C-lanes%2C-and-other-basics)
+
+
+
 # Fluid
 Factorio has various fluids, such as water, oil, and sulfuric acid. Each fluid type has a precise temperature that does not change by itself over time for the sake of simplicity. Fluids can be held and transported mainly using pipes. Later in the game, other fluid handling options are unlocked, such as large storage tanks, steel barrels or fluid wagons on trains.
 
@@ -14,3 +18,7 @@ Pipe to ground units are 1x1 and are also placed on the surface. They have front
 
 # Offshore pump
 These unique pumps require no fuel or electricity to operate. Its size is 2x2 and it can only be placed next to water tiles. It has pipes that disappear into the water and it outputs 1200 units of water out of its side that faces away from the waterfront, through a pipe interface that connects to only one of the two tiles on that face.
+
+
+
+# [Go to the next page called "Chapter 7: Electricity part 1: Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7%3A-Electricity-part-1%3A-Basics%2C-power-distribution%2C-and-steam-power)
