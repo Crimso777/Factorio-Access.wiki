@@ -1,12 +1,12 @@
-# Welcome to the wiki.
+# Welcome to the wiki
 
-Welcome to the Factorio Access wiki! This page discusses what Factorio is about, how to install Factorio and add the Factorio Access mod to it, and what the Factorio Access controls are. After that the basics of Factorio are introduced, including topics like resources, research, and machines. Entries in this wiki start from the basics and then include various details. More mechanics are unlocked in the game as you go deeper through the research tree, but for now the wiki is limited to the early game. The wiki is also a work in progress so we will continue making improvement and your suggestions and feedback are welcome! Discussions about the wiki can be made on Factorio Access Discord server!
+Welcome to the Factorio Access wiki! This page discusses what Factorio is about, how to install Factorio and add the Factorio Access mod to it, and what the Factorio Access controls are. After that the basics of Factorio are introduced, including topics like resources, research, and machines. Entries in this wiki start from the basics and then include various details. More mechanics are unlocked in the game as you go deeper through the research tree, but for now the wiki is limited to the early game. The wiki is also a work in progress, so we will continue making improvements to it, and your suggestions and feedback are very welcome in the Factorio Access Discord server.
 
-While entries in the wiki can be read individually, but they have also been placed under chapters that are ordered by how soon you are expected to encounter the subject of each entry.
+While the chapters in this wiki can be read individually, they have also been ordered by how soon you are expected to encounter each of them in the game, so it is generally recommended to read the chapters in order.
 
 
 
-# Factorio intro.
+# Factorio intro
 
 Factorio is a game where you build your own factory piece by piece. You assume the role of an engineer whose spaceship has crashlanded onto an alien planet called Nauvis. There are various ores, trees, rocks, and lakes around you. In addition, sometimes there are dispersed communities of large alien ground insects collectively known as “biters”.
 
@@ -18,14 +18,14 @@ The first thing you will need to do is to mine some metals and start smelting th
 
 
 
-# Installing Factorio and Factorio Access.
+# Installing Factorio and Factorio Access
 
 To install the full version, follow the instructions below for the .zip file install.
 
 To update to the most recent patch, follow the instructions below for the patch install.
 
 
-## .zip file install.
+## .zip file install
 
 1. Download "Factorio Access.zip"
 2. Open the .zip file and copy its contents
@@ -36,7 +36,7 @@ To update to the most recent patch, follow the instructions below for the patch 
 
 
 
-## Patch install.
+## Patch install
 
 1. Download control.lua, data.lua, and config.ini 
 2. Navigate to your Factorio folder
@@ -45,7 +45,7 @@ To update to the most recent patch, follow the instructions below for the patch 
 5. Navigate back to your factorio folder
 6. Go to the /config folder
 7. Paste config.ini into this folder
-8. All done!  You can now run launcher.exe in admin mode to play the game with the new patch
+8. All done! You can now run launcher.exe in admin mode to play the game with the new patch
 
 
 # Factorio Access controls.
