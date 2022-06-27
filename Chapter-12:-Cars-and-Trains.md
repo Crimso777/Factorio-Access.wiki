@@ -1,4 +1,4 @@
-# [Go to the previous page called "Chapter 11: Assembling machines and automated production"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11%3A-Assembling-machines-and-automated-production)
+# [Previous page: "Chapter 11: Assembling machines and automated production"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11%3A-Assembling-machines-and-automated-production)
 
 
 
@@ -46,4 +46,4 @@ This entry is yet to be written.
 
 
 
-# [Go to the next page called "Chapter 13 in progress: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13-in-progress%3A-Fluid-handling-part-2%3A-Storage-tanks%2C-pumps%2C-fluid-wagons%2C-and-barrels)
+# [Next page: "Chapter 13 in progress: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13-in-progress%3A-Fluid-handling-part-2%3A-Storage-tanks%2C-pumps%2C-fluid-wagons%2C-and-barrels)
