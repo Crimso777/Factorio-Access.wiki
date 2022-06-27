@@ -1,4 +1,4 @@
-# [Go to the previous page called "Chapter 13 in progress: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13-in-progress%3A-Fluid-handling-part-2%3A-Storage-tanks%2C-pumps%2C-fluid-wagons%2C-and-barrels)
+# [Previous page: "Chapter 13 in progress: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13-in-progress%3A-Fluid-handling-part-2%3A-Storage-tanks%2C-pumps%2C-fluid-wagons%2C-and-barrels)
 
 
 
@@ -12,4 +12,4 @@ Chemical plants are 3x3 buildings that work just like assembling machines, but t
 
 
 
-# [Go to the next page called "Chapter 15 in progress: Electricity part 2: Solar power, accumulators, and substations"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15-in-progress%3A-Electricity-part-2%3A-Solar-power%2C-accumulators%2C-and-substations)
+# [Next page: "Chapter 15 in progress: Electricity part 2: Solar power, accumulators, and substations"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15-in-progress%3A-Electricity-part-2%3A-Solar-power%2C-accumulators%2C-and-substations)
