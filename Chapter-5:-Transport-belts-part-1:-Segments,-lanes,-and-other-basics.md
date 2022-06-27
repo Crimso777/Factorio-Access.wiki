@@ -1,3 +1,7 @@
+# [Go to the previous page called "Chapter 4: Inserters part 1: Inserter logic and burner inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-4%3A-Inserters-part-1%3A-Inserter-logic-and-burner-inserters)
+
+
+
 # Transport belt
 Transport belts are single-tile machines that can transport items automatically. They are flat conveyor belts that uniquely require no energy source and are actively running in one direction when placed. They can face any of four directions and have two parallel lanes on them. Multiple belt units placed end-to-end can form large belt segments that seamlessly connect if they are all facing the same direction. In the context of this guide, we will refer to one belt segment as one or more consecutive transport belt units that are added end-to-end in a straight line.
 
@@ -14,3 +18,7 @@ Belts can form corners and sideloading junctions by themselves. A corner is form
 A sideloading junction is formed if you have two belt segments that both pour onto the beginning of a third belt segment from opposite sides. A sideloading junction can also be formed if you have one or two belt segments that pour onto the middle of another belt segment rather than its beginning. Importantly, the items being poured at these junctions fall onto the nearest lane only. Since the contents of both lanes of the pouring belts are forced onto the same lane when sideloading, the lanes end up mixing. Items being poured wait for the items that were already on the belt before dropping. Due to this behavior, half of a belt being poured waits for its other half as two lanes get forced onto one, which effectively halves the capacity of the belt being poured.
 
 A sideloading junction is useful when you have two belts with one item type each that you want to pour onto a single belt with a lane each for the two items. If you want to merge different belts without sideloading or losing any capacity, a splitter can be used instead of a sideloading junction.
+
+
+
+# [Go to the next page called "Chapter 6: Fluid handling part 1: Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6%3A-Fluid-handling-part-1%3A-Fluid-behavior-and-pipes)
