@@ -1,3 +1,7 @@
+# [Go to the previous page called "Chapter 3: Basic burner devices"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Basic-burner-devices)
+
+
+
 # Inserter basics
 Inserters are single-tile machines that can take and place items automatically. They are essentially robotic arms with grippers and they operate by swinging back and forth. They can face four directions.  In Vanilla Factorio, almost every inserter takes from the tile in front of it and places on the tile behind it. The only exception to this is the long-handed inserter, which takes from exactly 2 tiles ahead and places on the tile exactly 2 behind it. Inserters can take from or place into any machine, as well as transport belts and chests, which makes them essential to nearly all automated systems.  Most inserters can hold only one item at a time but with technology upgrades the base capacity can reach three items. All inserters use electricity, with the exception of burner inserters.
 
@@ -8,3 +12,7 @@ Usually an inserter automatically picks up only the items that are relevant to i
 
 # Burner inserter
 Burner inserters (grey) use burner fuels to move and they can automatically refuel themselves if they pick up a burner fuel from a belt or a chest while their fuel level is low (but they cannot take fuel out of other burner devices to refuel themselves). For reference about their fuel consumption rate, one piece of coal provides enough fuel for fifty seven swing cycles. When newly placed, burner inserters begin operating with a tiny amount of free energy inside them. Meanwhile, the problem of having to constantly refuel burner inserters makes it difficult to use them at large scales unless they are moving burner fuels. An ideal place to use them is when feeding coal to boilers or refueling burner mining drills that produce coal. They are the slowest of all inserters and fuel-inefficient compared to electrical inserters.
+
+
+
+# [Go to the next page called "Chapter 5: Transport belts part 1: Segments, lanes, and other basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-5%3A-Transport-belts-part-1%3A-Segments%2C-lanes%2C-and-other-basics)
