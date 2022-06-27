@@ -1,3 +1,7 @@
+# [Go to the previous page called "Chapter 16 in progress: Personal equipment part 1: Basics and early equipment"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16-in-progress%3A-Personal-equipment-part-1%3A-Basics-and-early-equipment)
+
+
+
 # Modules basics
 Modules are devices that can be placed inside various machines to modify how they behave. Basic modules require circuits and advanced circuits to make. Higher tier modules have stronger effects and require processing units to make. There are three types of modules and the effects of multiple modules stack linearly.
 
@@ -9,3 +13,7 @@ Speed modules make machines run faster so that you can do more with fewer of the
 
 # Productivity modules
 Productivity modules have the most complex effects and they can only be used in recipes that produce items in the category of intermediate products. Their benefit is that they make machines use their input resources more productively such that occasionally the machines produces an extra output item for free. However, the drawbacks of productivity modules are that they slow down machine crafting speeds and they also increase the power consumption and they separately also increase the pollution modifier of the machine. A Tier 1 productivity module gives 4% productivity bonus, which means every 26th item produced is free. It decreases crafting speed by 5% and it increases power consumption by 40% and the pollution modifier by 5%.
+
+
+
+# [Go to the next page called "Chapter X: Future topics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-X%3A-Future-topics)
