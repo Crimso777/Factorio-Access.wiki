@@ -15,4 +15,4 @@ Items on the floor do not stack and will block your drills, but you can place a 
 
 
 
-# [Go to the next page called "Chapter 4: Inserters part 1 - Inserter logic and burner inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-4%3A-Inserters-part-1---Inserter-logic-and-burner-inserters)
+# [Go to the next page called "Chapter 4: Inserters part 1: Inserter logic and burner inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-4%3A-Inserters-part-1%3A-Inserter-logic-and-burner-inserters)
