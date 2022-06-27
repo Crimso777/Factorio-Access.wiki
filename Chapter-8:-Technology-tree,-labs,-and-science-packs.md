@@ -1,3 +1,7 @@
+# [Go to the previous page called "Chapter 7: Electricity part 1: Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7%3A-Electricity-part-1%3A-Basics%2C-power-distribution%2C-and-steam-power)
+
+
+
 # Technology and science packs
 Technologies are unlocked by doing research by consuming science packs into your labs. Technologies are ordered in a tree, where each technology offers a new recipe or bonus and possibly access to later technologies. Subsequent technologies require more time and additional types of science packs to research.
 
@@ -39,3 +43,7 @@ The military science pack (black) is unlocked early on, using automation and log
 
 # Space science pack
 The space science pack (white) is unlocked after the rocket silo, and it requires launching satellites to generate, meaning that you officially complete a freeplay game before getting into space science. Space science packs are not used to unlock any new machines but they are used for infinitely repeatable technology research.
+
+
+
+# [Go to the next page called "Chapter 9: Inserters part 2: Electric inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-9%3A-Inserters-part-2%3A-Electric-inserters)
