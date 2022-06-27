@@ -1,4 +1,6 @@
 * [[Home]]
+* [.zip file install](https://github.com/Crimso777/Factorio-Access/wiki#zip-file-install)
+* [Patch install](https://github.com/Crimso777/Factorio-Access/wiki#patch-install)
 * [[Installing Factorio and Factorio Access]]
 * [[Factorio Access controls]]
 * [[Chapter 1: Gameplay basics]]
