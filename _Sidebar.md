@@ -1,3 +1,3 @@
-* [[Factorio Access controls]]
-
+* [[Home]]
 * [[Installing Factorio and Factorio Access]]
+* [[Factorio Access controls]]
