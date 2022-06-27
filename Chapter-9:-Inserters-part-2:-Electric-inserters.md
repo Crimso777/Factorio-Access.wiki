@@ -1,3 +1,7 @@
+# [Go to the previous page called "Chapter 8: Technology tree, labs, and science packs"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8%3A-Technology-tree%2C-labs%2C-and-science-packs)
+
+
+
 # Electric inserters
 Electric inserters apply the same logic as burner inserters. The main difference is that they cannot refuel themselves and stop working when power cuts out, which makes them risky to use when feeding boilers for steam power. However, at low power, they continue to work very slowly. The recipes for all inserters begin with crafting a regular inserter.
 
@@ -15,3 +19,7 @@ For highly demanding inserter applications such as loading trains, fast inserter
 
 # Filter inserter and stack filter inserter
 If you want to make an inserter pick up only specific items that you define, then you can use a filter inserter (purple), which is a special type of fast inserter. The default mode for inserter filtering is whitelisting, where you can define up to five filter slots to specify items that the inserter will pick up when encountered. If you switch to blacklisting, then the inserter will move to pick up any items except for the ones set in filter slots. If you want filter inserters with higher capacity, there is the stack filter inserter (white) which is limited to a single filter slot while having the same capacity as a stack inserter.
+
+
+
+# [Go to the next page called "Chapter 10: Transport belts part 2: Underground belts and splitters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10%3A-Transport-belts-part-2%3A-Underground-belts-and-splitters)
