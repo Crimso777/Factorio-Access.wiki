@@ -1,4 +1,4 @@
-# [Go to the previous page called "Factorio Access controls"](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-controls)
+# [Previous page: "Factorio Access controls"](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-controls)
 
 
 
@@ -24,4 +24,4 @@ As research continues, almost every new technology unlocked introduces new items
 
 
 
-# [Go to the next page called "Chapter 2: Resources and mining"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2%3A-Resources-and-mining)
+# [Next page: "Chapter 2: Resources and mining"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2%3A-Resources-and-mining)
