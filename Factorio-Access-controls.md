@@ -1,3 +1,9 @@
+# [Go to the previous page called "Installing Factorio and Factorio Access"](https://github.com/Crimso777/Factorio-Access/wiki/Installing-Factorio-and-Factorio-Access)
+
+
+
+# Factorio Access controls
+
 Movement:  W A S D
 
 note: When you change direction, your character doesn't immediately move a tile in that direction.  Think of it like turning your head before taking a step.
@@ -104,3 +110,7 @@ Press W to jump to previous category level
 Press A and d to select a category from the currently selected tier.
 
 Set Quickbar #: CONTROL any number
+
+
+
+# [Go to the next page called "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
