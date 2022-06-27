@@ -1,3 +1,7 @@
+# [Go to the previous page called "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
+
+
+
 # Resources
 You can find several resources around you on Nauvis. First of all, you can salvage parts of your shipwreck. Then you have trees and rocks that you can chop or mine, and lakes with fish in them. Finally, there are patches of various ores.
 
@@ -39,3 +43,7 @@ Trees can be found alone or in groups of varying sizes. They can easily be chopp
 
 # Rock
 Rocks can be found in some areas. They can be mined to give you large amounts of stone at once. Huge rocks also give you good amounts of coal, which can help a lot at the start of the game.
+
+
+
+# [Go to the next page called "Chapter 3: Basic burner devices"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Basic-burner-devices)
