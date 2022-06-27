@@ -3,7 +3,7 @@ To install the full version, follow the instructions below for the .zip file ins
 To update to the most recent patch, follow the instructions below for the patch install.
 
 
-## .zip file install
+# .zip file install
 
 1. Download "Factorio Access.zip"
 2. Open the .zip file and copy its contents
@@ -14,7 +14,7 @@ To update to the most recent patch, follow the instructions below for the patch 
 
 
 
-## Patch install
+# Patch install
 
 1. Download control.lua, data.lua, and config.ini 
 2. Navigate to your Factorio folder
