@@ -18,4 +18,4 @@ The first thing you will need to do is to mine some metals and start smelting th
 
 # Next page
 
-[Click here to be redirected to the next page called "Installing Factorio and Factorio Access".](https://github.com/Crimso777/Factorio-Access/wiki/Installing-Factorio-and-Factorio-Access)
+[Go to the next page called "Installing Factorio and Factorio Access".](https://github.com/Crimso777/Factorio-Access/wiki/Installing-Factorio-and-Factorio-Access)
