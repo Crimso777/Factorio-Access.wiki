@@ -1,4 +1,4 @@
-# [Go to the previous page called "Chapter 8: Technology tree, labs, and science packs"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8%3A-Technology-tree%2C-labs%2C-and-science-packs)
+# [Previous page: "Chapter 8: Technology tree, labs, and science packs"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8%3A-Technology-tree%2C-labs%2C-and-science-packs)
 
 
 
@@ -22,4 +22,4 @@ If you want to make an inserter pick up only specific items that you define, the
 
 
 
-# [Go to the next page called "Chapter 10: Transport belts part 2: Underground belts and splitters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10%3A-Transport-belts-part-2%3A-Underground-belts-and-splitters)
+# [Next page: "Chapter 10: Transport belts part 2: Underground belts and splitters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10%3A-Transport-belts-part-2%3A-Underground-belts-and-splitters)
