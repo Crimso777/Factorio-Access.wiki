@@ -1,4 +1,4 @@
-# [Go to the previous page called "Chapter 7: Electricity part 1: Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7%3A-Electricity-part-1%3A-Basics%2C-power-distribution%2C-and-steam-power)
+# [Previous page: "Chapter 7: Electricity part 1: Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7%3A-Electricity-part-1%3A-Basics%2C-power-distribution%2C-and-steam-power)
 
 
 
@@ -46,4 +46,4 @@ The space science pack (white) is unlocked after the rocket silo, and it require
 
 
 
-# [Go to the next page called "Chapter 9: Inserters part 2: Electric inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-9%3A-Inserters-part-2%3A-Electric-inserters)
+# [Next page: "Chapter 9: Inserters part 2: Electric inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-9%3A-Inserters-part-2%3A-Electric-inserters)
