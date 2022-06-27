@@ -18,7 +18,7 @@
 
 [[Chapter 6: Fluid handling part 1: Fluid behavior and pipes]]
 
-[[Chapter 7: Electricity part 1: basics, power distribution, and steam power]]
+[[Chapter 7: Electricity part 1: Basics, power distribution, and steam power]]
 
 [[Chapter 8: Technology tree, labs, and science packs]]
 
