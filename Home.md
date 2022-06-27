@@ -16,6 +16,4 @@ The good news is that you are a very skilled engineer who can craft a lot of thi
 
 The first thing you will need to do is to mine some metals and start smelting them. You have some fuel burning machines available to you at the start and a steady coal supply would be useful. You will need to gather some resources and do some crafting by hand. This way you can build your first electric power system, which will support your first research labs. As you do research, you will unlock new technologies that will help you automate the production of further research, and other technologies that will unlock new mechanics.
 
-# Next page
-
-[Go to the next page called "Installing Factorio and Factorio Access".](https://github.com/Crimso777/Factorio-Access/wiki/Installing-Factorio-and-Factorio-Access)
+# [Go to the next page called "Installing Factorio and Factorio Access"](https://github.com/Crimso777/Factorio-Access/wiki/Installing-Factorio-and-Factorio-Access#go-to-the-previous-page-called-welcome-to-the-wiki)
