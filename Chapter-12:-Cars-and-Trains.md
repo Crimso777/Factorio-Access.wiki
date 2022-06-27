@@ -1,3 +1,7 @@
+# [Go to the previous page called "Chapter 11: Assembling machines and automated production"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11%3A-Assembling-machines-and-automated-production)
+
+
+
 ## Burner vehicles
 Burner vehicles in Factorio include cars, trains, and tanks. They are powered by burner fuels, which get consumed when the vehicle is accelerating. More processed fuels offer bonuses to the acceleration and top speed of burner vehicles. Picking up the vehicles deletes partially consumed fuels.
  
@@ -39,3 +43,7 @@ Fluid wagons can be loaded using pumps that are facing them and unloaded using p
 
 ## Train scheduling
 This entry is yet to be written.
+
+
+
+# [Go to the next page called "Chapter 13 in progress: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13-in-progress%3A-Fluid-handling-part-2%3A-Storage-tanks%2C-pumps%2C-fluid-wagons%2C-and-barrels)
