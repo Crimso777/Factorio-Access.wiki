@@ -1,4 +1,4 @@
-# [Go to the previous page called "Chapter 17: Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17%3A-Modules)
+# [Previous page: "Chapter 17: Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17%3A-Modules)
 
 
 
