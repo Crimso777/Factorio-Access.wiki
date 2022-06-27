@@ -1,0 +1,16 @@
+# Fluid
+Factorio has various fluids, such as water, oil, and sulfuric acid. Each fluid type has a precise temperature that does not change by itself over time for the sake of simplicity. Fluids can be held and transported mainly using pipes. Later in the game, other fluid handling options are unlocked, such as large storage tanks, steel barrels or fluid wagons on trains.
+
+A network of pipes and other pieces that all connect to each other is called a fluid system. In a fluid system with no pumps, the fluid will gradually spread out by itself to get equally distributed across the entire network in terms of fullness percentage.
+
+Fluids are not supposed to mix with each other and so many actions that would lead to this are automatically denied. For example, a pipe unit cannot be placed directly between two pipe units that contain different fluids.
+
+
+# Pipe
+Regular pipe units are 1x1 and are placed on the surface. They automatically connect with adjacent pipe units or pipe interfaces in up to four directions at the same time. There is no way to make adjacent regular pipes not connect up, which often leads to the requirement of spacing apart pipelines that contain different fluids. The engineer is unable to walk over or through regular through pipes.
+
+# Pipe to ground / underground pipe
+Pipe to ground units are 1x1 and are also placed on the surface. They have fronts, which are the only faces where other pipes can connect, and they have backs which disappear into the ground. These pipes to ground allow you to build underground pipe segments. The underground segments must be straight and they are defined when the back faces of two pipes to ground are facing each other. Underground pipe segments are built for free and can be up to 10 tiles long and they can overlap with each other without mixing fluids. The engineer is able to walk and place other things over underground pipe segments.
+
+# Offshore pump
+These unique pumps require no fuel or electricity to operate. Its size is 2x2 and it can only be placed next to water tiles. It has pipes that disappear into the water and it outputs 1200 units of water out of its side that faces away from the waterfront, through a pipe interface that connects to only one of the two tiles on that face.
