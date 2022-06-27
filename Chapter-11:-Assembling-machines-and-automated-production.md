@@ -1,4 +1,4 @@
-# [Go to the previous page called "Chapter 10: Transport belts part 2: Underground belts and splitters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10%3A-Transport-belts-part-2%3A-Underground-belts-and-splitters)
+# [Previous page: "Chapter 10: Transport belts part 2: Underground belts and splitters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10%3A-Transport-belts-part-2%3A-Underground-belts-and-splitters)
 
 
 
@@ -12,4 +12,4 @@ Editor's note: This entry is yet to be written. It is meant to focus on tips on 
 
 
 
-# [Go to the next page called "Chapter 12: Cars and Trains"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12%3A-Cars-and-Trains)
+# [Next page: "Chapter 12: Cars and Trains"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12%3A-Cars-and-Trains)
