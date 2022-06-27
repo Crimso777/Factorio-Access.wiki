@@ -1,5 +1,3 @@
-# Installing Factorio and Factorio Access
-
 To install the full version, follow the instructions below for the .zip file install.
 
 To update to the most recent patch, follow the instructions below for the patch install.
