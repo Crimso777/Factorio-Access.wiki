@@ -1,4 +1,4 @@
-# [Go to the previous page called "Chapter 3: Basic burner devices"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Basic-burner-devices)
+# [Previous page: "Chapter 3: Basic burner devices"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Basic-burner-devices)
 
 
 
@@ -15,4 +15,4 @@ Burner inserters (grey) use burner fuels to move and they can automatically refu
 
 
 
-# [Go to the next page called "Chapter 5: Transport belts part 1: Segments, lanes, and other basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-5%3A-Transport-belts-part-1%3A-Segments%2C-lanes%2C-and-other-basics)
+# [Next page: "Chapter 5: Transport belts part 1: Segments, lanes, and other basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-5%3A-Transport-belts-part-1%3A-Segments%2C-lanes%2C-and-other-basics)
