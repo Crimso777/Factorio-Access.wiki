@@ -1,4 +1,4 @@
-# [Go to the previous page called "Installing Factorio and Factorio Access"](https://github.com/Crimso777/Factorio-Access/wiki/Installing-Factorio-and-Factorio-Access)
+# [Previous page: "Installing Factorio and Factorio Access"](https://github.com/Crimso777/Factorio-Access/wiki/Installing-Factorio-and-Factorio-Access)
 
 
 
@@ -113,4 +113,4 @@ Set Quickbar #: CONTROL any number
 
 
 
-# [Go to the next page called "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
+# [Next page: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
