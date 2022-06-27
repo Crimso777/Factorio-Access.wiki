@@ -1,3 +1,7 @@
+# [Go to the previous page called "Factorio Access controls"](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-controls)
+
+
+
 # Items
 Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, process them, or use them. Engineers, chests, and machines can hold various items, each with their own inventory. In addition, items can be placed on the ground as small individual entities and some items such as machines can be deployed at full size.
 
@@ -17,3 +21,7 @@ At the start of the game, the machine recipes available to you include several b
 The first few hours of Factorio are about getting your bearings and then setting up your first electricity production and your first science labs. After that, the big picture of your progress is best represented by how far you have advanced through the technology tree, which has several partially-interconnected branches that eventually lead up to unlocking the rocket silo that builds space rockets. Therefore, progress in Factorio is dependent on doing research, and doing research is dependent on keeping your labs supplied with electricity and research equipment. The research equipment is in the form of science packs, which are experiment kits that are crafted using various items. Since subsequent technologies require greater and greater numbers of science packs to research, the engineer needs to build up a a collection of support buildings, which tends to evolve into a large automated factory. 
 
 As research continues, almost every new technology unlocked introduces new items or systems that tend to be required for the production of more advanced science packs. Therefore at heart of Factorio's progression is the engineer alternating between the phase of unlocking new systems and playing around with them, and the phase of using the newest systems to research and unlock the next systems. Meanwhile, the engineer's overall technology level can be referenced using which science pack is currently required by the labs. There are five main science pack types that are unlocked mostly in order, while the military science packs emerges early on in the game as an optional parallel path to follow. As for pinpointing where you are along the tech tree, while there is limited consensus about this, the early game of Factorio is often said to cover progress from the start up until when you begin oil processing. Similarly, the late game is said to begin when you have started the production of all five main science packs and the construction of the space rocket (which is a separate, final task) looms on the horizon.
+
+
+
+# [Go to the next page called "Chapter 2: Resources and mining"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2%3A-Resources-and-mining)
