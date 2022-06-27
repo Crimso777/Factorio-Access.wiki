@@ -12,7 +12,7 @@
 
 [[Chapter 3: Basic burner devices]]
 
-[[Chapter 4: Inserters part 1 | inserter logic and burner inserters]]
+[[Chapter 4: Inserters part 1: Inserter logic and burner inserters]]
 
 [[Chapter 5: Transport belts part 1 - Segments, lanes, and other basics]]
 
