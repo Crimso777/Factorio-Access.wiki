@@ -1,3 +1,4 @@
+# Table of contents
 * [[Home]]
 * [.zip file install](https://github.com/Crimso777/Factorio-Access/wiki#zip-file-install)
 * [Patch install](https://github.com/Crimso777/Factorio-Access/wiki#patch-install)
