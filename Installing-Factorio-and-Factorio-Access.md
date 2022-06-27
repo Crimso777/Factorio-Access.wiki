@@ -1,7 +1,4 @@
-# Previous page
-
-[Go to the previous page called "Welcome to the wiki".](https://github.com/Crimso777/Factorio-Access/wiki)
-
+# [Go to the previous page called "Welcome to the wiki".](https://github.com/Crimso777/Factorio-Access/wiki)
 
 
 # Installing Factorio and Factorio Access
@@ -35,6 +32,4 @@ To update to the most recent patch, follow the instructions below for the patch 
 
 
 
-# Next page
-
-[Go to the next page called "Factorio Access controls".](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-controls)
+# [Go to the next page called "Factorio Access controls".](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-controls)
