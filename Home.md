@@ -243,7 +243,7 @@ Items on the floor do not stack and will block your drills, but you can place a 
 
 
 
-# Chapter 4: Inserters part 1: Inserter logic and burner inserters
+# Chapter 4: Inserters part 1 - Inserter logic and burner inserters
 
 ## Inserter basics
 Inserters are single-tile machines that can take and place items automatically. They are essentially robotic arms with grippers and they operate by swinging back and forth. They can face four directions.  In Vanilla Factorio, almost every inserter takes from the tile in front of it and places on the tile behind it. The only exception to this is the long-handed inserter, which takes from exactly 2 tiles ahead and places on the tile exactly 2 behind it. Inserters can take from or place into any machine, as well as transport belts and chests, which makes them essential to nearly all automated systems.  Most inserters can hold only one item at a time but with technology upgrades the base capacity can reach three items. All inserters use electricity, with the exception of burner inserters.
@@ -258,7 +258,7 @@ Burner inserters (grey) use burner fuels to move and they can automatically refu
 
 
 
-# Chapter 5: Transport belts part 1: Segments, lanes, and other basics
+# Chapter 5: Transport belts part 1 - Segments, lanes, and other basics
 
 ## Transport belt
 Transport belts are single-tile machines that can transport items automatically. They are flat conveyor belts that uniquely require no energy source and are actively running in one direction when placed. They can face any of four directions and have two parallel lanes on them. Multiple belt units placed end-to-end can form large belt segments that seamlessly connect if they are all facing the same direction. In the context of this guide, we will refer to one belt segment as one or more consecutive transport belt units that are added end-to-end in a straight line.
@@ -279,7 +279,7 @@ A sideloading junction is useful when you have two belts with one item type each
 
 
 
-# Chapter 6: Fluid handling part 1: fluid behavior and pipes
+# Chapter 6: Fluid handling part 1 - fluid behavior and pipes
 
 ## Fluid
 Factorio has various fluids, such as water, oil, and sulfuric acid. Each fluid type has a precise temperature that does not change by itself over time for the sake of simplicity. Fluids can be held and transported mainly using pipes. Later in the game, other fluid handling options are unlocked, such as large storage tanks, steel barrels or fluid wagons on trains.
@@ -297,7 +297,7 @@ Pipe to ground units are 1x1 and are also placed on the surface. They have front
 
 
 
-# Chapter 7: Electricity part 1: basics, power distribution, and steam power
+# Chapter 7: Electricity part 1 - basics, power distribution, and steam power
 
 ## Electricity
 Nearly every machine that is not a burner machine requires electricity to operate. Importantly, this includes labs, and so to start researching new technologies, you'll first need to start generating electricity. Electric energy needs to be distributed using power poles and every set of interconnected power poles forms one electrical system, which can be monitored by clicking on any of its power poles.
@@ -363,7 +363,7 @@ The space science pack (white) is unlocked after the rocket silo, and it require
 
 
 
-# Chapter 9: Inserters part 2: Electric inserters
+# Chapter 9: Inserters part 2 - Electric inserters
 
 ## Electric inserters
 Electric inserters apply the same logic as burner inserters. The main difference is that they cannot refuel themselves and stop working when power cuts out, which makes them risky to use when feeding boilers for steam power. However, at low power, they continue to work very slowly. The recipes for all inserters begin with crafting a regular inserter.
@@ -385,13 +385,13 @@ If you want to make an inserter pick up only specific items that you define, the
 
 
 
-# Chapter 10: Transport belts part 2: Underground belts and splitters
+# Chapter 10: Transport belts part 2 - Underground belts and splitters
 
 ## Transport belt types and capacities
 While a regular transport belt (yellow) can move 15 items per second, fast transport belts (red) move 30 and express transport belts (blue) move 45. An alternative to using faster belts is using multiple slower belts in parallel with splitters used to balance them.
 
 ## Underground belts
-Underground belts are items that allow you to build straight belt segments underground. The advantage of having belts go underground is that they can pass under obstacles without colliding with them and multiple underground belts on the same tile will not collide with each other either. The item that is named as the underground belt is actually a 1x1 underground belt entrance chute with its front face having a belt going into it and its back face disappearing into the ground. The chute can face any of 4 directions and it can also be flipped to become an exit chut instead, with its front face having a belt moving outside instead of inside.
+Underground belts are items that allow you to build straight belt segments underground. The advantage of having belts go underground is that they can pass under obstacles without colliding with them and multiple underground belts on the same tile will not collide with each other either. The item that is named as the underground belt is actually a 1x1 underground belt entrance chute with its front face having a belt going into it and its back face disappearing into the ground. The chute can face any of 4 directions and it can also be flipped to become an exit chute instead, with its front face having a belt moving outside instead of inside.
 
 Underground segments are formed automatically and for free when you place an entrance chute and an exit chute in a valid configuration. For tier one (yellow) underground belts, the underground segment can be up to four tiles long before becoming invalid. The surface tiles above the underground belt segments are not interacted with, and are often used to run perpendicular belts that would otherwise collide with the belt segment that is now underground.
 
@@ -473,13 +473,13 @@ This entry is yet to be written.
 
 
 
-# Chapter 13 in progress: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels
+# Chapter 13 in progress: Fluid handling part 2 - Storage tanks, pumps, fluid wagons, and barrels
 
 This chapter is yet to be written.
 
 
 
-# Chapter 14 in progress: Oil processing part 1: Transporting oil, basic oil processing, and early oil products
+# Chapter 14 in progress: Oil processing part 1 - Transporting oil, basic oil processing, and early oil products
 
 ## Oil processing basics
 Oil processing begins at oil refineries. Basic oil processing is the first available recipe, and it turns oil into petroleum gas. Petroleum gas is moved through pipes to chemical plants. In there, petroleum gas is turned into either solid fuel, sulfur, or plastic bars. These products have various uses, but sulfur and plastic bars are needed for chemical science packs.
@@ -491,13 +491,13 @@ Chemical plants are 3x3 buildings that work just like assembling machines, but t
 
 
 
-# Chapter 15 in progress: Electricity part 2: Solar power, accumulators, and substations
+# Chapter 15 in progress: Electricity part 2 - Solar power, accumulators, and substations
 
 This chapter is yet to be written.
 
 
 
-# Chapter 16 in progress: Personal equipment part 1: Basics and early equipment
+# Chapter 16 in progress: Personal equipment part 1 - Basics and early equipment
 
 This chapter is yet to be written.
 
@@ -521,11 +521,11 @@ Productivity modules have the most complex effects and they can only be used in 
 
 # Chapter X: Future topics
 
-Note: The priority should be given to currently underfilled chapters.
+Note: Priority should be given to currently underfilled chapters.
 
 List of future topics:
 
-	- Logistics robots part 1: Personal logistics with logistics robots.
+	- Logistics robots part 1 - Personal logistics with logistics robots.
 
 	- Blueprints.
 
@@ -533,6 +533,6 @@ List of future topics:
 
 	- Nuclear power.
 
-	- Logistics robots part 2: Logistics systems
+	- Logistics robots part 2 - Logistics systems
 
-	- Personal equipment part 2
+	- Personal equipment part 2 - ?
