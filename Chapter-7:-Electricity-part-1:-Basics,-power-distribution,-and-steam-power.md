@@ -1,3 +1,7 @@
+# [Go to the previous page called "Chapter 6: Fluid handling part 1: Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6%3A-Fluid-handling-part-1%3A-Fluid-behavior-and-pipes)
+
+
+
 # Electricity
 Nearly every machine that is not a burner machine requires electricity to operate. Importantly, this includes labs, and so to start researching new technologies, you'll first need to start generating electricity. Electric energy needs to be distributed using power poles and every set of interconnected power poles forms one electrical system, which can be monitored by clicking on any of its power poles.
 
@@ -13,3 +17,7 @@ Steam engines are 3x5 machines that generate power by consuming and releasing st
 
 # Boiler
 A boiler is a 3x2 burner device that can be fed water from its left and right sides using pipes, and the water can also pass through it. The boiler outputs steam at its front side. The steam behaves as a fluid that needs to be transported using pipes. Steam can be used in some chemical processes and to generate power. One boiler produces enough steam over time to supply precisely two steam engines that are running at full capacity.
+
+
+
+# [Go to the next page called "Chapter 8: Technology tree, labs, and science packs"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8%3A-Technology-tree%2C-labs%2C-and-science-packs)
