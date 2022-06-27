@@ -1,4 +1,4 @@
-# [Go to the previous page called "Chapter 5: Transport belts part 1: Segments, lanes, and other basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-5%3A-Transport-belts-part-1%3A-Segments%2C-lanes%2C-and-other-basics)
+# [Previous page: "Chapter 5: Transport belts part 1: Segments, lanes, and other basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-5%3A-Transport-belts-part-1%3A-Segments%2C-lanes%2C-and-other-basics)
 
 
 
@@ -21,4 +21,4 @@ These unique pumps require no fuel or electricity to operate. Its size is 2x2 an
 
 
 
-# [Go to the next page called "Chapter 7: Electricity part 1: Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7%3A-Electricity-part-1%3A-Basics%2C-power-distribution%2C-and-steam-power)
+# [Next page: "Chapter 7: Electricity part 1: Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7%3A-Electricity-part-1%3A-Basics%2C-power-distribution%2C-and-steam-power)
