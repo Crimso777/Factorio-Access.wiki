@@ -1,4 +1,4 @@
-# [Go to the previous page called "Chapter 16 in progress: Personal equipment part 1: Basics and early equipment"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16-in-progress%3A-Personal-equipment-part-1%3A-Basics-and-early-equipment)
+# [Previous page: "Chapter 16 in progress: Personal equipment part 1: Basics and early equipment"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16-in-progress%3A-Personal-equipment-part-1%3A-Basics-and-early-equipment)
 
 
 
@@ -16,4 +16,4 @@ Productivity modules have the most complex effects and they can only be used in 
 
 
 
-# [Go to the next page called "Chapter X: Future topics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-X%3A-Future-topics)
+# [Next page: "Chapter X: Future topics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-X%3A-Future-topics)
