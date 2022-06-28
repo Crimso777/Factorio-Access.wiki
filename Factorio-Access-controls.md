@@ -97,6 +97,13 @@ Select Item: [
 
 Coordinates of current inventory slot: K
 
+Smart Insert/Smart Withdrawal: SHIFT + LEFT BRACKET
+
+Note: This will insert an item stack, or withdraw an item stack from a building. It is smart because it will decide the proper inventory to send the item to.  For instance, smart inserting coal into a furnace will attempt to put it in the fuel category, as opposed to the input category.
+
+
+### Crafting
+
 Crafting components required: K
 
 Item information: L
@@ -113,9 +120,6 @@ Unqueue 5 items: ]
 
 Unqueue all items:  shift [
 
-Smart Insert/Smart Withdrawal: SHIFT + LEFT BRACKET
-
-Note: This will insert an item stack, or withdraw an item stack from a building. It is smart because it will decide the proper inventory to send the item to.  For instance, smart inserting coal into a furnace will attempt to put it in the fuel category, as opposed to the input category.
 
 
 ## In item selector
