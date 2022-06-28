@@ -95,6 +95,8 @@ Change tabs within a menu: tab/shift tab
 
 Select Item: [
 
+Item information: L
+
 Coordinates of current inventory slot: K
 
 Smart Insert/Smart Withdrawal: SHIFT + LEFT BRACKET
@@ -105,8 +107,6 @@ Note: This will insert an item stack, or withdraw an item stack from a building.
 ### Crafting
 
 Crafting components required: K
-
-Item information: L
 
 Craft 1 item: [
 
