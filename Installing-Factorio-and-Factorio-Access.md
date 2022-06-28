@@ -12,10 +12,10 @@ To update to the most recent patch, follow the instructions below for the patch 
 
 1. Download "Factorio Access.zip"
 2. Open the .zip file and copy its contents
-3. Navigate to the folder you have Factorio installed.  It should already contain a /bin folder, a /data folder etc.  
+3. Navigate to the folder you have Factorio installed.  It should already contain a /bin folder, a /data folder, etc.  
 4. Paste the files into your factorio folder
-5. That's it!  You are now ready to run launcher.exe in admin mode
-6. If you are a jaws user you may want to copy Factorio.jkm from the .zip into your JAWS settings folder in your user appdata. An example file path is `C:\Users\Crimso\AppData\Roaming\Freedom Scientific\JAWS\2022\Settings\enu\`
+5. That's it!  You are now ready to run launcher.exe in administrator mode
+6. If you are a jaws user you may want to copy Factorio.jkm from the .zip into your JAWS settings folder, found in your user's AppData folder. An example file path is `C:\Users\Crimso\AppData\Roaming\Freedom Scientific\JAWS\2022\Settings\enu\`
 
 
 
@@ -25,10 +25,10 @@ To update to the most recent patch, follow the instructions below for the patch 
 2. Navigate to your Factorio folder
 3. Go to mods/FactorioAccess_0.0.1
 4. Paste both control.lua and data.lua in this folder
-5. Navigate back to your factorio folder
-6. Go to the /config folder
+5. Navigate back to your Factorio folder
+6. Go to the config folder
 7. Paste config.ini into this folder
-8. All done! You can now run launcher.exe in admin mode to play the game with the new patch
+8. All done! You can now run launcher.exe in administrator mode to play the game with the new patch
 
 
 
