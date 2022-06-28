@@ -55,7 +55,7 @@ Jump cursor to character: J
 Teleport player to cursor: shift T
 
 
-# Scanning
+## Scanning
 
 Scan for nearby entities: END
 
