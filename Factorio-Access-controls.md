@@ -54,12 +54,6 @@ Jump cursor to character: J
 
 Teleport player to cursor: shift T
 
-Quickbar: Any number key
-
-Recalibrate: CONTROL + END
-
-Note: If you zoom in and out frequently, you should also recalibrate in order for certain actions like mining and opening buildings to work.
-
 
 # Scanning
 
@@ -85,6 +79,12 @@ Time of day and current research: T
 Save game: F1
 
 Set quickbar #: CONTROL any number
+
+Quickbar: Any number key
+
+Recalibrate: CONTROL + END
+
+Note: If you zoom in and out frequently, you should also recalibrate in order for certain actions like mining and opening buildings to work.
 
 
 ## While in a menu
