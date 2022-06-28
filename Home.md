@@ -14,6 +14,6 @@ Your ultimate goal is to build yourself a new rocket so that you can leave the p
 
 The good news is that you are a very skilled engineer who can craft a lot of things quickly by hand, and you also know enough basic crafting recipes to get your first lab running.
 
-The first thing you will need to do is to mine some metals and start smelting them. You have some fuel burning machines available to you at the start and a steady coal supply would be useful. You will need to gather some resources and do some crafting by hand. This way you can build your first electric power system, which will support your first research labs. As you do research, you will unlock new technologies that will help you automate the production of further research, and other technologies that will unlock new mechanics.
+The first thing you will need to do is to mine some metals and start smelting them. You have some fuel burning machines available to you at the start, and a steady coal supply would be useful. You will need to gather some resources and do some crafting by hand. This way you can build your first electric power system, which will support your first research labs. As you do research, you will unlock new technologies that will help you automate the production of further research, and other technologies that will unlock new mechanics.
 
 # [Next page: "Installing Factorio and Factorio Access"](https://github.com/Crimso777/Factorio-Access/wiki/Installing-Factorio-and-Factorio-Access#go-to-the-previous-page-called-welcome-to-the-wiki)
