@@ -25,11 +25,10 @@ Note the 3 movement types are as follows:
 
 Mine: X
 
-Open a building's menu: [
+Open a building's menu: OPEN BRACKET
+Place building: OPEN BRACKET
 
 Open inventory: E
-
-Place building: [
 
 Rotate: R
 
@@ -52,7 +51,7 @@ Note: You must be in cursor mode for the size of the cursor to make any differen
 
 Jump cursor to character: J
 
-Teleport player to cursor: shift T
+Teleport player to cursor: SHIFT + T
 
 
 ## Scanning
@@ -61,9 +60,9 @@ Scan for nearby entities: END
 
 Navigate scanned entity list: PAGE UP and PAGE DOWN
 
-Change scanned category: CONTROL PAGE UP and CONTROL PAGE DOWN
+Change scanned category: CONTROL + PAGE UP and CONTROL + PAGE DOWN
 
-Change Sorting mode for scanned list: SHIFT + PAGEUP and SHIFT + PAGEDOWN
+Change Sorting mode for scanned list: SHIFT + PAGE UP and SHIFT + PAGE DOWN
 
 Repeat scanned entry: HOME
 
@@ -78,9 +77,9 @@ Time of day and current research: T
 
 Save game: F1
 
-Set quickbar #: CONTROL any number
+Set quickbar #: CONTROL + Any number
 
-Quickbar: Any number key
+Quickbar: Any number
 
 Recalibrate: CONTROL + END
 
@@ -108,17 +107,17 @@ Note: This will insert an item stack, or withdraw an item stack from a building.
 
 Crafting components required: K
 
-Craft 1 item: [
+Craft 1 item: OPEN BRACKET
 
-Craft 5 items: ]
+Craft 5 items: CLOSE BRACKET
 
-Craft as many items as possible:  shift [
+Craft as many items as possible:  SHIFT + OPEN BRACKET
 
-Unqueue 1 item:  [
+Unqueue 1 item: OPEN BRACKET
 
-Unqueue 5 items: ]
+Unqueue 5 items: CLOSE BRACKET
 
-Unqueue all items:  shift [
+Unqueue all items: SHIFT + OPEN BRACKET
 
 
 
