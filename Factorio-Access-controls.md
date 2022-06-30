@@ -31,7 +31,7 @@ Rotate: R
 
 Note: If you have something in your hand, you will rotate that.  Otherwise you will rotate the building your cursor is over.
 
-Additional Note: The first time you press the rotate key, it will simply say the direction a building is facing. Subsequent presses will actually rotate the building
+Additional Note: The first time you press the rotate key, it will simply say the direction a building is facing. Subsequent presses will actually rotate the building.
 
 Place building: OPEN SQUARE BRACKET
 
@@ -89,7 +89,7 @@ Note: If you zoom in and out frequently, you should also recalibrate in order fo
 
 ## While in a menu
 
-Note: Many functions are implemented only in the inventory screen, such as shift tab and item information.  Soon these features will be in building menus, but for now it is expected behavior
+Note: Many functions are implemented only in the inventory screen, such as shift tab and item information.  Soon these features will be in building menus, but for now it is expected behavior.
 
 Change tabs within a menu: TAB and SHIFT + TAB
 
@@ -124,11 +124,11 @@ Unqueue all items: SHIFT + OPEN SQUARE BRACKET
 
 ## In item selector
 
-Press Left-Bracket or s to select a category.
+Select category: OPEN SQUARE BRACKET or S
 
-Press W to jump to previous category level
+Jump to previous category level: W
 
-Press A and d to select a category from the currently selected tier.
+Select category from currently selected tier: A and D
 
 
 
