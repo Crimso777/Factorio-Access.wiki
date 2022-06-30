@@ -25,9 +25,6 @@ Note the 3 movement types are as follows:
 
 Mine: X
 
-Open a building's menu: OPEN BRACKET
-Place building: OPEN BRACKET
-
 Open inventory: E
 
 Rotate: R
@@ -35,6 +32,10 @@ Rotate: R
 Note: If you have something in your hand, you will rotate that.  Otherwise you will rotate the building your cursor is over.
 
 Additional Note: The first time you press the rotate key, it will simply say the direction a building is facing. Subsequent presses will actually rotate the building
+
+Place building: OPEN SQUARE BRACKET
+
+Open building's menu: OPEN SQUARE BRACKET
 
 
 ## Cursor
@@ -90,15 +91,15 @@ Note: If you zoom in and out frequently, you should also recalibrate in order fo
 
 Note: Many functions are implemented only in the inventory screen, such as shift tab and item information.  Soon these features will be in building menus, but for now it is expected behavior
 
-Change tabs within a menu: tab/shift tab
+Change tabs within a menu: TAB and SHIFT + TAB
 
-Select Item: [
+Select Item: OPEN SQUARE BRACKET
 
 Item information: L
 
 Coordinates of current inventory slot: K
 
-Smart Insert/Smart Withdrawal: SHIFT + LEFT BRACKET
+Smart Insert/Smart Withdrawal: SHIFT + OPEN SQUARE BRACKET
 
 Note: This will insert an item stack, or withdraw an item stack from a building. It is smart because it will decide the proper inventory to send the item to.  For instance, smart inserting coal into a furnace will attempt to put it in the fuel category, as opposed to the input category.
 
@@ -107,17 +108,17 @@ Note: This will insert an item stack, or withdraw an item stack from a building.
 
 Crafting components required: K
 
-Craft 1 item: OPEN BRACKET
+Craft 1 item: OPEN SQUARE BRACKET
 
-Craft 5 items: CLOSE BRACKET
+Craft 5 items: CLOSE SQUARE BRACKET
 
-Craft as many items as possible:  SHIFT + OPEN BRACKET
+Craft as many items as possible:  SHIFT + OPEN SQUARE BRACKET
 
-Unqueue 1 item: OPEN BRACKET
+Unqueue 1 item: OPEN SQUARE BRACKET
 
-Unqueue 5 items: CLOSE BRACKET
+Unqueue 5 items: CLOSE SQUARE BRACKET
 
-Unqueue all items: SHIFT + OPEN BRACKET
+Unqueue all items: SHIFT + OPEN SQUARE BRACKET
 
 
 
