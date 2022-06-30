@@ -69,7 +69,7 @@ Repeat scanned entry: HOME
 
 Move cursor to scanned target: CONTROL + HOME
 
-Note: This only works while in cursor mode
+Note: This only works while in cursor mode.
 
 
 ## Others
