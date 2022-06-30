@@ -3,7 +3,9 @@
 
 
 # Items
-Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, process them, or use them. Engineers, chests, and machines can hold various items, each with their own inventory. In addition, items can be placed on the ground as small individual entities and some items such as machines can be deployed at full size.
+Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, process them, or use them. Engineers, chests, and machines can hold various items, each with their own inventory. Items are initially in the form of item entities. Some items can also be deployed.
+
+All non-fluid items can exist as item entities. Item entities are smaller than one tile in size and can be placed on the floor by pressing Z when holding them and picked up by pressing F when standing near them. Item entities can also be held one-by-one by transport belts and inserters and can be stacked in inventory slots. 
 
 # Inventory
 The engineer has a fairly large inventory that can hold thousands of items. The inventory is divided into a few dozen slots, where each slot can only hold a single item type at a time. Items of the same type are stacked together into the first available slot. Once a stack is full, items of the same type will start filling a new slot. Maximum stack sizes vary per item. As notable examples, ores have a stack size of 50, and metal plates have a stack size of 100. Also, the engineer's inventory is automatically sorted by item type.
