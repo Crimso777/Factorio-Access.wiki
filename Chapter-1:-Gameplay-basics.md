@@ -1,4 +1,4 @@
-# [Previous page: "Factorio Access controls"](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-controls)
+# [Previous page: "Home"](https://github.com/Crimso777/Factorio-Access/wiki/Home)
 
 
 
