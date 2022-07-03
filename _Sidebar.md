@@ -2,10 +2,6 @@
 
 [[Home]]
 
-[[Installing Factorio and Factorio Access]]
-
-[[Factorio Access controls]]
-
 [[Chapter 1: Gameplay basics]]
 
 [[Chapter 2: Resources and mining]]
