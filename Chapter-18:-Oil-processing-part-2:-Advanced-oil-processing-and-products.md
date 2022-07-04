@@ -1,3 +1,4 @@
+Note: This chapter does not yet have page links, but the sidebar links can be used.
 
 # Advanced oil processing
 Advanced oil processing requires both water and crude oil as inputs from specific input pipes that cannot be switched. The recipe produces heavy oil, light oil, and petroleum gas from specific output pipes that cannot be switched. With five different fluids involved, advanced oil processing tends to cause pipe spaghetti unless one carefully plans their pipe layouts. Despite the increased complexity, advanced oil processing is worthwhile because it produces more petroleum gas from the same amount of crude oil and produces the other two fluids on top of that. Furthermore, the heavy oil and light oil are required for late game recipes.
