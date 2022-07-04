@@ -28,7 +28,7 @@
 
 [[Chapter 13 in progress: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels]]
 
-[[Chapter 14 in progress: Oil processing part 1: Transporting oil, basic oil processing, and early oil products]]
+[[Chapter 14: Oil processing part 1: Transporting oil, basic oil processing, and early oil products]]
 
 [[Chapter 15 in progress: Electricity part 2: Solar power, accumulators, and substations]]
 
