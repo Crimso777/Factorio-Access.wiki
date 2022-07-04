@@ -1,4 +1,6 @@
-Note: This chapter does not yet have page links, but the sidebar links can be used.
+# [Previous page: "Chapter 17: Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17%3A-Modules)
+
+
 
 # Advanced oil processing
 Advanced oil processing requires both water and crude oil as inputs from specific input pipes that cannot be switched. The recipe produces heavy oil, light oil, and petroleum gas from specific output pipes that cannot be switched. With five different fluids involved, advanced oil processing tends to cause pipe spaghetti unless one carefully plans their pipe layouts. Despite the increased complexity, advanced oil processing is worthwhile because it produces more petroleum gas from the same amount of crude oil and produces the other two fluids on top of that. Furthermore, the heavy oil and light oil are required for late game recipes.
@@ -11,3 +13,7 @@ A third mode that oil refineries have is coal liquification, which is unlocked w
 
 # Advanced oil products
 Advanced oil products are lubricant and rocket fuel. Lubricant is used for advanced mechanical systems like robotics and express transport belts and rocket fuel is an extra-processed fuel that is superior to solid fuel and is required for assembling space rockets.
+
+
+
+# [Next page: "Chapter X: Future topics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-X%3A-Future-topics)
