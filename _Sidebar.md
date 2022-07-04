@@ -36,4 +36,6 @@
 
 [[Chapter 17: Modules]]
 
+[[Chapter 18: Oil processing part 2: Advanced oil processing and products]]
+
 [[Chapter X: Future topics]]
