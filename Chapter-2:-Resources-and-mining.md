@@ -6,10 +6,10 @@
 You can find several resources around you on Nauvis. First of all, you can salvage parts of your shipwreck. Then you have trees and rocks that you can chop or mine, and lakes with fish in them. Finally, there are patches of various ores.
 
 # Ores
-Ores can be found in large patches on the ground. Ore can be mined by hand or using a mining drill, and sometimes these patches are covered by trees. Ore patches can be directly next to one other, but their ore tiles will never mix.
+Ores can be found in large patches on the ground. Ore can be mined by hand or using a mining drill, and sometimes these patches are covered by trees. Ore patches can be directly next to one other, but their ore tiles will never mix. Some ores can be smelted in furnaces.
 
 # Mining
-Ores can be mined by hand at ore patches, one piece at a time. You can mine by pressing X when standing on an ore patch. Meanwhile, some ores can be collected alternatively from mining large rocks. As a third option, ores can be mined using mining drills, which include the smaller and slower burner mining drills and the larger and faster electric mining drills. While manual mining is necessary at the start of the game, one tends to transition to automated mining at a large scale using mining drills.
+Ores can be mined by hand at ore patches, one piece at a time. You can mine by pressing X when standing on an ore patch. Meanwhile, some ores can be collected alternatively from mining large rocks. As a third option, ores can be mined using mining drills, which include the smaller and slower burner mining drills and the larger and faster electric mining drills. While manual mining is necessary at the start of the game, one tends to transition to automated mining at a large scale using mining drills. See Chapter 3 for more about mining drills.
 
 # Iron
 Iron ore can be smelted in furnaces to get iron plates, which are the key raw material for crafting almost anything. Smelting five iron plates yields one steel plate, and steel is needed for a lot of things too. In Factorio, you can never have enough iron.
@@ -21,10 +21,10 @@ Copper ore can be smelted in furnaces to get copper plates, which are mostly tur
 Coal can be mined and directly used as a fuel in any burner device like furnaces, boilers, and vehicles. Coal is also used for making plastic and various explosives.
 
 # Stone
-Stone is used to craft basic furnaces, stone bricks, and landfill. Bricks are needed to craft walls, paths, concrete, and some buildings and machines.
+Stone is used to craft basic furnaces and landfill, while it can also be smelted into stone bricks. The bricks are needed to craft walls, paths, concrete, and some buildings.
 
 # Uranium
-Uranium is a mid-game resource used for nuclear applications, including energy and weapons. Mining uranium ore requires an electric mining drill that is being fed sulphuric acid via pipes. Chemical science must be unlocked to process uranium in centrifuges.
+Uranium is a mid-game resource used for nuclear applications, including energy and weapons. Mining uranium ore requires an electric mining drill that is being fed sulphuric acid via pipes. This ore cannot be smelted but it is processed in centrifuges after chemical science is unlocked.
 
 # Oil
 Oil is a resource that spawns in patches as well, with each patch having a handful of oil pools. Uniquely, instead of mining drills it requires pumpjacks to extract, and pumpjacks output directly into pipes. While the pumpjacks lose yield over time, they never completely run out.
@@ -39,7 +39,7 @@ Lakes of water come in all shapes and sizes on Nauvis. Water can be extracted in
 You can’t pass through water bodies, except for shallow water, which does not appear with default settings.
 
 # Tree
-Trees can be found alone or in groups of varying sizes. They can easily be chopped to give you wood. There is no way to regrow them.
+Trees can be found alone or in groups of varying sizes. They absorb the pollution created by machines. They can easily be chopped to give you wood (by pressing X next to them) but there is no way to plant or restore trees. Wood can be used directly as burner device fuel, and it is needed for some basic recipes.
 
 # Rock
 Rocks can be found in some areas. They can be mined to give you large amounts of stone at once. Huge rocks also give you good amounts of coal, which can help a lot at the start of the game.
