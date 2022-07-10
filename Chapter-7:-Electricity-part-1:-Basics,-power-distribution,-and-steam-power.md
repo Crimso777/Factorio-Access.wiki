@@ -15,12 +15,18 @@ Factorio has electric poles of various types, although only small electric poles
 # Small electric pole
 The small electric pole is the first available variant. Its size is 1x1 and its supply area is 5x5, centered on the pole, which means that machines need to be either directly next to the pole or 1 tile away including diagonals. The wire reach is listed as 7.5 tiles, which means that small electric poles can be slightly spaced out such that their supply areas do not overlap while they remain connected. This is useful for carrying power across long distances, but in general it is useful to have only up to 4 empty tiles between any two small electric poles, so that everywhere around them is powered.
 
-# Steam engine
-Steam engines are 3x5 machines that generate power by consuming and releasing steam, which can be fed in through their two opposite ends using pipes, and the steam can also pass through them. A single steam engine can produce 900 kilowatts of power, which is enough for a basic early game system, but eventually a base tends to require the power equivalent of dozens of steam engines.
+# Steam
+Steam is evaporated water and it is the only means to generate power at the start of the game by producing it in boilers and releasing it in steam engines. It behaves just like other fluids in the sense that in flows in pipes and spreads out across fluid systems. Its temperature and pressure is stable over time regardless of the fullness of its pipes and it does not mix with other fluids. 
 
 # Boiler
-A boiler is a 3x2 burner device that can be fed water from its left and right sides using pipes, and the water can also pass through it. The boiler outputs steam at its front side. The steam behaves as a fluid that needs to be transported using pipes. Steam can be used in some chemical processes and to generate power. One boiler produces enough steam over time to supply precisely two steam engines that are running at full capacity.
+A boiler is a 3x2 burner device that consumes burner fuels and produces steam. The boiler can be fed water at either of the pipe interfaces located at its back corners and facing its shorter sides. The water can also pass through it from one short side to the other. When it has fuel, the boiler outputs steam at a pipe interface located at the middle tile of its wider front side and it makes a slight noise. Meanwhile, inserters can feed fuel into a boiler from any side. One boiler produces enough steam over time to supply precisely two steam engines that are running at full capacity.
 
+# Steam engine
+Steam engines are 3x5 machines that generate power by releasing steam. The steam can be fed in through either of the pipe interfaces located at the middle tiles of its shorter sides, and the steam can also pass through them. 
+
+When a steam engine has steam inside it and is connected to an electric system with nonzero power demand via electric poles, it will started to release steam exactly as much as needed and make whirring noises. Therefore the easiest way to test a steam engine is to place a small electric pole next to the wider side of the steam engine and to place any electric inserter next to the pole.
+
+A single steam engine can produce 900 kilowatts of power, which is enough for a basic early game system, but eventually a base tends to require the power equivalent of dozens of steam engines.
 
 
 # [Next page: "Chapter 8: Technology tree, labs, and science packs"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8%3A-Technology-tree%2C-labs%2C-and-science-packs)
