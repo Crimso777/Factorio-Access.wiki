@@ -46,4 +46,4 @@ Rocks can be found in some areas. They can be mined to give you large amounts of
 
 
 
-# [Next page: "Chapter 3: Basic burner devices"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Basic-burner-devices)
+# [Next page: "Chapter 3: Burner devices and some starting items"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Burner-devices-and-some-starting-items)
