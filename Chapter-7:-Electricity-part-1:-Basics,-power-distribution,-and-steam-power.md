@@ -9,8 +9,11 @@ Electrical machines consume power at different rates over time depending on the 
 
 The first available device for electricity generation is the steam engine, while later on technologies can be unlocked to obtain solar panels, power storage systems (accumulators), and nuclear power systems.
 
-# Power pole
-Factorio has power poles of various types, although only small power poles are available at the start. Each power pole type has a limited supply area around it and a limited connection area around that. Machines with at least one of their tiles located in the supply area of a power pole will automatically be able to supply or receive power from the pole's network. Meanwhile, if the connection areas of any two power poles overlap, they will automatically connect with each other using copper wires that appear for free. In Vanilla Factorio, any power pole can handle any amount of power.
+# Electric poles
+Factorio has electric poles of various types, although only small electric poles are available at the start. Each electric pole type has a limited supply area around it and a limited connection area around that. Machines with at least one of their tiles located in the supply area of an electric pole will automatically be able to supply or receive power from the pole's network. Meanwhile, if the connection areas of any two electric poles overlap, they will automatically connect with each other using copper wires that appear for free. In Vanilla Factorio, any power pole can handle any amount of power.
+
+# Small electric pole
+The small electric pole is the first available variant. Its size is 1x1 and its supply area is 5x5, centered on the pole, which means that machines need to be either directly next to the pole or 1 tile away including diagonals. The wire reach is listed as 7.5 tiles, which means that small electric poles can be slightly spaced out such that their supply areas do not overlap while they remain connected. This is useful for carrying power across long distances, but in general it is useful to have only up to 4 empty tiles between any two small electric poles, so that everywhere around them is powered.
 
 # Steam engine
 Steam engines are 3x5 machines that generate power by consuming and releasing steam, which can be fed in through their two opposite ends using pipes, and the steam can also pass through them. A single steam engine can produce 900 kilowatts of power, which is enough for a basic early game system, but eventually a base tends to require the power equivalent of dozens of steam engines.
