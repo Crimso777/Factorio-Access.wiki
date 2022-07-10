@@ -9,7 +9,7 @@ You can find several resources around you on Nauvis. First of all, you can salva
 Ores can be found in large patches on the ground. Ore can be mined by hand or using a mining drill, and sometimes these patches are covered by trees. Ore patches can be directly next to one other, but their ore tiles will never mix.
 
 # Mining
-Ores can be mined by hand at ore patches, one piece at a time, while some ores can be collected from mining large rocks. Alternatively, ores can be mined using mining drills, which include the smaller and slower burner mining drills and the larger and faster electric mining drills. A mining drill can only be placed if its collection area contains any ores and it will keep mining ores one piece at a time until their collection area is depleted. If there are multiple types of ore patches within a mining drill's collection area, it will produce multiple ore types, which can cause problems unless the ores produced are separated using some sort of filtering.
+Ores can be mined by hand at ore patches, one piece at a time. You can mine by pressing X when standing on an ore patch. Meanwhile, some ores can be collected alternatively from mining large rocks. As a third option, ores can be mined using mining drills, which include the smaller and slower burner mining drills and the larger and faster electric mining drills. While manual mining is necessary at the start of the game, one tends to transition to automated mining at a large scale using mining drills.
 
 # Iron
 Iron ore can be smelted in furnaces to get iron plates, which are the key raw material for crafting almost anything. Smelting five iron plates yields one steel plate, and steel is needed for a lot of things too. In Factorio, you can never have enough iron.
