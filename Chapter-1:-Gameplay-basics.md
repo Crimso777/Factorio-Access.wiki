@@ -1,7 +1,6 @@
 # [Previous page: "Home"](https://github.com/Crimso777/Factorio-Access/wiki/Home)
 
 
-
 # Items
 Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, process them, or use them. Engineers, chests, and machines can hold various items, each with their own inventory. Most item types can "stack", meaning that several of them can be put into a single item slot before another item slot is required. Items are initially in the form of item entities. Some items can also be deployed, like throwing grenades.
 
@@ -12,6 +11,12 @@ The engineer has a fairly large inventory that can hold thousands of items. The 
 
 Other entities in the game have inventories too. For example, chests can hold lots of different items of any type, while machines tend to have inventory slots reserved for items with special functions, like a furnace having one slot each for the ore input, smelted output, and fuel.
 
+# Crafting
+Crafting in Factorio is the process of combining ingredient items to make product items after a specified amount of time. You can only craft an item if you know its recipe, which requires having the necessary technology unlocked. It has to be done manually until automation is unlocked, by selecting the recipe from the crafting menu and hitting. If sufficient resources are available, the selected recipe is added to the manual crafting queue. Items reserved for crafts in the queue are removed from the inventory and the new item is added to the inventory once its crafting is complete. Recipes in the crafting queue can be unqueued before they are completed, which fully refunds the ingredients. You can also queue or unqueue multiple instances of a recipe at once.
+
+Manual crafting has the advantage of the engineer automatically adding to the crafting queue of all intermediate recipes if they decide to craft a complex item, as long as they are holding enough raw materials to eventually make the final item. However, the issues with manual crafting are that the engineer can work on only one recipe at a time and some recipes can only be crafted by specialized machines. Assembling machines are the key machines for automated crafting and they are unlocked shortly after setting up electricity and research. Each machine can run in parallel, although they can be configured to run only one recipe repeatedly until they are manually reconfigured. More information about assembling machines and automated crafting is available in Chapter 11.
+
+
 # Machines and buildings
 Machines are the entities you build to help you move and make items. To eventually launch a rocket you'll need a lot of them. Most machines can be crafted by hand and be carried in stacks just like other items. Machines can vary in size from 1x1 to 9x9 when placed, with the larger machines often being called buildings, despite them not being enterable. Therefore the guide may use the terms machine and building interchangeably.
 
@@ -20,7 +25,7 @@ Most machines require energy to work, either in the form of burner fuels or in t
 At the start of the game, the machine recipes available to you include several burner devices, transport belts, labs, and the machines required for setting up steam power.
 
 # Technology and progression
-The first few hours of Factorio are about getting your bearings in your world and getting used to the Factorio Access controls. You'll want to set up automatic mining of iron, coal and stone, but you'll be required to manually mine those till you've put a burner mining drill on each of them. Iron and copper ore have to be smelted into plates to be usable for recipes. Then comes setting up steam power, and after that your first science lab.
+The first few hours of Factorio are about getting your bearings in your world and getting used to the Factorio Access controls. You'll want to set up automatic mining of iron, coal and stone, but you'll be required to manually mine those until you've put a burner mining drill on each of them. Iron and copper ore have to be smelted into plates to be usable for recipes. Then comes setting up steam power, and after that your first science lab. One of the first technologies unlocked is automation, which makes assembling machines available so that you can build systems to automatically produce later items for you at larger scales.
 
 The big indicator of your progress in Factorio is how far you have advanced through the technology tree, which has several partially-interconnected branches that eventually lead up to unlocking the rocket silo that builds space rockets. Therefore, progress in Factorio is dependent on doing research, and doing research is dependent on keeping your labs supplied with electricity and research equipment. The research equipment is in the form of science packs, which are experiment kits that are crafted using various items. Since subsequent technologies require greater and greater numbers of science packs to research, the engineer needs to build a lot of machines, with the ultimate goal being a fully automated factory.
 
