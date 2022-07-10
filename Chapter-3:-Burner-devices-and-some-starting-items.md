@@ -9,10 +9,12 @@ These devices are usually the first machines you use before you set up electrici
 Stone furnaces require a fuel and a smeltable resource, such as iron ore, and output a smelted resource after a few seconds. The furnace can hold up to a stack of each three item types. Inserters can be used for automatically add or remove items.
 
 # Burner mining drill
-A burner mining drills is a 2x2 machine that consumes fuel to work. It can only be placed on ore patches and its collection area is the four tiles directly under it. A mining drill's output chute drops mined ores on the tile in front of it, and the drill can be rotated to face any of four directions.
+A burner mining drills is a 2x2 machine that consumes burner fuels and collects ores from ore patches. It can only be placed on ore patches and its collection area consists of the four tiles that it covers. The mining drill's output chute drops mined ores on the left hand tile on its upper side, while the drill can be rotated to face any of four directions.
 
-Items on the floor do not stack and will block your drills, but you can place a chest or a transport belt in front of the drill to have it output to them instead. You can also place furnaces or other drills in front of drills.
+If there is nothing in front of the chute, the ore will fall on the floor and block the drill, but you can place a chest or a transport belt or a furnace in front of the drill to have it output there instead. The drill will keep mining ores one piece at a time until it runs out of energy, gets blocked by a full output, or depletes its collection area. If there are multiple types of ore patches within the drill's collection area, it will produce multiple ore types, which can cause problems unless the ores produced are separated using some sort of filtering.
 
+# Electric mining drill
+An electric mining drill functions just like a burner mining drill except for the following differences: It has a 3x3 size with its output chute in the middle of its front face, and its collection area is 5x5, centered on the center of the drill itself. It is twice as fast as the burner mining drill and it pollutes slightly less. It requires electrical energy (see Chapter 7), but it uses notably less energy than the burner drill uses burner fuel energy. It works slower if it is partially powered and it has three slots for adding modules.
 
 
 # [Next page: "Chapter 4: Inserters part 1: Inserter logic and burner inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-4%3A-Inserters-part-1%3A-Inserter-logic-and-burner-inserters)
