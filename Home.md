@@ -1,9 +1,8 @@
 # Welcome to the wiki
 
-Welcome to the Factorio Access wiki! This page discusses what Factorio is about, how to install Factorio and add the Factorio Access mod to it, and what the Factorio Access controls are. After that the basics of Factorio are introduced, including topics like resources, research, and machines. Entries in this wiki start from the basics and then include various details. More mechanics are unlocked in the game as you go deeper through the research tree, but for now the wiki is limited to the early game. The wiki is also a work in progress, so we will continue making improvements to it, and your suggestions and feedback are very welcome in the Factorio Access Discord server.
+Welcome to the Factorio Access wiki! This page discusses what Factorio and this mod are about. After that the basics of Factorio are introduced, including topics like resources, research, and machines. Entries in this wiki start from the basics and then include various details. More mechanics are unlocked in the game as you go deeper through the research tree, but for now the wiki is limited to the early game. The wiki is also a work in progress, so we will continue making improvements to it, and your suggestions and feedback are very welcome in the Factorio Access Discord server.
 
-While the chapters in this wiki can be read individually, they have also been ordered by how soon you are expected to encounter each of them in the game, so it is generally recommended to read the chapters in order.
-
+While the chapters in this wiki can be read individually, they have also been ordered by how soon you are expected to encounter each of them in the game, so it is generally recommended to read the chapters in order, or jump to the topic of your choice using the sidebar.
 
 
 # Factorio intro
@@ -15,5 +14,15 @@ Your ultimate goal is to build yourself a new rocket so that you can leave the p
 The good news is that you are a very skilled engineer who can craft a lot of things quickly by hand, and you also know enough basic crafting recipes to get your first lab running.
 
 The first thing you will need to do is to mine some metals and start smelting them. You have some fuel burning machines available to you at the start, and a steady coal supply would be useful. You will need to gather some resources and do some crafting by hand. This way you can build your first electric power system, which will support your first research labs. As you do research, you will unlock new technologies that will help you automate the production of further research, and other technologies that will unlock new mechanics.
+
+
+# Information sources overview
+
+For information about how to install the mod and a summary of the controls, see the [readme page](https://github.com/Crimso777/Factorio-Access#readme). To learn about updates and changes, see the [change log](https://github.com/Crimso777/Factorio-Access/blob/main/CHANGES.md). For information about the game itself and mod features, this wiki is a source written specifically for players without sight. As an alternate information source, you can use the [official Factorio wiki](https://wiki.factorio.com/). You can also join us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP) to ask questions.
+
+
+# Wiki topics overview
+
+Chapter 1 introduces the basics of the game such as how inventories work and how progress in the game is measured, while chapter 2 introduces the resources available and process of gathering them. Chapters 3 to 6 cover the machines and systems of the very early game known as the "burner era". Chapter 7 introduces electric power and Chapter 8 explains research and technology. Chapters 9 to 11 cover the tools and concepts of automation, which lie at the heart of the game. Chapters 12 and onward cover later systems and concepts that get unlocked as technology progresses.
 
 # [Next page: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
