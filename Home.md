@@ -23,6 +23,6 @@ For information about how to install the mod and a summary of the controls, see 
 
 # Wiki topics overview
 
-Chapter 1 introduces the basics of the game such as how inventories work and how progress in the game is measured, while Chapter 2 introduces the resources available and process of gathering them. Chapters 3 to 6 cover the machines and systems of the very early game known as the "burner era". Chapter 7 introduces electric power and Chapter 8 explains research and technology. Chapters 9 to 11 cover the tools and concepts of automation, which lie at the heart of the game. Chapters 12 and onward cover later systems and concepts that get unlocked as technology progresses.
+Chapters 1 and 2 introduce the basics of the game such as how inventories work, how progress in the game is measured, what resources exist, and how to gather them. Chapters 3 to 6 cover the machines and systems of the very early game known as the "burner era". Chapter 7 introduces electric power and Chapter 8 explains research and technology. Chapters 9 to 11 cover the tools and concepts of automation, which lie at the heart of the game. Chapters 12 and onward cover later systems and concepts that get unlocked as technology progresses.
 
 # [Next page: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
