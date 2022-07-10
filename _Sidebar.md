@@ -6,7 +6,7 @@
 
 [[Chapter 2: Resources and mining]]
 
-[[Chapter 3: Basic burner devices]]
+[[Chapter 3: Burner devices and some starting items]]
 
 [[Chapter 4: Inserters part 1: Inserter logic and burner inserters]]
 
