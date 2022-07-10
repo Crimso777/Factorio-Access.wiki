@@ -6,7 +6,7 @@
 These devices are usually the first machines you use before you set up electricity. They operate by consuming burner fuels, which include wood, coal, and various processed fuels such as solid fuel. Due to energy content differences, coal lasts twice as long as wood and processed fuels last even longer. The burning of a partially consumed fuel is halted while a burner device is idle, hence no fuel is wasted unless the device is picked up. The burner devices that are important at the start of the game are stone furnaces, burner mining drills, burner inserters, and boilers. Other burner devices include vehicles. Some burner devices are covered in this chapter and others are covered in later chapters, when they become relevant.
 
 # Stone furnace
-Stone furnaces require a fuel and a smeltable resource, such as iron ore, and output a smelted resource after a few seconds. The furnace can hold up to a stack of each three item types. Inserters can be used for automatically add or remove items.
+Stone furnaces require a fuel and a smeltable resource, such as iron ore, and output a smelted resource after a few seconds. The furnace can hold up to a stack of each of the three mentioned item types. Inserters can be used to automatically add fuel and smeltable items. Inserters can also remove smelted items, but not anything else. Stone furnaces are also ingredients for making various burner devices.
 
 # Burner mining drill
 A burner mining drills is a 2x2 machine that consumes burner fuels and collects ores from ore patches. It can only be placed on ore patches and its collection area consists of the four tiles that it covers. The mining drill's output chute drops mined ores on the left hand tile on its upper side, while the drill can be rotated to face any of four directions.
@@ -16,5 +16,9 @@ If there is nothing in front of the chute, the ore will fall on the floor and bl
 # Electric mining drill
 An electric mining drill functions just like a burner mining drill except for the following differences: It has a 3x3 size with its output chute in the middle of its front face, and its collection area is 5x5, centered on the center of the drill itself. It is twice as fast as the burner mining drill and it pollutes slightly less. It requires electrical energy (see Chapter 7), but it uses notably less energy than the burner drill uses burner fuel energy. It works slower if it is partially powered and it has three slots for adding modules.
 
+# Chests
+Chests are 1x1 crate-like entities that have no specific rotation. They provide the option to store items at a fixed location. Wooden chests have 16 storage slots, iron chests have 32 storage slots, and steel chests and their upgraded versions all have 48 storage slots. Like with the engineer's inventory, each slot in a chest can hold a partial or full stack of any item. Items can be added or removed from a chest either manually, or using any type of inserter that is located on one or more of its four sides. In addition, mining drills can directly drop ores into chests located in front of their output chutes.
+
+Chests cannot be moved until they are picked up and they can only be picked up when empty. If a chest is destroyed, all the items inside are lost. It is possible to restrict the inventory of a chest such that only some of its slots are available for use.
 
 # [Next page: "Chapter 4: Inserters part 1: Inserter logic and burner inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-4%3A-Inserters-part-1%3A-Inserter-logic-and-burner-inserters)
