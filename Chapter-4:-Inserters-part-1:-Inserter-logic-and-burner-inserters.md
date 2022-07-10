@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 3: Basic burner devices"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Basic-burner-devices)
+# [Previous page: "Chapter 3: Burner devices and some starting items"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Burner-devices-and-some-starting-items)
 
 
 
