@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 13 in progress: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13-in-progress%3A-Fluid-handling-part-2%3A-Storage-tanks%2C-pumps%2C-fluid-wagons%2C-and-barrels)
+# [Previous page: "Chapter 13: Fluid handling part 2: Flow rates, storage tanks, fluid wagons, pumps, and barrels"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13%3A-Fluid-handling-part-2%3A-Flow-rates%2C-storage-tanks%2C-fluid-wagons%2C-pumps%2C-and-barrels)
 
 # Obtaining and transporting oil
 Oil is extracted from the ground using pumpjacks, which can only be built on top of oil pools that are found already exposed in oil fields. Every oil pool has a yield percentage which translates to how much oil is extracted in each cycle of the pumpjack. This yield decreases as the pool gets drained, but it never reaches zero, meaning that you are guaranteed a trickling supply of crude oil in the late game, although usually it becomes inefficient enough for you to seek additional oil fields.
