@@ -24,6 +24,9 @@ Most machines require energy to work, either in the form of burner fuels or in t
 
 At the start of the game, the machine recipes available to you include several burner devices, transport belts, labs, and the machines required for setting up steam power.
 
+# Machine statuses
+Every production machine or building works continuously until it runs out of either energy, ingredients, or output space. A machine that is operating without issues, it is in "working" (green) status and also makes an audible sound as it runs. If a machine's output is full or if it has partial power, it has a warning (yellow) status about these issues, but it does not necessarily require attention and is able to keep running. If the machine is missing ingredients or is completely out of energy, it has a severe warning (red) status and may require attention because it ceases operation until the issue is resolved.
+
 # Technology and progression
 The first few hours of Factorio are about getting your bearings in your world and getting used to the Factorio Access controls. You'll want to set up automatic mining of iron, coal and stone, but you'll be required to manually mine those until you've put a burner mining drill on each of them. Iron and copper ore have to be smelted into plates to be usable for recipes. Then comes setting up steam power, and after that your first science lab. One of the first technologies unlocked is automation, which makes assembling machines available so that you can build systems to automatically produce later items for you at larger scales.
 
