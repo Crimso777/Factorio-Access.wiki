@@ -26,7 +26,7 @@
 
 [[Chapter 12: Cars and Trains]]
 
-[[Chapter 13 in progress: Fluid handling part 2: Storage tanks, pumps, fluid wagons, and barrels]]
+[[Chapter 13: Fluid handling part 2: Flow rates, storage tanks, fluid wagons, pumps, and barrels]]
 
 [[Chapter 14: Oil processing part 1: Transporting oil, basic oil processing, and early oil products]]
 
