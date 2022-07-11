@@ -16,7 +16,14 @@ This electric pole has a 2x2 size and a 4x4 supply area, meaning that it can onl
 A substation is a special type of electric pole that has a 2x2 size and a generous 18x18 supply area, which is the widest among all electric poles. Its wire reach is also 18, which means substations can only barely connect with each other without their supply areas overlapping if they are perfectly aligned with each other.
 
 # Solar panel
-A solar panel unit is a 3x3 group of solar panel blocks, and it generates electricity from daylight. Its output linearly decreases to zero in the evenings and then linearly increases to the maximum of 60 kilowatts in the mornings. Since days on Nauvis are considerably longer than nights, each solar panel supplies 42 kilowatts of power on average, and occasionally their output can be interrupted by clouds passing overhead. 
+A solar panel unit is a 3x3 group of solar panel blocks, and it generates electricity from daylight when connected to an electric network. Its output linearly decreases to zero in the evenings and then linearly increases to the maximum of 60 kilowatts in the mornings. Since days on Nauvis are considerably longer than nights, each solar panel supplies 42 kilowatts of power on average. The panels do not store any power and so electrical systems using them can run out of power unless they have accumulators or other power sources.
+
+Solar panels have the advantages of requiring no fuels and generating no pollution, and having minimal impact on the game performance. Their disadvantage is their relatively high cost in terms of raw materials and space usage.
+
+# Accumulator
+An accumulator is a 2x2 large electrical battery unit. It stores electric power by consuming it to recharge while the generation supply is greater than the demand. It releases electric power when the demand overtakes the generation supply. The charging and discharging speeds are capped at 300 kilowatts and the battery capacity is 5000 kilo-joules. The devices are 100% efficient and do not lose capacity over time.
+
+Accumulators are most commonly used alongside solar panels so that solar power systems supplies a factories without interruption. Hence they are key components of solar power plant designs. The exact ratio of accumulators needed to fully supply power through the night is 21 accumulators for every 25 solar panels, or approximately 4 for every 5.
 
 
 
