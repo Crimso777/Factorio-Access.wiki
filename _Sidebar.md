@@ -30,7 +30,7 @@
 
 [[Chapter 14: Oil processing part 1: Transporting oil, basic oil processing, and early oil products]]
 
-[[Chapter 15 in progress: Electricity part 2: Solar power, accumulators, and substations]]
+[[Chapter 15: Electricity part 2: Larger electric poles, solar power, and accumulators]]
 
 [[Chapter 16 in progress: Personal equipment part 1: Basics and early equipment]]
 
