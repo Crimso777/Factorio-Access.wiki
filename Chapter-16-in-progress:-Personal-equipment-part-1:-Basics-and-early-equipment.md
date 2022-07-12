@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 15 in progress: Electricity part 2: Solar power, accumulators, and substations"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15-in-progress%3A-Electricity-part-2%3A-Solar-power%2C-accumulators%2C-and-substations)
+# [Previous page: "Chapter 15: Electricity part 2: Larger electric poles, solar power, and accumulators"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15%3A-Electricity-part-2%3A-Larger-electric-poles%2C-solar-power%2C-and-accumulators)
 
 
 
