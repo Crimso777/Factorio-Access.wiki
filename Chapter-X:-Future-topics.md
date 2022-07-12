@@ -2,20 +2,28 @@
 
 
 
-# Future topics
+# Future chapters
 
-Note: Priority should be given to currently underfilled chapters.
+Chapter 19: Circuit networks
 
-List of future topics:
+Chapter 20: Pollution and enemies
 
-* Logistics robots part 1 - Personal logistics with logistics robots.
+Chapter 21: Combat basics, weapons, and capsules
 
-* Blueprints.
+Chapter 22: Armor and equipment
 
-* Construction robots.
+Chapter 23: Base defense 
 
-* Nuclear power.
+Chapter 24: Combat with vehicles
 
-* Logistics robots part 2 - Logistics systems
+Chapter 25: Construction robots
 
-* Personal equipment part 2 - ?
+Chapter 26: Logistic robots 
+
+Chapter 27: Nuclear energy
+
+Chapter 28: Beacons
+
+Chapter 29: Rocket construction
+
+Chapter 30: Late Game Features
