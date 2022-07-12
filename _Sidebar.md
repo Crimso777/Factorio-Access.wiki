@@ -32,7 +32,7 @@
 
 [[Chapter 15: Electricity part 2: Larger electric poles, solar power, and accumulators]]
 
-[[Chapter 16 in progress: Personal equipment part 1: Basics and early equipment]]
+[[Chapter 16: Blueprints and planners]]
 
 [[Chapter 17: Modules]]
 
