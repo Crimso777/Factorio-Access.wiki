@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 16 in progress: Personal equipment part 1: Basics and early equipment"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16-in-progress%3A-Personal-equipment-part-1%3A-Basics-and-early-equipment)
+# [Previous page: Chapter 16: "Blueprints and planners"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16%3A-Blueprints-and-planners)
 
 
 
