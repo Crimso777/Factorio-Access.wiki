@@ -39,7 +39,9 @@ Lakes of water come in all shapes and sizes on Nauvis. Water can be extracted in
 You can’t pass through water bodies, except for shallow water, which does not appear with default settings.
 
 # Tree
-Trees can be found alone or in groups of varying sizes. They absorb the pollution created by machines. They can easily be chopped (by mining them) to give you wood (by pressing X next to them) but there is no way to plant or restore trees. Wood can be used directly as burner device fuel, and it is needed for some basic recipes.
+Trees can be found alone or in groups of varying sizes. They absorb the pollution created by machines. They can easily be chopped (by mining them) to give you wood (by pressing X when right next to them) but there is no way to plant or restore trees. Wood can be used directly as burner device fuel, and it is needed for some basic recipes.
+
+When clearing a large area of trees, it is easier to switch to smooth walking mode via CTRL + W and then walking in a chosen direction and holding down X. This will make the engineer mine everything they encounter as they walk around, which in this case would be stopping to chop down every tree they encounter. If the engineer chops in straight lines. After making a pass, you can switch to tele-step or step mode via CTRL + W, to move one tile over, switch back , and clear in the other direction. You should be able to clear-cut large areas that way.
 
 # Rock
 Rocks can be found in some areas. They can be mined to give you large amounts of stone at once. Huge rocks also give you good amounts of coal, which can help a lot at the start of the game.
