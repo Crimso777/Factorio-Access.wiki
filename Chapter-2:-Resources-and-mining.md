@@ -39,10 +39,13 @@ Lakes of water come in all shapes and sizes on Nauvis. Water can be extracted in
 You can’t pass through water bodies, except for shallow water, which does not appear with default settings.
 
 # Tree
-Trees can be found alone or in groups of varying sizes. They absorb the pollution created by machines. They can easily be chopped to give you wood (by pressing X next to them) but there is no way to plant or restore trees. Wood can be used directly as burner device fuel, and it is needed for some basic recipes.
+Trees can be found alone or in groups of varying sizes. They absorb the pollution created by machines. They can easily be chopped (by mining them) to give you wood (by pressing X next to them) but there is no way to plant or restore trees. Wood can be used directly as burner device fuel, and it is needed for some basic recipes.
 
 # Rock
 Rocks can be found in some areas. They can be mined to give you large amounts of stone at once. Huge rocks also give you good amounts of coal, which can help a lot at the start of the game.
+
+# Spaceship wreckage pieces
+A few spaceship wreckage pieces are scattered around the crash site of the main spaceship wreck. They are safe to approach and mining them will clear them away. Some larger pieces contain salvageable resources such as iron plates. Many players like to keep the main spaceship wreck as a landmark.
 
 
 
