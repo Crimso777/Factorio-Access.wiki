@@ -14,9 +14,9 @@ Other entities in the game have inventories too. For example, chests can hold lo
 
 
 # Interacting with the world with the cursor
-The surface of Nauvis has various natural entities scattered around it and the engineer can fill it with additional artificial entities. As the engineer walks around, the entities pass in and out of their reach. The engineer is able to focus on one nearby entity at a time, and their focus is represented by the cursor. As the engineer moves around the world, they notice the entities immediately next to them and the cursor selects the last noticed entity. When an entity is selected, a number interactions may be possible, such as mining it or opening its inventory. 
+The surface of Nauvis has various natural entities scattered around it and the engineer can fill it with additional artificial entities. As the engineer walks around, the entities pass in and out of their reach. The engineer is able to focus on one nearby entity at a time, and their focus is represented by the cursor. As the engineer moves around the world, they notice the entities immediately next to them and the cursor selects the last noticed entity. When an entity is selected, a number interactions may be possible, such as mining it or opening its inventory. A mined entity gets picked up after holding X for some time and the relevant items enter the inventory.
 
-The engineer can also access their own inventory at any time, and select any item from it to hold with the cursor. An item held in the cursor has some interaction options as well, such as place-able machines being placed this way.
+The engineer can also access their own inventory at any time, and select any item from it to hold with the cursor. An item held in the cursor has some interaction options as well, such as place-able machines being rotated and placed this way.
 
 Another way to use the cursor is in cursor mode, which allows moving around the cursor without moving the engineer. Since the cursor can reach several tiles away, this may be useful for interacting with machines within reach while there are obstacles immediately in front of the engineer. The cursor can then be returned to the engineer, or the engineer can walk over to the cursor (or rather teleport to it).
 
