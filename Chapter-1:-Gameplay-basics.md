@@ -24,6 +24,8 @@ Most machines require energy to work, either in the form of burner fuels or in t
 
 At the start of the game, the machine recipes available to you include several burner devices, transport belts, labs, and the machines required for setting up steam power.
 
+Every machine has a number of inventory slots, which are usually filtered to allow only items related to their functions. The slots can store large amounts of items such as a stack each. When picking up a machine with items in it, the items will usually enter your inventory first, but if your inventory becomes full the machine and the remaining items stay where they are or spread across the ground in item form.
+
 # Machine statuses
 Every production machine or building works continuously until it runs out of either energy, ingredients, or output space. A machine that is operating without issues, it is in "working" (green) status and also makes an audible sound as it runs. If a machine's output is full or if it has partial power, it has a warning (yellow) status about these issues, but it does not necessarily require attention and is able to keep running. If the machine is missing ingredients or is completely out of energy, it has a severe warning (red) status and may require attention because it ceases operation until the issue is resolved.
 
