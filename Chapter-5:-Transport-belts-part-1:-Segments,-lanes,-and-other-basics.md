@@ -20,5 +20,7 @@ A sideloading junction is formed if you have two belt segments that both pour on
 A sideloading junction is useful when you have two belts with one item type each that you want to pour onto a single belt with a lane each for the two items. If you want to merge different belts without sideloading or losing any capacity, a splitter can be used instead of a sideloading junction.
 
 
+# Transport line analyzer tool
+This entry is yet to be written.
 
 # [Next page: "Chapter 6: Fluid handling part 1: Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6%3A-Fluid-handling-part-1%3A-Fluid-behavior-and-pipes)
