@@ -110,6 +110,12 @@ You can insert a single item by pressing Z, a full stack of the item by pressing
 Items that do not fit will stay in your inventory.
 
 
+#Cursor shortcut 4: The picker tool
+If the cursor is hovering over a machine and you have more of the same machine in your inventory, you can grab in hand the stack in your inventory by pressing SHIFT + Q.
+
+The picker tool also has a couple unique shortcuts. For example if you select ore on the ground and press SHIFT + Q you will automatically get a mining drill in hand from the inventory.
+
+
 # Crafting
 Crafting is the combining items to make new items after some time using a recipe. You can craft items anywhere by simply opening your inventory and pressing TAB to navigate to the crafting menu. The crafting menu shows all the available recipes. You can only craft the recipes you know and you can unlock new recipes via technology research. 
 
