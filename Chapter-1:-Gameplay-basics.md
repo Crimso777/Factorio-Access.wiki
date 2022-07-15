@@ -1,5 +1,11 @@
 # [Previous page: "Home"](https://github.com/Crimso777/Factorio-Access/wiki/Home)
 
+# Starting the game
+Be sure to have your screen reader running before starting the launcher. The game can be started by running launcher.exe inside the Factorio folder. This will open the custom starting menu. You can create a new savegame or continue an old one. Afterwards, the game will start loading, as indicated by the Factorio music riff. 
+
+Loading time can take anywhere between 10 seconds and a few minutes, depending on your computer specs, whether the game was recently updated, and also the graphics settings. The game is ready to play when you start hearing ambient sounds.
+
+Every game session must start with callibration. All you have to do is first press TAB and then press SPACE. Unfortunately, most other inputs during callibration can crash the game and require a restart.
 
 # Items
 Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, place them, process them, or use them. Engineers, chests, and machines can hold various items, each with their own inventory. Most item types can "stack", meaning that several of them can be put into a single item slot before another item slot is required. Items are initially in the form of item entities. Some items can also be deployed, like throwing grenades.
