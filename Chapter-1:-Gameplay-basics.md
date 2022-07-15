@@ -91,6 +91,8 @@ It is much easier to precisely place entities when in cursor mode, because you c
 
 If you want to deploy a new entity exactly next to the output of an already-placed entity, cursor mode is again helpful because you can use it to locate the output tile of the already-placed entity and count tiles to place the second entity.
 
+Some deployed entities can be rotated, such as mining drills. You can deploy an entity in hand by 90 degrees by pressing R. Similarly, you can rotate an entity on the ground by selecting it with the cursor and pressing R. The reader will announce the current rotation of the entity after every press.
+
 
 # Cursor shortcut 1: The quickbar
 Some items such as coal will be needed frequently. You can use the quickbar to make them easy to get in hand. To add an item to the quickbar, select it at the inventory and then press CONTROL + NUMBER for any number from 1 to 9. Now that the quickbar is set, every time you press the respective number key, the item will come to your hand from your inventory if you have any of it. You can press the same number again to put the item away.
@@ -110,7 +112,7 @@ You can insert a single item by pressing Z, a full stack of the item by pressing
 Items that do not fit will stay in your inventory.
 
 
-#Cursor shortcut 4: The picker tool
+# Cursor shortcut 4: The picker tool
 If the cursor is hovering over a machine and you have more of the same machine in your inventory, you can grab in hand the stack in your inventory by pressing SHIFT + Q.
 
 The picker tool also has a couple unique shortcuts. For example if you select ore on the ground and press SHIFT + Q you will automatically get a mining drill in hand from the inventory.
