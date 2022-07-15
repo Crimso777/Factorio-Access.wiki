@@ -29,4 +29,30 @@ When a steam engine has steam inside it and is connected to an electric system w
 A single steam engine can produce 900 kilowatts of power, which means one or two steam engines are enough for a basic early game electric system. However, eventually a base tends to require the power equivalent of dozens of steam engines and so other power sources may become more preferable.
 
 
+# Instructions for setting up boilers and steam engines
+
+1. Make sure to have a large clear area to set up the machines. Notably, choose a spot a little far from the water side so that there is space. 
+
+2. You can determine that an area is clear by setting the scanner to read ALL entities and running it once. When sorted by distance, if the nearest entity is more than 10 tiles away, it means you have about 10 tiles of free space in a circle around you.
+
+3. Place the 3x2 boiler without rotating it so that you know that the steam output is facing north and the water inputs are on the west and east sides.
+
+4. Move to the south of the boiler, just next to it. 
+
+5. Grab the 3x5 steam engine from your inventory and enable cursor mode so that you hold it freely and from the top left corner. Note that the graphical preview of cursor mode is incorrect.
+
+6. Move the cursor to the upper middle tile of the boiler. The reader should identify this tile as an output. Note that the reader identifies the water outputs too but it calls them inputs as well, while the steam output is exclusively an output.
+
+7. Move the cursor 1 to the west so that the center of the steam engine preview is now aligned with the boiler steam output. Note that the graphical preview of cursor mode is incorrect.
+
+8. Move the cursor north 5 tiles so that the entire length of the steam engine has passed the boiler and they are now end to end.
+
+9. Try to place the steam engine. Ideally, this should work. If not, there may be obstacles in the area north of the boiler. You can go there and check with the scanner.
+
+10. Assuming you set up the offshore pump nearby, connect water pipes to the boiler from its east or west side, from the southern corner. 
+
+11. Add wood or coal to the boiler. If everything is correct, you should now hear the boiler work for a few seconds until the steam storage fills up.
+
+12. To test the steam engine, add a small electric pole directly east or west of it. Then add a regular electric inserter next to the electric pole to create a tiny continuous electric demand. If everything is correct, you should now hear the steam engine running nonstop at minimum speed.
+
 # [Next page: "Chapter 8: Technology tree, labs, and science packs"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8%3A-Technology-tree%2C-labs%2C-and-science-packs)
