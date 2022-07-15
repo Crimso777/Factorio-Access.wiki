@@ -8,8 +8,22 @@ Loading time can take anywhere between 10 seconds and a few minutes, depending o
 Every game session must start with callibration. All you have to do is first press TAB and then press SPACE. Unfortunately, most other inputs during callibration can crash the game and require a restart.
 
 
+# Entities
+The surface of the planet is covered in entities. Most of them are natural entities such as trees and rocks, but the engineer can add their own artificial entities such as machines. Most entities are fixed in place such that they can only be picked up as items or destroyed. Moving entities can include fish, vehicles, robots, or enemies (if enabled). Apart from entities, the surface of the planet has various terrain types such as dirt, grass, or sand.
+
+
+# Items
+Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, place them, process them, or use them. Entities with inventories, such as chests or machines, can hold items. 
+
+Thanks to video game logic or perhaps space age technology, all items can exist in the convenient form of item entities, despite normally weighing up to a few tons. Item entities are always small enough to fit into the engineer's hand and can be dropped on the floor by pressing Z when holding them and be picked up by pressing F when standing near them if they are in this form. Individual item entities can also be moved by transport belts and inserters.
+
+Inside inventories, most item types can "stack", meaning that several of them can be put into a single item slot before the slot is full. 
+
+Some items can also be deployed as regular entities, like machines carried in the inventory being placed down as machine entities.
+
+
 # Navigation
-The engineer can perceive the world using either the cursor, which is a representation of their attention, or by running the scanner, which is a smart tool that they carry on them at all times. The scanner tool identifies and reports entities within a medium distance. The world consists mostly of entities that are fixed in place, while some of the moving entities can be fish, vehicles, robots, items on transport belts, or enemies (if enabled).
+The engineer can perceive the world using either the cursor, which is a representation of their attention, or by running the scanner, which is a smart tool that they carry on them at all times. The scanner tool identifies and reports entities within a medium distance. 
 
 The world is divided by the navigation system into a grid of square tiles, each about a meter wide. Every tile has coordinates. The zero, zero point of this grid is the tile you start on, just below the crashed spaceship. Pressing K will report the cursor coordinates, which usually is the tile that you are currently facing. Every entity has coordinates on the navigation grid. These coordinates can be used to locate entities or calculate distances between them. 
 
@@ -19,7 +33,7 @@ You can toggle between different walking modes by pressing CTRL + W. Mode 1 is t
 
 
 # The entity scanner
-The engineer's portable scanner recharges using solar power such that it never runs low on power. It identifies and reports nearby entities. Run the scanner by pressing END. This will index all entities within about 100 tiles. The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the ordering. You can cycle through the list using PAGE UP and PAGE DOWN or reread the currently selected entity by pressing HOME. If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you hold SHIFT you can cycle between distance mode and counter mode. 
+The engineer's portable scanner identifies and reports nearby entities and always has enough power to work. Run the scanner by pressing END. This will index all entities within about 100 tiles. The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the ordering. You can cycle through the list using PAGE UP and PAGE DOWN or reread the currently selected entity by pressing HOME. If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you hold SHIFT you can cycle between distance mode and counter mode. 
 
 You can also press CONTROL + HOME to move the cursor to the selected entity, although cursor interactions are very limited for entities that are more than about 8 tiles away. The cursor can report the entity coordinates by pressing K and it can be returned by pressing J.
 
@@ -41,13 +55,7 @@ Normally, the cursor moves with you and hovers on the tile you are facing. Howev
 
 While the detached cursor can move as far away as you want, most cursor-based interactions with entities can only happen within the reach of the engineer, which is approximately 8 tiles. The cursor can be returned back to the engineer by pressing J and you can switch back to walking mode by pressing I.
 
-Cursor Mode is useful for times like when you want to manually scan an area near you, such as when locating which corner of a building has an output interface. The mode also helps when you want to precisely place down a building, or to interact with entities you cannot directly reach due to having obstacles in the way.
-
-
-# Items
-Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, place them, process them, or use them. Engineers, chests, and machines can hold various items, each with their own inventory. Most item types can "stack", meaning that several of them can be put into a single item slot before another item slot is required. Items are initially in the form of item entities. Some items can also be deployed, like throwing grenades.
-
-All items can exist as item entities. Item entities are smaller than one tile in size and can be placed on the floor by pressing Z when holding them and picked up by pressing F when standing near them. Individual item entities can also be moved by transport belts and inserters.
+Cursor Mode is useful for times like when you want to manually scan an area near you, such as when locating which corner of a building has an output interface. The mode also helps when you want to precisely place down a machine in hand, or to interact with entities you cannot directly reach due to having obstacles in the way.
 
 
 # Inventory
@@ -64,6 +72,34 @@ When selecting an item, you can press L to read its description. If the item can
 You can take a selected item in your hand by pressing LEFT BRACKET. The item in hand will now occupy the cursor. If you try to take a different item, the item already in hand will return to the inventory. Be sure to close the inventory when you have picked up an item by pressing E again.
 
 Other entities in the game have inventories too. For example, chests can hold lots of different items of any type, while machines tend to have inventory slots reserved for items with special functions, like a furnace having one slot each for the ore input, smelted output, and fuel. Entity inventories can also be navigated using W A S D. Selected items can be picked up to your hand using LEFT BRACKET and put into your own inventory by pressing SHIFT + Q.
+
+
+# Items in hand
+The item in hand is held by the cursor. Usually an item comes to hand by picking it out of an inventory using LEFT BRACKET, or by using a shortcut. 
+
+You can query the item currently in hand by pressing Q. You can put it away by pressing SHIFT + Q and it is returned to the inventory.
+
+
+# Deploying items
+If the item in hand is deployable, the cursor will automatically be trying to place it as a deployed entity. 
+
+Since you cannot place entities on the tile you stand on, you may need to move out of the way of machines you are trying to place on a precise spot.
+
+In walking mode, if you are facing south or east, the cursor in front of you will hold the top left corner of the entity preview. If you are facing west, it will hold the top right corner. If you are facing north, it will hold the bottom left corner. 
+
+It is much easier to precisely place entities when in cursor mode, because you can walk out of the way and just let the cursor drop the item. In cursor mode, the cursor always holds the top left corner of the entity preview (despite visual bugs). You can also use the cursor co-ordinates (by pressing K) for assistance.
+
+If you want to deploy a new entity exactly next to the output of an already-placed entity, cursor mode is again helpful because you can use it to locate the output tile of the already-placed entity and count tiles to place the second entity.
+
+
+# Cursor shortcut 1: The quickbar
+Some items such as coal will be needed frequently. You can use the quickbar to make them easy to get in hand. To add an item to the quickbar, select it at the inventory and then press CONTROL + NUMBER for any number from 1 to 9. Now that the quickbar is set, every time you press the respective number key, the item will come to your hand from your inventory if you have any of it. You can press the same number again to put the item away.
+
+
+# Cursor shortcut 2: Fast pickups with the cursor
+If your hand is empty and the cursor hovers over an entity, you can instantly pick up items from the entity's automatically designated output slots, such as the output slot of a furnace, or all slots of a chest. 
+
+You can pick up output all items that you can fit in your inventory by pressing CONTROL + LEFT BRACKET, or up to half of all output items in the entity by pressing CONTROL + RIGHT BRACKET. 
 
 
 # Crafting
