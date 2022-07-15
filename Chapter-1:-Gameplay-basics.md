@@ -7,6 +7,23 @@ Loading time can take anywhere between 10 seconds and a few minutes, depending o
 
 Every game session must start with callibration. All you have to do is first press TAB and then press SPACE. Unfortunately, most other inputs during callibration can crash the game and require a restart.
 
+
+# Navigation
+The engineer can perceive the world using either the cursor, which is a representation of their attention, or by running the scanner, which is a smart tool that they carry on them at all times. The scanner tool perfectly identifies and reports entities within a medium distance.
+
+The world is divided by the navigation system into a grid of square tiles, each about a meter wide. Every tile has coordinates. The zero, zero point of this grid is the tile you start on, just below the crashed spaceship. Pressing K will report the cursor coordinates, which usually is the tile that you are currently facing. Every entity has coordinates on the navigation grid. These coordinates can be used to locate entities or calculate distances between them. 
+
+The engineer can walk around using W A S D. By default, this is in telestep mode, where the engineer turns or walks one tile per tap. As you walk, the cursor always moves to the tile in front of you and announces what is there. This way you can find entities around you. When you turn to a new direction, the cursor looks at the tile in front of you once again. You can walk over most tiles, such as dirt or grass. You will be warned about tiles that you cannot walk onto. 
+
+You can toggle between different walking modes by pressing CTRL + W. Mode 1 is the telestep mode previously described. Mode 2 is like telestep mode but the engineer takes full steps instead of hopping. Mode 3 is smooth walking, where the engineer will move similarly to in a sighted game. The player will be notified if they run into something, but otherwise will not be notified of entities they are passing. Very fast, and great for getting around! Many instructions in the wiki assume you use Mode 1 or Mode 2 by default.
+
+
+# The entity scanner
+The engineer's portable scanner recharges using solar power such that it never runs low on power. It identifies and reports nearby entities. Run the scanner by pressing END. This will index all entities within about 100 tiles. The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the ordering. You can cycle through the list using PAGE UP and PAGE DOWN or reread the currently selected entity by pressing HOME. If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you hold SHIFT you can cycle between distance mode and counter mode. 
+
+You can also press CONTROL + HOME to move the cursor to the selected entity, although cursor interactions are very limited for entities that are more than about 8 tiles away. The cursor can be returned by pressing J.
+
+
 # Items
 Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, place them, process them, or use them. Engineers, chests, and machines can hold various items, each with their own inventory. Most item types can "stack", meaning that several of them can be put into a single item slot before another item slot is required. Items are initially in the form of item entities. Some items can also be deployed, like throwing grenades.
 
@@ -29,10 +46,7 @@ Another way to use the cursor is in cursor mode, which allows moving around the 
 For more about controls, see the [readme file](https://github.com/Crimso777/Factorio-Access#readme).
 
 
-# The entity scanner
-The engineer navigates on the surface of Nauvis by dividing it into a coordinate grid with square tiles, with the origin point being close to the crash site. Therefore every entity has coordinates on this grid. These coordinates can be used to locate entities or calculate distances between them. The engineer has a scanner tool that perfectly identifies and reports entities within a medium distance. After running a scan, the engineer can cycle through the list of identified entities and possibly select one with the cursor. The scanner can report the coordinates of an entity on the grid, or it can report its distance in terms of a direction and tile count.
 
-For more about controls, see the [readme file](https://github.com/Crimso777/Factorio-Access#readme).
 
 
 # Crafting
