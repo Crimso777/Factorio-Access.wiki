@@ -9,7 +9,7 @@ Every game session must start with callibration. All you have to do is first pre
 
 
 # Navigation
-The engineer can perceive the world using either the cursor, which is a representation of their attention, or by running the scanner, which is a smart tool that they carry on them at all times. The scanner tool perfectly identifies and reports entities within a medium distance.
+The engineer can perceive the world using either the cursor, which is a representation of their attention, or by running the scanner, which is a smart tool that they carry on them at all times. The scanner tool identifies and reports entities within a medium distance. The world consists mostly of entities that are fixed in place, while some of the moving entities can be fish, vehicles, robots, items on transport belts, or enemies (if enabled).
 
 The world is divided by the navigation system into a grid of square tiles, each about a meter wide. Every tile has coordinates. The zero, zero point of this grid is the tile you start on, just below the crashed spaceship. Pressing K will report the cursor coordinates, which usually is the tile that you are currently facing. Every entity has coordinates on the navigation grid. These coordinates can be used to locate entities or calculate distances between them. 
 
@@ -21,7 +21,27 @@ You can toggle between different walking modes by pressing CTRL + W. Mode 1 is t
 # The entity scanner
 The engineer's portable scanner recharges using solar power such that it never runs low on power. It identifies and reports nearby entities. Run the scanner by pressing END. This will index all entities within about 100 tiles. The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the ordering. You can cycle through the list using PAGE UP and PAGE DOWN or reread the currently selected entity by pressing HOME. If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you hold SHIFT you can cycle between distance mode and counter mode. 
 
-You can also press CONTROL + HOME to move the cursor to the selected entity, although cursor interactions are very limited for entities that are more than about 8 tiles away. The cursor can be returned by pressing J.
+You can also press CONTROL + HOME to move the cursor to the selected entity, although cursor interactions are very limited for entities that are more than about 8 tiles away. The cursor can report the entity coordinates by pressing K and it can be returned by pressing J.
+
+
+# Interacting with entities
+Manually interacting with an entity almost always requires first selecting it with the cursor, which represents the engineer's attention and is by default selecting the tile the engineer faces. When the cursor identifies an entity, it is announced and the entity is considered as selected. 
+
+For a selected entity, number of interactions may be possible such as reading its coordinates, opening its inventory, mining / collecting it, or moving items quickly into or out of it with cursor shortcuts.
+
+To attempt to mine or pick up an entity, press and hold X. It may take a few seconds to pick up an entity and a sound queue is heard when the engineer is successful.
+
+To get the coordinates of the entity press K, which gives the cursor coordinates.
+
+For entities with interfaces, press LEFT BRACKET to open the interface and E to close it. The interfaces provide further information and interaction options. Often, the interfaces includes an inventory.
+
+
+# Cursor mode
+Normally, the cursor moves with you and hovers on the tile you are facing. However, sometimes it is more useful to move the cursor without moving yourself. You can do this by switching to Cursor Mode by pressing I. The cursor will begin where it last was, but now pressing W A S D moves the cursor instead of you. 
+
+While the detached cursor can move as far away as you want, most cursor-based interactions with entities can only happen within the reach of the engineer, which is approximately 8 tiles. The cursor can be returned back to the engineer by pressing J and you can switch back to walking mode by pressing I.
+
+Cursor Mode is useful for times like when you want to manually scan an area near you, such as when locating which corner of a building has an output interface. The mode also helps when you want to precisely place down a building, or to interact with entities you cannot directly reach due to having obstacles in the way.
 
 
 # Items
@@ -31,22 +51,19 @@ All items can exist as item entities. Item entities are smaller than one tile in
 
 
 # Inventory
-The engineer has a fairly large inventory that can hold thousands of items. The inventory is divided into a few dozen slots, where each slot can only hold a single item type at a time. Items of the same type are stacked together into the first available slot. Once a stack is full, items of the same type will start filling a new slot. Maximum stack sizes vary per item. As notable examples, ores have a stack size of 50, and metal plates have a stack size of 100. Also, the engineer's inventory is automatically sorted by item type.
+The engineer has a fairly large inventory that can hold thousands of items. Press E to open the inventory at any time. 
 
-Other entities in the game have inventories too. For example, chests can hold lots of different items of any type, while machines tend to have inventory slots reserved for items with special functions, like a furnace having one slot each for the ore input, smelted output, and fuel.
+It is a grid of slots that is 10 wide and about 20 high, with every slot taking up one type of item at a time. Items you have will always fill into the slots in a sorted order, starting from the top left. 
 
+You can move along slots with W A S D. Each slot will announce the item in it, give some details, and a count. 
 
-# Interacting with the world with the cursor
-The surface of Nauvis has various natural entities scattered around it and the engineer can fill it with additional artificial entities. As the engineer walks around, the entities pass in and out of their reach. The engineer is able to focus on one nearby entity at a time, and their focus is represented by the cursor. As the engineer moves around the world, they notice the entities immediately next to them and the cursor selects the last noticed entity. When an entity is selected, a number of interactions may be possible, such as mining it or opening its inventory. A mined entity gets picked up after holding X for a few seconds and the relevant items enter the inventory. Sadly, there is no sound feedback about an entity being slowly picked up.
+A limited number of each item can stack into the same slot, so items you have a lot of will take up multiple slots. Different items have different stack sizes, such as ores having 50 and metal plates having 100.
 
-The engineer can also access their own inventory at any time, and select any item from it to hold with the cursor. An item held in the cursor has some interaction options as well, such as place-able machines being rotated and placed this way. Items picked up from the inventories of machines are also held by the cursor. An item is picked up from an inventory by navigating to its slot via W A S D and then pressing LEFT BRACKET. An item in hand is returned to the inventory by pressing SHIFT + Q.
+When selecting an item, you can press L to read its description. If the item can be placed, you will first here the dimensions of its entity, such as 2x2. 
 
-Another way to use the cursor is in cursor mode, which allows moving around the cursor without moving the engineer. Since the cursor can reach several tiles away, this may be useful for interacting with machines within reach while there are obstacles immediately in front of the engineer. The cursor can then be returned to the engineer.
+You can take a selected item in your hand by pressing LEFT BRACKET. The item in hand will now occupy the cursor. If you try to take a different item, the item already in hand will return to the inventory. Be sure to close the inventory when you have picked up an item by pressing E again.
 
-For more about controls, see the [readme file](https://github.com/Crimso777/Factorio-Access#readme).
-
-
-
+Other entities in the game have inventories too. For example, chests can hold lots of different items of any type, while machines tend to have inventory slots reserved for items with special functions, like a furnace having one slot each for the ore input, smelted output, and fuel. Entity inventories can also be navigated using W A S D. Selected items can be picked up to your hand using LEFT BRACKET and put into your own inventory by pressing SHIFT + Q.
 
 
 # Crafting
