@@ -71,7 +71,15 @@ When selecting an item, you can press L to read its description. If the item can
 
 You can take a selected item in your hand by pressing LEFT BRACKET. The item in hand will now occupy the cursor. If you try to take a different item, the item already in hand will return to the inventory. Be sure to close the inventory when you have picked up an item by pressing E again.
 
-Other entities in the game have inventories too. For example, chests can hold lots of different items of any type, while machines tend to have inventory slots reserved for items with special functions, like a furnace having one slot each for the ore input, smelted output, and fuel. Entity inventories can also be navigated using W A S D. Selected items can be picked up to your hand using LEFT BRACKET and put into your own inventory by pressing SHIFT + Q.
+
+# Entity inventories
+Non-player entities in the game can have inventories too. For example, chests can hold lots of different items of any type, while machines tend to have inventory slots reserved for items with special functions, like a furnace having one slot each for the ore input, smelted output, and fuel.
+ 
+An entity inventory is opened along with its interface by selecting it with the cursor and pressing LEFT BRACKET. Entity inventories can be navigated using W A S D. 
+
+The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item you press SHIFT + LEFT BRACKET and the item automatically moves to the applicable slot in the other inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot and you can smart insert the furnace smelted output into your inventory.
+
+Alternatively, selected items can be picked up to your hand using LEFT BRACKET. Then you can put them into a selected slot by pressing LEFT BRACKET or you can move them into your own inventory by pressing SHIFT + Q.
 
 
 # Items in hand
