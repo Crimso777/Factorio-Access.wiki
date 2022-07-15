@@ -96,16 +96,34 @@ If you want to deploy a new entity exactly next to the output of an already-plac
 Some items such as coal will be needed frequently. You can use the quickbar to make them easy to get in hand. To add an item to the quickbar, select it at the inventory and then press CONTROL + NUMBER for any number from 1 to 9. Now that the quickbar is set, every time you press the respective number key, the item will come to your hand from your inventory if you have any of it. You can press the same number again to put the item away.
 
 
-# Cursor shortcut 2: Fast pickups with the cursor
+# Cursor shortcut 2: Fast item pickups with the cursor
 If your hand is empty and the cursor hovers over an entity, you can instantly pick up items from the entity's automatically designated output slots, such as the output slot of a furnace, or all slots of a chest. 
 
 You can pick up output all items that you can fit in your inventory by pressing CONTROL + LEFT BRACKET, or up to half of all output items in the entity by pressing CONTROL + RIGHT BRACKET. 
 
 
-# Crafting
-Crafting in Factorio is the process of combining ingredient items to make product items after a specified amount of time. It can be done anywhere without and requiring specific tools or a workbench. You can only craft an item if you know its recipe, which requires having the necessary technology unlocked. It has to be done manually until automation is unlocked, by selecting the recipe from the crafting menu and hitting. If sufficient resources are available, the selected recipe is added to the manual crafting queue. Items reserved for crafts in the queue are removed from the inventory and the new item is added to the inventory once its crafting is complete. Recipes in the crafting queue can be unqueued before they are completed, which fully refunds the ingredients. You can also queue or unqueue multiple instances of a recipe at once.
+# Cursor shortcut 3: Fast item loading with the cursor
+If you have an item in hand and the cursor hovers over an entity, you can insert one or many of the item into the entity without opening its interface. For this to work, the entity needs to have an available slot for the item in hand, such as a furnace having a slot available for some coal in hand. 
 
-Manual crafting has the advantage of the engineer automatically adding to the crafting queue of all intermediate recipes if they decide to craft a complex item, as long as they are holding enough raw materials to eventually make the final item. However, the issues with manual crafting are that the engineer can work on only one recipe at a time and some recipes can only be crafted by specialized machines. Assembling machines are the key machines for automated crafting and they are unlocked shortly after setting up electricity and research. Each machine can run in parallel, although they can be configured to run only one recipe repeatedly until they are manually reconfigured. More information about assembling machines and automated crafting is available in Chapter 11.
+You can insert a single item by pressing Z, a full stack of the item by pressing SHIFT + LEFT BRACKET,  half a stack of the item by pressing SHIFT + RIGHT BRACKET, or all of the item that can fit in by pressing CONTROL + LEFT BRACKET. 
+
+Items that do not fit will stay in your inventory.
+
+
+# Crafting
+Crafting is the combining items to make new items after some time using a recipe. You can craft items anywhere by simply opening your inventory and pressing TAB to navigate to the crafting menu. The crafting menu shows all the available recipes. You can only craft the recipes you know and you can unlock new recipes via technology research. 
+
+You can navigate the crafting menu using W A S D, where W and S switches between the four main item categories, and A and D switches between recipes within a category. When you select a crafting recipe, the reader will give its name and how many of it you can craft with the ingredients in your inventory. Pressing K will tell how many of each ingredient you need for one craft. 
+
+You can begin to craft one instance of the recipe by pressing LEFT BRACKET, or five instances by pressing RIGHT BRACKET. If sufficient resources are available, the selected recipe is added to the manual crafting queue. Items reserved for craft instances in the queue are removed from the inventory and the new item is added to the inventory once its crafting is complete. 
+
+The crafting queue can be found by pressing TAB again. Recipes in the crafting queue can be canceled before they are completed, if you are fast enough. This can be done by selecting them and pressing LEFT BRACKET, which fully refunds the ingredients. You can also cancel five instances at once by pressing RIGHT BRACKET.
+
+You can continue doing other things while manual crafting continues in the background. Crafting by hand is also set up in a smart way such that if you need intermediate items for a recipe and you don't have them but you have the ingredients for them, every intermediate recipe instance required will automatically be added to your crafting queue for you. For example, you can select to craft a burner mining drill while you have only iron plates. The gear wheels needed are added to the crafting queue automatically.
+
+The main issue with manual crafting is that the engineer can work on only one recipe instance at a time. Therefore automating the crafting process with machines is preferable, after you unlock assembling machines via research. You can run multiple machines in parallel and if you set up enough automation, hand crafting becomes rarely needed. More information about assembling machines and automated crafting is available in Chapter 11.
+
+Another limitation of crafting by hand is that some recipes such as chemical recipes requiring specialized buildings.
 
 
 # Machines and buildings
