@@ -58,6 +58,11 @@ While the detached cursor can move as far away as you want, most cursor-based in
 Cursor Mode is useful for times like when you want to manually scan an area near you, such as when locating which corner of a building has an output interface. The mode also helps when you want to precisely place down a machine in hand, or to interact with entities you cannot directly reach due to having obstacles in the way.
 
 
+# Modular cursor
+By default the cursor selects one tile at a time, but in cursor mode, it can be resized to scan larger areas. The size can be changed with CONTROL + I and with CONTROL + SHIFT + I.
+
+This new entry needs to be expanded!
+
 # Inventory
 The engineer has a fairly large inventory that can hold thousands of items. Press E to open the inventory at any time. 
 
