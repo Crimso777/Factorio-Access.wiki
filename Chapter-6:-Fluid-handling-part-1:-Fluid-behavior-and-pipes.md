@@ -11,7 +11,11 @@ Fluids are not supposed to mix with each other and so many actions that would le
 
 
 # Pipe
-Regular pipe units are 1x1 and are placed on the surface. They automatically connect with adjacent pipe units or pipe interfaces in up to four directions at the same time. There is no way to make adjacent regular pipes not connect up, which often leads to the requirement of spacing apart pipelines that contain different fluids. The engineer is unable to walk over or through regular through pipes.
+Regular pipe units are 1x1 and are placed on the surface. They automatically connect with adjacent pipe units or pipe interfaces in up to four directions at the same time. There is no way to make adjacent regular pipes **not** connect up, which often leads to the requirement of spacing apart pipelines that contain different fluids. 
+
+Pressing LEFT BRACKET on a selected pipe will open its interface and navigating on the interface will announce which fluid type is in the pipe and its amount.
+
+The engineer is unable to walk over or through regular pipes, which means that it is useful to move parts of long pipes underground.
 
 # Pipe to ground / underground pipe
 Pipe to ground units are 1x1 and are also placed on the surface. They have fronts, which are the only faces where other pipes can connect, and they have backs which disappear into the ground. These pipes to ground allow you to build underground pipe segments. The underground segments must be straight and they are defined when the back faces of two pipes to ground are facing each other. Underground pipe segments are built for free and can be up to 10 tiles long and they can overlap with each other without mixing fluids. The engineer is able to walk and place other things over underground pipe segments. The underground segments can also pass under cliffs, ore patches, and water bodies without a problem.
