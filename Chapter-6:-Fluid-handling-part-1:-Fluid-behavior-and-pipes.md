@@ -17,12 +17,17 @@ Pressing LEFT BRACKET on a selected pipe will open its interface and navigating 
 
 The engineer is unable to walk over or through regular pipes, which means that it is useful to move parts of long pipes underground.
 
+
 # Pipe to ground / underground pipe
 Pipe to ground units are 1x1 and are also placed on the surface. They have fronts, which are the only faces where other pipes can connect, and they have backs which disappear into the ground. These pipes to ground allow you to build underground pipe segments. The underground segments must be straight and they are defined when the back faces of two pipes to ground are facing each other. Underground pipe segments are built for free and can be up to 10 tiles long and they can overlap with each other without mixing fluids. The engineer is able to walk and place other things over underground pipe segments. The underground segments can also pass under cliffs, ore patches, and water bodies without a problem.
+
 
 # Offshore pump
 This water supply pump requires no fuel or electricity to operate. Its size is 2x2 and it can only be placed next to water tiles, with a fussy placement that requires a straight shore line. The pump has pipes that disappear into the water and it outputs 1200 units of water per second out of its back side, which faces away from the waterfront, through a pipe interface that connects to only one of the two tiles on its back.
 
+
+# Tips for setting up an offshore pump
+This new entry is yet to be written.
 
 
 # [Next page: "Chapter 7: Electricity part 1: Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7%3A-Electricity-part-1%3A-Basics%2C-power-distribution%2C-and-steam-power)
