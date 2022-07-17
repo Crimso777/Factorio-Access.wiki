@@ -39,7 +39,7 @@ Lakes of water come in all shapes and sizes on Nauvis. Water can be extracted in
 You can’t pass through water bodies, except for shallow water, which does not appear with default settings.
 
 # Tree
-Trees can be found alone or in groups of varying sizes. They absorb the pollution created by machines. They can easily be chopped (by mining them) to give you wood (by pressing X when right next to them) but there is no way to plant or restore trees. Wood can be used directly as burner device fuel, and it is needed for some basic recipes.
+Trees can be found alone or in groups of varying sizes. They absorb the pollution created by machines. They can easily be chopped (by mining them) to give you wood (by pressing X when right next to them) but there is no way to plant or restore trees. Wood can be used directly as burner device fuel, and it is needed for some basic recipes. Cutting trees leaves behind stumps, which are automatically cleared away if a building is placed over them. Along with live trees, there can also be fallen trees and dead tree trunks around, which are also sources for wood.
 
 When clearing a large area of trees, it is easier to switch to smooth walking mode via CTRL + W and then walking in a chosen direction and holding down X. This will make the engineer mine everything they encounter as they walk around, which in this case would be stopping to chop down every tree they encounter. If the engineer chops in straight lines. After making a pass, you can switch to tele-step or step mode via CTRL + W, to move one tile over, switch back , and clear in the other direction. You should be able to clear-cut large areas that way.
 
@@ -47,8 +47,15 @@ When clearing a large area of trees, it is easier to switch to smooth walking mo
 Rocks can be found in some areas. They can be mined to give you large amounts of stone at once. Huge rocks also give you good amounts of coal, which can help a lot at the start of the game.
 
 # Spaceship wreckage pieces
-A few spaceship wreckage pieces are scattered around the crash site of the main spaceship wreck. They are safe to approach and mining them will clear them away. Some larger pieces contain salvageable resources such as iron plates. Many players like to keep the main spaceship wreck as a landmark.
+A few spaceship wreckage pieces are scattered around the crash site of the main spaceship wreck. They are safe to approach after the audible burning ends, and mining them (with X) will clear them away. Some larger pieces contain salvageable resources such as iron plates. Many players like to keep the main spaceship wreck as a landmark.
 
+# Other surface entities
+Apart from natural resources, the surface of the planet also contains cliffs, small foliage that you cannot interact with, and enemy biter bases.
 
+# Cliffs
+Cliffs can be found around the world, sometime making long ridges. Cliffs have no use apart from being natural barriers that cannot be mined or fallen from. This can be helpful when building defenses but they can get in the way of construction. Cliffs in an area can be removed using cliff explosives, which are unlocked sometime after oil processing.
+
+# Terrain tiles
+The terrain in Factorio has areas of grass, areas of sand, and areas of dirt. Grass and sand are almost never adjacent to each other, and they instead have gradients of various dirt types in between. The most sandy dirt is Dirt One and the most grassy dirt is Dirt Seven and values in between are in between. This knowledge can help with navigation. For example, if you know you have mostly sand to the east and mostly grass to the west, the current dirt number under you can give you a sense of where you are.
 
 # [Next page: "Chapter 3: Burner devices and some starting items"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Burner-devices-and-some-starting-items)
