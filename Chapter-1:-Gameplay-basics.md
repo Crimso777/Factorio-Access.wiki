@@ -153,7 +153,14 @@ Every machine has a number of inventory slots, which are usually filtered to all
 
 
 # Machine statuses
-Every production machine or building works continuously until it runs out of either energy, ingredients, or output space. A machine that is operating without issues, it is in "working" (green) status and also makes an audible sound as it runs. If a machine's output is full or if it has partial power, it has a warning (yellow) status about these issues, but it does not necessarily require attention and is able to keep running. If the machine is missing ingredients or is completely out of energy, it has a severe warning (red) status and may require attention because it ceases operation until the issue is resolved.
+Every production machine or building works continuously until it runs out of either energy, ingredients, or output space. A machine that is operating without issues, it is in "working" (green) status and also makes an audible sound as it runs. If a machine's output is full or if it has partial power, it has a caution (yellow) status about these issues, but it does not necessarily require attention and is able to keep running. If the machine is missing ingredients or is completely out of energy, it has an error (red) status and may require attention because it ceases operation until the issue is resolved.
+
+# Warning menu
+Some critical issues with machines generate warning signals, which are separate from machine status reports. Warnings appear as graphical icons that flash on top of the machines. Warnings are generated for buildings that are out of fuel, out of power, not connected to an electric grid. In addition, turrets without ammo or structures that receive damage also generate warnings.
+
+Press P to open the warnings menu. Press LEFT BRACKET for the selected warning to jump to the building in question.
+
+This entry needs to be expanded!
 
 
 # Technology and progression
