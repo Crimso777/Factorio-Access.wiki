@@ -6,7 +6,7 @@
 Transport belts are single-tile machines that can transport items automatically. They are flat conveyor belts that uniquely require no energy source and are actively running in one direction when placed. They can face any of four directions and have two parallel lanes on them. Multiple belt units placed end-to-end can form large belt segments that seamlessly connect if they are all facing the same direction. In the context of this guide, we will refer to one belt segment as one or more consecutive transport belt units that are added end-to-end in a straight line.
 
 # Items on belts
-Items on belts exist as non-stacking entities just like items on the floor and they can also be picked up by a nearby engineer (by pressing “F”). Items on a belt will travel along the belt's direction until they stop either by reaching the end of their lane without falling onto the floor or by bumping into other items that are already stopped, hence forming queues along the belt’s two lanes. A belt unit can hold up to four items per lane and a belt segment that has no empty spaces left on it is said to be compressed. Items can be placed on and off of belts only via inserters, with the exception of mining drills being able to drop ores directly onto them. Inserters always place on the lane that is farther away from them and drill always place on the lane that is nearer to them. Inserters can pick up from both lanes with priority being given to the nearer lane.
+Items on belts exist as non-stacking entities just like items on the floor and they can also be picked up by an engineer standing next to or on top of the belt (by pressing “F”). Items on a belt will travel along the belt's direction until they stop either by reaching the end of their lane without falling onto the floor or by bumping into other items that are already stopped, hence forming queues along the belt’s two lanes. A belt unit can hold up to four items per lane and a belt segment that has no empty spaces left on it is said to be compressed. Items can be placed on and off of belts only via inserters, with the exception of mining drills being able to drop ores directly onto them. Inserters always place on the lane that is farther away from them and drill always place on the lane that is nearer to them. Inserters can pick up from both lanes with priority being given to the nearer lane.
 
 # Transport belt system
 Transport belt segments can be arbitrarily long. Meanwhile, transport belts can form corners where they turn at right angles and they can form loops or also form sideloading junctions where they pour items onto each other. Furthermore, they can be combined with underground belts and splitters to make complex belt systems. If an area has many belts going all over the place without any particular alignment, the popular term used among engineers to describe it is "belt spaghetti". A common concern in belt systems is lane management because certain interactions between belts and inserters cause items to change lanes. Therefore, unless you dedicate only one item type per belt, special care is needed to keep different items on their correct lanes. Another concern for systems with multiple items per belt is the belt being filled up with unused items and preventing the transport of other items. This can be resolved partially using item filtering methods.
@@ -21,6 +21,15 @@ A sideloading junction is useful when you have two belts with one item type each
 
 
 # Transport line analyzer tool
-This entry is yet to be written.
+Press LEFT BRACKET to open the interface of a selected transport belt unit. This will read the ID number assigned to the entire belt that this unit is a part of. Press TAB to switch between different information tabs.
+
+This entry needs to be expanded!
+
+
+# Building tips for transport belts
+If you need a long and straight transport belt, you can stand on the belt, rotate the belt unit preview in hand to face the direction you want, and then quickly alternate between pressing LEFT BRACKET and the appropriate walking direction key.
+
+If you want to build a belt corner or sideloading junction, building in cursor mode makes it much easier to keep track of which unit is where on the ground.
+
 
 # [Next page: "Chapter 6: Fluid handling part 1: Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6%3A-Fluid-handling-part-1%3A-Fluid-behavior-and-pipes)
