@@ -21,8 +21,10 @@ The first thing you will need to do is to mine some metals and start smelting th
 For information about how to install the mod and a summary of the controls, see the [readme page](https://github.com/Crimso777/Factorio-Access#readme). To learn about updates and changes, see the [change log](https://github.com/Crimso777/Factorio-Access/blob/main/CHANGES.md). For information about the game itself and mod features, this wiki is a source written specifically for players without sight. As an alternate information source, you can use the [official Factorio wiki](https://wiki.factorio.com/). You can also join us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP) to ask questions.
 
 
-# Wiki topics overview
+# Wiki chapters overview
 
-Chapters 1 and 2 introduce the basics of the game such as how inventories work, how progress in the game is measured, what resources exist, and how to gather them. Chapters 3 to 6 cover the machines and systems of the very early game known as the "burner era". Chapter 7 introduces electric power and Chapter 8 explains research and technology. Chapters 9 to 11 cover the tools and concepts of automation, which lie at the heart of the game. Chapters 12 and onward cover later systems and concepts that get unlocked as technology progresses.
+Chapters 1 and 2 introduce the basics of the game such as how inventories work, controls, how progress in the game is measured, what resources exist, and how to gather them. Chapters 3 to 6 cover the machines and systems of the very early game known as the "burner era". Chapter 7 introduces electric power and Chapter 8 explains research and technology. Chapters 9 to 11 cover the tools and concepts of automation, which lie at the heart of the game. Chapters 12 and onward cover later systems and concepts that get unlocked as technology progresses.
+
+In addition, we have added an unofficial list of early game achievements to serve as high-level guidance and a preview of the game features.
 
 # [Next page: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
