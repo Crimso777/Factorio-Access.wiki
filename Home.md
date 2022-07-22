@@ -27,4 +27,5 @@ Chapters 1 and 2 introduce the basics of the game such as how inventories work, 
 
 In addition, we have added an unofficial list of early game achievements to serve as high-level guidance and a preview of the game features.
 
-# [Next page: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
+# [Start main pages: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
+# ["See also: Early Game Achievements"](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Achievements)
