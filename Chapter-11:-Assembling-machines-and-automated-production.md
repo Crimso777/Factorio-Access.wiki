@@ -25,7 +25,7 @@ Other things that can help with automation include chests, which can serve as it
 # Simple rows of assembling machines and belts
 An assembling machine can be accessed from all four sides, but when arranged tightly in rows, they are accessible mainly from two opposite sides, where transport belts run in parallel to the machine rows. A regular inserter can be used to access a belt that is one tile apart from the assembler, and a long handed inserter can be placed next to the regular inserter and reach over the first belt to access a second belt next to it. By applying this design on both sides, a row of assembling machines has easy access to four different transport belts. If each belt is reserved for a different item, this means a row of assembling machines can easily be set up to craft a recipe with up to three input ingredients and one output product.
 
-An important concern for this design with rows is where to fit in the electric poles. The simple solution is to place all the machines with one tile of space in between and to place a small electric pole in exactly the middle between every two machines. Alternatively, machines can be placed wall-to-wall and electric poles can be placed next to the inserters, but this would require having poles on both sides of the machine.
+An important concern for this design with rows is where to fit in the electric poles. The simple solution is to place all the assembling machines with one tile of space in between and to place a small electric pole in exactly the middle between every two assembling machines. Alternatively, the machines can be placed wall-to-wall and electric poles can be placed next to the inserters, but this would require having electric poles on both sides of the machine.
 
 This two-belts-per-side technique can be used to create rows of furnaces too, with the same logic entirely. 
 
@@ -33,7 +33,7 @@ This two-belts-per-side technique can be used to create rows of furnaces too, wi
 # Intermediate level rows of assembling machines and belts
 While the simple two-belts-per-side technique is generally enough, there are tricks to allow access to more items. Firstly, transport belts can be set up with sideloading junctions such that they have different items on their left and right lanes, which means that the four accessible belts can reliably carry up to eight different items. Furthermore, tricks can be applied using underground belts such that each assembling machine in a row can access an additional five transport belts, bringing the total to nine belts, or eighteen different lanes, which is plenty for any recipe. 
 
-The first underground trick involves partially moving underground either of the transport belts that are nearest to the assembling machines. If a single tile of the nearest belt is moved to the underground, the tile can instead hold a second long handed inserter. This new inserter will be able to reach over the second nearest belt to a third belt, and still output into the assembling machine. The trick can be applied on both sides but it can not be repeated for belts that are further out, because the long handed inserters will no longer be able to reach into the assembling machines. 
+The first underground trick involves partially moving underground either of the two transport belts that are nearest to the assembling machines. If a single tile of the nearest belt is moved to the underground, the tile can instead hold a second long handed inserter. This new inserter will be able to reach over the second nearest belt to a third belt, and still output into the assembling machine. The trick can be applied on both sides but it can not be repeated for belts that are further out, because the long handed inserters will no longer be able to reach into the assembling machines. 
 
 The second trick involves spacing out the assembling machines and weaving extra parallel belts between them. The three-tile width of the assembler means that three different belts can be weaved this way. The underground entrance chutes are placed directly next to the assemblers and the exit chutes are placed on the other sides of the assemblers with one tile of extra space to put a regular inserter in. This allows a repeating pattern along the row of underground entrance, assembler, inserter, underground exit.
 
@@ -47,6 +47,10 @@ Knowing these production ratios in advance helps a lot with setting up factory a
 
 
 # Quick examples of important production ratios
+One stone furnace smelting iron is just fast enough to supply one stone furnace smelting steel.
+
+One boiler produces enough steam for two steam engines.
+
 Every two electric circuit assemblers require three copper wire assemblers.
 
 Every science pack assembler is roughly at the same net production rate, except that chemical science pack assemblers are roughly half as fast as the rest. The precise required ratio is a mouthful: Ten automation, twelve logistic, ten military, twenty-four chemical, fourteen production, fourteen utility.
