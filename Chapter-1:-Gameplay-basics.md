@@ -41,7 +41,7 @@ You can also press CONTROL + HOME to move the cursor to the selected entity, alt
 # Interacting with entities
 Manually interacting with an entity almost always requires first selecting it with the cursor, which represents the engineer's attention and is by default selecting the tile the engineer faces. When the cursor identifies an entity, it is announced and the entity is considered as selected. 
 
-For a selected entity, number of interactions may be possible such as reading its coordinates, opening its inventory, mining / collecting it, or moving items quickly into or out of it with cursor shortcuts.
+For a selected entity, number of interactions may be possible such as reading its coordinates, opening its inventory, mining / collecting it, or moving items quickly into or out of it with cursor shortcuts. Most interactions require the engineer to be either next to the entity, or within reach, which is about 8 tiles.
 
 To attempt to mine or pick up an entity, press and hold X. It may take a few seconds to pick up an entity and a sound queue is heard when the engineer is successful.
 
@@ -82,7 +82,7 @@ Non-player entities in the game can have inventories too. For example, chests ca
  
 An entity inventory is opened along with its interface by selecting it with the cursor and pressing LEFT BRACKET. Entity inventories can be navigated using W A S D. 
 
-The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item you press SHIFT + LEFT BRACKET and the item automatically moves to the applicable slot in the other inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot and you can smart insert the furnace smelted output into your inventory.
+The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item you press SHIFT + LEFT BRACKET and the item automatically moves to the applicable slot in the other inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot and you can smart insert the furnace's smelted output into your inventory. 
 
 Alternatively, selected items can be picked up to your hand using LEFT BRACKET. Then you can put them into a selected slot by pressing LEFT BRACKET or you can move them into your own inventory by pressing SHIFT + Q.
 
