@@ -1,6 +1,7 @@
+# Early Game Achievements
+
 Since there is a lot you can do at the start of the game, one can often wonder what they should do. As some high-level guidance and an overview of what the game has in stock, we offer this unofficial list of 15 early game achievements.
 
-Early Game Achievements
 1. No more hand mining: Have at least one mining drill for producing iron ore, copper ore, stone, and coal.
 Reference chapters: 2 and 3.
 
@@ -48,4 +49,4 @@ Reference chapters: 13 and 14.
 
 At this point, multiple different systems can be unlocked through the tech tree, such as solar power or train systems, but the main technology branch to follow is oil products. In terms of mass production, on top of iron and copper, you will also need a significant production of electronic circuits and steel. Welcome to the mid game!
 
-[Return Home](https://github.com/Crimso777/Factorio-Access/wiki)
+# [Return Home](https://github.com/Crimso777/Factorio-Access/wiki)
