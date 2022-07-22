@@ -94,7 +94,7 @@ You can query the item currently in hand by pressing Q. You can put it away by p
 
 
 # Deploying items
-If the item in hand is deployable, the cursor will automatically be trying to place it as a deployed entity. 
+If the item in hand is deployable, the cursor will automatically be trying to place it as a deployed entity and thus be showing a preview of the entity. Note that the graphical previews that appear in cursor mode are sometimes different from the actual previews.
 
 Since you cannot place entities on the tile you stand on, you may need to move out of the way of machines you are trying to place on a precise spot.
 
@@ -104,7 +104,7 @@ It is much easier to precisely place entities when in cursor mode, because you c
 
 If you want to deploy a new entity exactly next to the output of an already-placed entity, cursor mode is again helpful because you can use it to locate the output tile of the already-placed entity and count tiles to place the second entity.
 
-Some deployed entities can be rotated, such as mining drills. You can deploy an entity in hand by 90 degrees by pressing R. Similarly, you can rotate an entity on the ground by selecting it with the cursor and pressing R. The reader will announce the current rotation of the entity after every press.
+Some deployed entities can be rotated, such as mining drills. You can rotate the entity preview of an item held in hand by 90 degrees by pressing R. Similarly, you can rotate an entity on the ground by selecting it with the cursor and pressing R. The reader will announce the current rotation of the entity after every press.
 
 
 # Cursor shortcut 1: The quickbar
@@ -161,7 +161,7 @@ Every machine has a number of inventory slots, which are usually filtered to all
 Every production machine or building works continuously until it runs out of either energy, ingredients, or output space. A machine that is operating without issues, it is in "working" (green) status and also makes an audible sound as it runs. If a machine's output is full or if it has partial power, it has a caution (yellow) status about these issues, but it does not necessarily require attention and is able to keep running. If the machine is missing ingredients or is completely out of energy, it has an error (red) status and may require attention because it ceases operation until the issue is resolved.
 
 # Warning menu
-Some critical issues with machines generate warning signals, which are separate from machine status reports. Warnings appear as graphical icons that flash on top of the machines. Warnings are generated for buildings that are out of fuel, out of power, not connected to an electric grid. In addition, turrets without ammo or structures that receive damage also generate warnings.
+Some critical issues with machines generate warning signals, which are separate from machine status reports. Warnings appear as graphical icons that flash on top of the machines. Warnings are generated for buildings that are out of fuel, out of power, or not connected to an electric grid. In addition, turrets without ammo or structures that receive damage also generate warnings.
 
 Press P to open the warnings menu. Press LEFT BRACKET for the selected warning to jump to the building in question.
 
@@ -169,14 +169,17 @@ This entry needs to be expanded!
 
 
 # Technology and progression
-The first few hours of Factorio are about getting your bearings in your world and getting used to the Factorio Access controls. You first need to mine and smelt lots of iron and some copper so that you can build everything else. You'll want to set up burner mining drills to minimize the need for manual mining and then you face the problem of gathering enough coal to keep everything going, perhaps by running between chests or by using transport belts and burner inserters to fully automate the process. All crafting at this point is by hand.
+The first few hours of Factorio are about getting your bearings in your world and getting used to the Factorio Access controls. You first need to mine and smelt lots of iron and some copper so that you can build everything else. You'll want to set up burner mining drills to minimize the need for manual mining. Next, you face the problem of gathering enough coal to keep everything going, fixing it perhaps by running between chests or by using transport belts and burner inserters to fully automate the process. All crafting at this point is by hand.
 
 Next comes setting up steam power, which is required for your first science lab, where research can be done. One of the first technologies unlocked is automation, which makes assembling machines available so that you can automate crafting. This enables you to build assembly lines that produce at large scales for you.
 
-The big indicator of your progress in Factorio is how far you have advanced through the technology tree, which has several partially-interconnected branches that eventually lead up to unlocking the rocket silo that builds space rockets. Therefore, progress in Factorio is dependent on doing research, and doing research is dependent on keeping your labs supplied with electricity and research equipment. The research equipment is in the form of science packs, which are experiment kits that are crafted using various items. Since subsequent technologies require greater and greater numbers of science packs to research, the engineer needs to build a lot of machines, with the ultimate goal being a fully automated factory.
+The big indicator of your progress in Factorio is how far you have advanced through the technology tree, which has several partially-interconnected branches that eventually lead up to unlocking the rocket silo that builds space rockets. Therefore, progress in Factorio is dependent on doing research, and doing research is dependent on keeping your labs supplied with electricity and research equipment. The research equipment is in the form of science packs, which are experiment kits that are crafted using various items. Since subsequent technologies require greater and greater numbers of science packs to research, the engineer needs to build a lot of machines to automate the science pack production, with the ultimate goal being a fully automated factory.
 
-As research continues, almost every new technology unlocked introduces new items or systems that tend to be required for the production of more advanced science packs. Therefore, at heart of Factorio's progression is the engineer alternating between the phase of unlocking new systems and playing around with them, and the phase of putting them to use to create new science packs in order to be able to research even more advanced systems. Meanwhile, the engineer's overall technology level (and progress level) can be referenced using which science pack is currently required by the labs. There are five main science pack types that are unlocked mostly in order, while the military science packs emerges early on in the game as an optional parallel path to follow. As for more general terms, while there is limited consensus about this, the early game of Factorio is often said to cover progress from the start up until when you begin oil processing, a little before you start producing the third main science pack. Similarly, the late game is said to begin when you have started the production of all five main science packs and the construction of the space rocket (which is a separate, final task) looms on the horizon.
+As research continues, almost every new technology unlocked introduces new items or systems that tend to be required for the production of more advanced science packs. Therefore, at heart of Factorio's progression is the engineer alternating between the phase of unlocking new systems and playing around with them, and the phase of putting them to use to create new science packs in order to be able to research even more advanced systems. Meanwhile, the engineer's overall technology level (and progress level) can be referenced using which science pack is currently required by the labs. There are five main science pack types that are unlocked mostly in order, while the military science packs emerges early on in the game as an optional parallel path to follow. 
+
+When looking at progress in general terms, while there is limited consensus about this, the early game of Factorio is often said to cover progress from the start up until when you begin oil processing, a little before you start producing the third main science pack. Similarly, the late game is said to begin when you have started the production of all five main science packs, after which there are the last few technologies to research and the construction of the space rocket (which is a separate, final task) looms on the horizon.
 
 
 
 # [Next page: "Chapter 2: Resources and mining"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2%3A-Resources-and-mining)
+# ["See also: Early Game Achievements"](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Achievements)
