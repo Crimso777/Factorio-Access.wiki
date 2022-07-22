@@ -19,7 +19,7 @@ There are different parts of the factory that could be automated: The mining and
 # Setting up automated production
 The three machines needed to start automated production are inserters, transport belts, and assembling machines. Inserters facilitate the input and output of ingredients and products, belts handle the automatic transport, and assembling machines do the crafting. While a level one assembling machine crafts only half as fast as the engineer, multiple machines can be run in parallel as long as they are sufficiently supplied. The easiest way to set up multiple assemblers with the same recipe is to arrange them in rows. The number of machines per row depends on the overall production rate that you are aiming for and also the production ratios of different recipes.
 
-Other things that can help with automation include chests, which can serve as item buffers; automated trains, which provide an alternative to transport belts; and logistic robots, which again provide an alternative to transport belts, in the late game.
+The machines also need to be powered, and so several electric poles are also needed. Other things that help with automation include chests, which can serve as item buffers; automated trains, which provide an alternative to transport belts; and logistic robots, which again provide an alternative to transport belts, in the late game.
 
 
 # Simple rows of assembling machines and belts
