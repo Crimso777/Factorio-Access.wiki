@@ -23,11 +23,14 @@ Pipe to ground units are 1x1 and are also placed on the surface. They have front
 
 
 # Offshore pump
-This water supply pump requires no fuel or electricity to operate. Its size is 2x2 and it can only be placed next to water tiles, with a fussy placement that requires a straight shore line. The pump has pipes that disappear into the water and it outputs 1200 units of water per second out of its back side, which faces away from the waterfront, through a pipe interface that connects to only one of the two tiles on its back.
+This water supply pump requires no fuel or electricity to operate. Its size is 2x1 and it can only be placed next to water tiles, with a fussy placement that requires a straight shore line. The pump has pipes that disappear into the water and it outputs 1200 units of water per second out of its back side, which faces away from the waterfront, through a pipe interface. Multiple offshore pumps cannot be placed directly side by side.
 
 
 # Tips for setting up an offshore pump
-This new entry is yet to be written.
+
+* It helps to find a straight shore line. Cursor Mode can help with the search. 
+* A suitable location will have a 3 by 2 rectangle of water tiles with a 3 by 2 rectangle of land tiles next to it, with the broad sides of the rectangles touching. The pump would be placed in the middle of the land tile rectangle, on the waterfront. The first pipe unit would be placed on the middle of the land tile rectangle, behind the pump.
+* When a pipe is filling up with water, a brief sound of rushing water is heard, but it ends quickly when the pipe becomes full and the pump stops.
 
 
 # [Next page: "Chapter 7: Electricity part 1: Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7%3A-Electricity-part-1%3A-Basics%2C-power-distribution%2C-and-steam-power)
