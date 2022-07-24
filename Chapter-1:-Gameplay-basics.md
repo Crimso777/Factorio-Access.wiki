@@ -80,12 +80,12 @@ You can take a selected item in your hand by pressing LEFT BRACKET. The item in 
 # Entity inventories
 Non-player entities in the game can have inventories too. For example, chests can hold lots of different items of any type, while machines tend to have inventory slots reserved for items with special functions, like a furnace having one slot each for the ore input, smelted output, and fuel.
  
-An entity inventory is opened along with its interface by selecting it with the cursor and pressing LEFT BRACKET. Entity inventories can be navigated using W A S D. 
+An entity inventory is opened along with its interface by selecting it with the cursor and pressing LEFT BRACKET. Entity inventories can be navigated using W A S D. When the entity inventory is open, you can switch between it and the engineer's inventory using TAB. Sometimes an entity has multiple inventories in its interface, such as a separate one for module slots, and again one can cycle through them using TAB.
 
 Selected items can be picked up to your hand using LEFT BRACKET. Then you can put them into a selected slot by pressing LEFT BRACKET or you can move them into your own inventory by pressing SHIFT + Q. You can also use various smart inserting techniques to quickly and easily interact with entity inventories.
 
-# Inventory shortcut: Smart inserting items manually
-The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item in one inventory, you press SHIFT + LEFT BRACKET and the item automatically moves to an applicable slot in the other inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot and you can smart insert the furnace's smelted output into your inventory. If there are no applicable slots, the selected item simply does not move.
+# Inventory shortcut 1: Smart inserting items between open inventories
+The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item in one inventory, you press SHIFT + LEFT BRACKET and the item's stack will automatically move to an applicable slot in the other inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot and you can smart insert the furnace's smelted output into your inventory. If there are no applicable slots due to reasons such as the destination slots being full, the selected item stack empties as much as possible and then it does not move.
 
 
 # Items in hand
