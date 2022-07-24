@@ -68,7 +68,7 @@ The engineer has a fairly large inventory that can hold thousands of items. Pres
 
 It is a grid of slots that is 10 wide and about 20 high, with every slot taking up one type of item at a time. Items you have will always fill into the slots in a sorted order, starting from the top left. 
 
-You can move along slots with W A S D. Each slot will announce the item in it, give some details, and a count. 
+You can move along slots with W A S D. Each slot will announce the item in it, give some details, and a count. Note that continuously pressing D will make you cycle through only the top row.
 
 A limited number of each item can stack into the same slot, so items you have a lot of will take up multiple slots. Different items have different stack sizes, such as ores having 50 and metal plates having 100.
 
@@ -82,9 +82,10 @@ Non-player entities in the game can have inventories too. For example, chests ca
  
 An entity inventory is opened along with its interface by selecting it with the cursor and pressing LEFT BRACKET. Entity inventories can be navigated using W A S D. 
 
-The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item you press SHIFT + LEFT BRACKET and the item automatically moves to the applicable slot in the other inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot and you can smart insert the furnace's smelted output into your inventory. 
+Selected items can be picked up to your hand using LEFT BRACKET. Then you can put them into a selected slot by pressing LEFT BRACKET or you can move them into your own inventory by pressing SHIFT + Q. You can also use various smart inserting techniques to quickly and easily interact with entity inventories.
 
-Alternatively, selected items can be picked up to your hand using LEFT BRACKET. Then you can put them into a selected slot by pressing LEFT BRACKET or you can move them into your own inventory by pressing SHIFT + Q.
+# Inventory shortcut: Smart inserting items manually
+The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item in one inventory, you press SHIFT + LEFT BRACKET and the item automatically moves to an applicable slot in the other inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot and you can smart insert the furnace's smelted output into your inventory. If there are no applicable slots, the selected item simply does not move.
 
 
 # Items in hand
