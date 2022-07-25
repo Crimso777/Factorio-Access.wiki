@@ -147,6 +147,19 @@ The main issue with manual crafting is that the engineer can work on only one re
 
 Another limitation of crafting by hand is that some recipes such as chemical recipes requiring specialized buildings.
 
+# Item categories
+Items in Factorio are grouped into four main categories. The crafting menu is organized according to these categories and items in chest or player inventories are always ordered according to their categories and their positions within the categories.
+
+The first category is logistics, which features machines that move and store items or fluids or power. The category includes (in this order) chests, transport belts, inserters, electric poles, pipes, railway items, vehicles, and also road paving items such as stone bricks.
+
+The second category is production, featuring machines and buildings that extract resources or craft recipes or generate electric power or research. The category also includes modules at the end, since they influence production.
+
+The third category is intermediate products, featuring (in this order) items such as ores, metal plates, mechanical parts, fuels, and at the end science packs.
+
+The fourth category is combat, and it includes (in this order) weapons, ammo, armor, modular armor equipment, walls, and turrets.
+
+Therefore, for example, if you play in peaceful mode, your inventory usually has chests at the start and science packs at the end.
+
 
 # Machines and buildings
 Machines are the entities you build to help you move and make items. To eventually launch a rocket you'll need a lot of them. Most machines can be crafted by hand and be carried in stacks just like other items. Machines can vary in size from 1x1 to 9x9 when placed, with the larger machines often being called buildings, despite them not being enterable. Therefore the guide may use the terms machine and building interchangeably.
