@@ -111,6 +111,15 @@ Some deployed entities can be rotated, such as mining drills. You can rotate the
 # Cursor shortcut 1: The quickbar
 Some items such as coal will be needed frequently. You can use the quickbar to make them easy to get in hand. To add an item to the quickbar, select it at the inventory and then press CONTROL + NUMBER for any number from 1 to 9. Now that the quickbar is set, every time you press the respective number key, the item will come to your hand from your inventory if you have any of it. You can press the same number again to put the item away.
 
+# Quickbar setup suggestions
+Based on the most used items, the following quickbar setups are recommended.
+
+Before you research automation, it is practical to have the following items on the quickbar:
+1 coal, 2 burner mining drill, 3 stone furnace, 4 wooden chest, 5 transport belt, 6 burner inserter, 7 small electric pole, 8 pipe, and maybe pipe to ground and automation science pack.
+
+After you research automation, it is practical to have the following items on the quickbar:
+1 coal, 2 electric mining drill, 3 stone furnace, 4 assembling machine, 5 inserter, 6 long handed inserter, 7 small electric pole, 8 transport belt, 9 underground belt, 0 splitter
+
 
 # Cursor shortcut 2: Fast item pickups with the cursor
 If your hand is empty and the cursor hovers over an entity, you can instantly pick up items from the entity's automatically designated output slots, such as the output slot of a furnace, or all slots of a chest. 
