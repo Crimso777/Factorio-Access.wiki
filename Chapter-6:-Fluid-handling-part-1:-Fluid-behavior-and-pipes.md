@@ -21,6 +21,12 @@ The engineer is unable to walk over or through regular pipes, which means that i
 # Pipe to ground / underground pipe
 Pipe to ground units are 1x1 and are also placed on the surface. They have fronts, which are the only faces where other pipes can connect, and they have backs which disappear into the ground. These pipes to ground allow you to build underground pipe segments. The underground segments must be straight and they are defined when the back faces of two pipes to ground are facing each other. Underground pipe segments are built for free and can be up to 10 tiles long and they can overlap with each other without mixing fluids. The engineer is able to walk and place other things over underground pipe segments. The underground segments can also pass under cliffs, ore patches, and water bodies without a problem.
 
+# Tips for setting up pipes
+* Using cursor mode is a very practical here.
+* It helps to hold the pipe in hand while the cursor is used to find the appropriate fluid input or output tile of a building. Afterwards, the pipe can be placed just outside this output.
+* When the cursor reads a pipe, its connection directions are stated, and you can continue extending a pipe by using this information.
+* If you want to transport multiple different fluids in parallel, it is best to leave two or three tiles of space in between the parallel pipes
+* Many buildings can be connected directly using their pipe interfaces instead of laying out pipes in between. The best example of this is attaching a pair of steam engines in a row, directly to the steam output of a boiler.
 
 # Offshore pump
 This water supply pump requires no fuel or electricity to operate. Its size is 2x1 and it can only be placed next to water tiles, with a fussy placement that requires a straight shore line. The pump has pipes that disappear into the water and it outputs 1200 units of water per second out of its back side, which faces away from the waterfront, through a pipe interface. Multiple offshore pumps cannot be placed directly side by side.
