@@ -25,7 +25,8 @@ For information about how to install the mod and a summary of the controls, see 
 
 Chapters 1 and 2 introduce the basics of the game such as how inventories work, controls, how progress in the game is measured, what resources exist, and how to gather them. Chapters 3 to 6 cover the machines and systems of the very early game known as the "burner era". Chapter 7 introduces electric power and Chapter 8 explains research and technology. Chapters 9 to 11 cover the tools and concepts of automation, which lie at the heart of the game. Chapters 12 and onward cover later systems and concepts that get unlocked as technology progresses.
 
-In addition, we have added an unofficial list of early game achievements to serve as high-level guidance and a preview of the game features.
+In addition, we have added info about an optional preset map named Compass Valley. It comes with the mod with favorable map generation and is the same map for every player. Also we have added an unofficial list of early game achievements to serve as high-level guidance and a preview of the game features.
 
 # [Start main pages: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
-# ["See also: Early Game Achievements"](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Achievements)
+# [See also: Optional preset map: Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map:-Compass-Valley)
+# [See also: Early Game Achievements](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Achievements)
