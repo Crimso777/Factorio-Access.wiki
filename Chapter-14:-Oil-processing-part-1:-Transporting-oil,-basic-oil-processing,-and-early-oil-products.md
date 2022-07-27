@@ -28,15 +28,25 @@ Oil products are generally produced in chemical plants. The first available oil 
 Generally, it is practical to set up oil processing in consecutive rows, as done with assembling machines. In essence, the refineries and chemical plants replace the assembling machines and the pipes replace the transport belts. In this explanation we will start with a crude oil pipe entering the area from the north and build towards the south. Most recipes have only one ingredient, so basic oil processing is fairly straightforward. The complete area requires a supply of crude oil, water, coal, copper plates, and iron plates. The area produces sulfur, sulfuric acid, batteries, and plastic. The area needs to be at least 30 tiles high and 15 tiles wide.
 
 The setup in a glance:
+
 Top row: horizontal crude oil pipe
-Below it: oil refineries:
+
+Below it: oil refineries
+
 Below them: horizontal petroleum gas pipe
+
 On its west end: A sulfur production plant with a horizontal water pipe below it.
+
 Below the pipe: long-handed sulfur output inserter, the sulfur output belt.
+
 Below the sulfur belt: inserter for sulfur input, below which is the chemical plant producing sulfuric acid, and to its east is a storage tank and then the chemical plant producing batteries.
+
 Below the battery plant: inserters and two transport belts for supplying copper and iron and taking away produced batteries.
+
 Optional: Explosives plant to the west of the sulfuric acid plant or east of the battery plants.
+
 Meanwhile on the east end of the petroleum gas pipe: two chemical plants connected directly to the horizontal petroleum gas pipe.
+
 Below them: Inserters, a belt for taking away the produced plastic, and a belt below it for supplying coal.
 
 1. Producing petroleum gas. Add a small underground segment to the crude oil pipeline using pipes to ground, at least one high, so that you can cross over the pipe. 
