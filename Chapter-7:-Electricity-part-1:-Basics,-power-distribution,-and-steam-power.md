@@ -60,6 +60,10 @@ Factorio has electric poles of various types, although only small electric poles
 The small electric pole is the first available variant. Its size is 1x1 and its supply area is 5x5, centered on the pole, which means that machines need to be either directly next to the pole or 1 tile away including diagonals. The wire reach is listed as 7.5 tiles, which means that small electric poles can be slightly spaced out such that their supply areas do not overlap while they remain connected. This is useful for carrying power across long distances, but in general it is useful to have only up to 4 empty tiles between any two small electric poles, so that everywhere around them is powered.
 
 # Tips for building with electric poles
-This entry is yet to be written.
+* The preview of an electric pole states whether or not it is connected, which refers to whether it is connected overhead to any other electric poles.
+* Two or more electric poles can be connected to each other but not to your main electric grid where your steam engines are connected. The best way to figure this out is to hover the cursor over an electric pole. If there is a grid connection, the pole with definitely have more than zero kilowatts running through it because even idle machines draw a tiny amount of power.
+* If you want a continuously powered area, there needs to be four tiles between every two poles.
+* If you want to carry electricity across a medium distance, spacing out the poles as far as they go is useful. 
+* To place a line of electric poles in a spaced out way, the best tactic is to walk in parallel to the row where the poles are placed and to turn sideways each time to place them. For example, say you want to extend your electric grid eastward. Stand north of the last placed pole. Keep walking east with the pole in hand until it says "not connected". At this point, place the next pole on your south, which will be half tile closer, making it connected. Repeat this.
 
 # [Next page: "Chapter 8: Technology tree, labs, and science packs"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8%3A-Technology-tree%2C-labs%2C-and-science-packs)
