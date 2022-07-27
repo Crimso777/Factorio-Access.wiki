@@ -2,6 +2,8 @@
 
 [[Home]]
 
+[[Optional preset map: Compass Valley]]
+
 [[Early Game Achievements]]
 
 [[Chapter 1: Gameplay basics]]
