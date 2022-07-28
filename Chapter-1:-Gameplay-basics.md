@@ -5,7 +5,7 @@ Be sure to have your screen reader running before starting the launcher. The gam
 
 Loading time can take anywhere between 10 seconds and a few minutes, depending on your computer specs, whether the game was recently updated, and also the graphics settings. The game is ready to play when you start hearing ambient sounds.
 
-Every game session must start with callibration. All you have to do is first press TAB and then press SPACE. Unfortunately, most other inputs during callibration can crash the game and require a restart.
+Every game session must start with callibration. All you have to do is first press TAB and then press SPACE. Note that callibration is no longer needed after version 0.2.0.
 
 
 # Entities
@@ -29,11 +29,13 @@ The world is divided by the navigation system into a grid of square tiles, each 
 
 The engineer can walk around using W A S D. By default, this is in telestep mode, where the engineer turns or walks one tile per tap. As you walk, the cursor always moves to the tile in front of you and announces what is there. This way you can find entities around you. When you turn to a new direction, the cursor looks at the tile in front of you once again. You can walk over most tiles, such as dirt or grass. You will be warned about tiles that you cannot walk onto. 
 
-You can toggle between different walking modes by pressing CTRL + W. Mode 1 is the telestep mode previously described. Mode 2 is like telestep mode but the engineer takes full steps instead of hopping. Mode 3 is smooth walking, where the engineer will move similarly to in a sighted game. The player will be notified if they run into something, but otherwise will not be notified of entities they are passing. Very fast, and great for getting around! Many instructions in the wiki assume you use Mode 1 or Mode 2 by default.
+You can toggle between different walking modes by pressing CTRL + W. Mode 1 is the telestep mode previously described. Mode 2 is like telestep mode but the engineer takes full steps instead of hopping. Mode 3 is smooth walking, where the engineer will move similarly to in a sighted game. The player will be notified if they run into something, but otherwise will not be notified of entities they are passing. It is very fast, and also it allows squeezing past inserters and electric poles! Many instructions in the wiki assume you use Mode 1 or Mode 2 by default. 
+
+Other navigation options exist as well, such as teleporting to the location of the cursor, fast travel between user-defined fast travel points, and BStride navigation between factory buildings.
 
 
 # The entity scanner
-The engineer's portable scanner identifies and reports nearby entities and always has enough power to work. Run the scanner by pressing END. This will index all entities within about 100 tiles. The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the ordering. You can cycle through the list using PAGE UP and PAGE DOWN or reread the currently selected entity by pressing HOME. If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you hold SHIFT you can cycle between distance mode and counter mode. 
+The engineer's portable scanner identifies and reports nearby entities and always has enough power to work. Run the scanner by pressing END. This will index all entities within about 250 tiles. The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the ordering. You can cycle through the list using PAGE UP and PAGE DOWN or reread the currently selected entity by pressing HOME. If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you hold SHIFT you can cycle between distance mode and counter mode. 
 
 You can also press CONTROL + HOME to move the cursor to the selected entity, although cursor interactions are very limited for entities that are more than about 8 tiles away. The cursor can report the entity coordinates by pressing K and it can be returned by pressing J.
 
@@ -43,7 +45,7 @@ Manually interacting with an entity almost always requires first selecting it wi
 
 For a selected entity, number of interactions may be possible such as reading its coordinates, opening its inventory, mining / collecting it, or moving items quickly into or out of it with cursor shortcuts. Most interactions require the engineer to be either next to the entity, or within reach, which is about 8 tiles.
 
-To attempt to mine or pick up an entity, press and hold X. It may take a few seconds to pick up an entity and a sound queue is heard when the engineer is successful.
+To attempt to mine or pick up an entity, press and hold X. It may take a few seconds to pick up an entity and a sound queue is heard during the mining and when the engineer is successful.
 
 To get the coordinates of the entity press K, which gives the cursor coordinates.
 
