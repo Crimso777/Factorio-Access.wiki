@@ -53,6 +53,14 @@ A single steam engine can produce 900 kilowatts of power, which means one or two
 
 12. To test the steam engine, add a small electric pole directly east or west of it. Then add a regular electric inserter next to the electric pole to create a tiny continuous electric demand. If everything is correct, you should now hear the steam engine running nonstop at minimum speed.
 
+Extras:
+
+13. While you are there, why not add a second steam engine above the first one, since one boiler supports two steam engines? One again with the steam engine in hand, find the northern steam output of the first steam engine. This time the output is also an input, since steam can pass through the engine. Move one tile west and five tiles north and place the engine. Make sure it is connected to the electric grid by placing a small electric pole near it, north of the first electric pole.
+
+14. On a tile directly south of the boiler, place a burner inserter facing south. Below the inserter place a chest so that you can have a large fuel buffer to feed the boiler. Note that the inserter will not insert more than five units of fuel at a time but will keep refueling the boiler until the chest is empty. Instead of a chest, or leading to the chest, you can also add a transport belt carrying coal from a coal patch.
+
+
+
 # Electric poles
 Factorio has electric poles of various types, although only small electric poles are available at the start. Each electric pole type has a limited supply area around it and a limited connection area around that. Machines with at least one of their tiles located in the supply area of an electric pole will automatically be able to supply or receive power from the pole's network. Meanwhile, if the connection areas of any two electric poles overlap, they will automatically connect with each other using copper wires that appear for free. In Vanilla Factorio, any power pole can handle any amount of power.
 
