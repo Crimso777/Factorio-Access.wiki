@@ -54,12 +54,12 @@ If you prefer to use the same map seed but define your own set of game settings,
 
 * A great thing to do early on is to mine some huge rocks so that you get large amounts of coal and stone quickly.
 
-* The lake shore to the west and northwest of the crash site is good for setting up some steam power. You can run the coal belt directly north from the coal patch and then westward from just north or south of the crash site.
+* The lake shore to the west and northwest of the crash site is good for setting up some steam power. You can run a coal belt directly north from the coal patch and then westward from just north or south of the crash site. It is practical to leave a few tiles of space between the waterside and the boilers, and to bring part of the water supply pipe underground so that you can walk around the area easily.
 
-* After cutting down the handful of trees, the south and southwest clearings are big enough to fit most or all of your factory.
+* The south and southwest clearings are big enough to fit most or all of your factory. There is only a handful of trees amid these areas and the dense forests mark the south and west edges.
 
 * Keep in mind the general factory building tips such as keeping ore patches clear so that they can be mined later, and leaving plenty of space between every production area (such as 10 tiles) in case you need to cross new belts across the factory.
 
-* You can use the early game achievements for guidance.
+* You can use the early game achievements for guidance. [Click here to go to that page.](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Achievements)
 
 # [Return Home](https://github.com/Crimso777/Factorio-Access/wiki)
