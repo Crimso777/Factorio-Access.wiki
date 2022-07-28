@@ -50,4 +50,16 @@ The preset game settings for new players starting on Compass Valley are the foll
 
 If you prefer to use the same map seed but define your own set of game settings, the seed for the Compass Valley map is 381 406 12 04.
 
+# Tips
+
+* A great thing to do early on is to mine some huge rocks so that you get large amounts of coal and stone quickly.
+
+*The lake shore to the west and northwest of the crash site is good for setting up some steam power. You can run the coal belt directly north from the coal patch and then westward from just north or south of the crash site.
+
+*After cutting down the handful of trees, the south and southwest clearings are big enough to fit most or all of your factory.
+
+*Keep in mind the general factory building tips such as keeping ore patches clear so that they can be mined later, and leaving plenty of space between every production area (such as 10 tiles) in case you need to cross new belts across the factory.
+
+*You can use the early game achievements for guidance.
+
 # [Return Home](https://github.com/Crimso777/Factorio-Access/wiki)
