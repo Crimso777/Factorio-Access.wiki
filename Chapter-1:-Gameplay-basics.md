@@ -140,6 +140,9 @@ If the cursor is hovering over a machine and you have more of the same machine i
 
 The picker tool also has a couple unique shortcuts. For example if you select ore on the ground and press SHIFT + Q you will automatically get a mining drill in hand from the inventory.
 
+# Cursor shortcut 5: Copy entity settings
+When the cursor is over an entity and your hand is empty, copy entity settings with SHIFT + RIGHT BRACKET, and paste the settings on another entity with SHIFT + LEFT BRACKET. The best examples of this feature is copying the recipe from one assembling machine to another, or copying the filter setting from one filter inserter to another.
+
 
 # Crafting
 Crafting is the combining items to make new items after some time using a recipe. You can craft items anywhere by simply opening your inventory and pressing TAB to navigate to the crafting menu. The crafting menu shows all the available recipes. You can only craft the recipes you know and you can unlock new recipes via technology research. 
