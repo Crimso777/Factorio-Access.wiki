@@ -45,7 +45,7 @@ Manually interacting with an entity almost always requires first selecting it wi
 
 For a selected entity, number of interactions may be possible such as reading its coordinates, opening its inventory, mining / collecting it, or moving items quickly into or out of it with cursor shortcuts. Most interactions require the engineer to be either next to the entity, or within reach, which is about 8 tiles.
 
-To attempt to mine or pick up an entity, press and hold X. It may take a few seconds to pick up an entity and a sound queue is heard during the mining and when the engineer is successful.
+To attempt to mine or pick up an entity, press and hold X. It may take a few seconds to pick up an entity and a sound cue is heard during the mining and when the engineer is successful.
 
 To get the coordinates of the entity press K, which gives the cursor coordinates.
 
