@@ -69,33 +69,33 @@ Below them: Inserters, a belt for taking away the produced plastic, and a belt b
 
 10. On the west wall of the chemical plant, make the north and south pipes wrap around the corners so that they can interface with the two chemical plant inputs. Make sure to leave the middle west tile empty so that the two pipes do not connect to each other. If petroleum gas has entered the southern pipe, it needs to be flushed out or the pipe must be rebuilt from scratch.
 
-11. Bring down a power from the west side of the refineries and then set the chemical plant to produce sulfur. If everything is set up correctly, you should hear the plant function. The same setup can be copied to the west by extending the horizontal pipes to produce more sulfur, although a single plant is usually enough.
+11. Bring down a power from the west side of the refineries and then set the chemical plant to produce sulfur. The same setup can be copied to the west by extending the horizontal pipes to produce more sulfur, although a single plant is usually enough.
 
-12. Producing sulfuric acid. Add an underground pipe facing north to the western corner of the water pipe so that pipe has a vertical segment that you can cross over. The gap needs to be 2 tiles high.
+12. Add an underground pipe facing north to the western corner of the water pipe so that pipe has a vertical segment that you can cross over. The gap needs to be 2 tiles high.
 
-13. Add 3 pipe units going downward and then add another underground segment with a gap that is 2 tiles high. At the southern end of the gap, connect this pipe to a water source pipe that is east or west or south of it.
+13. Add 3 pipe units going downward and then add another underground segment with a gap that is 2 tiles high. At the southern end of the gap, add a single pipe unit. This marks the end of the water pipe. You can extend it to the east, west, or south so that it is connected to a water supply. When the pipe system fills with water, the sulfur plant will start producing.
 
-14. To the east of the 3-wide water pipe segment add a chemical plant facing east (todo:verify direction). There should be 4 tiles of space between this chemical plant and the horizontal water pipe.
+14. Producing sulfuric acid. To the east of the 3-high vertical water pipe segment add a chemical plant facing east (todo:verify direction). There should be 4 tiles of space between this chemical plant and the horizontal water pipe to its north. Set the plant to produce sulfuric acid. This plant will receive water from the vertical pipe to its west and output the acid to its east, when supplied.
 
-15. Place an inserter facing north to the north of the plant. North of the inserter place a transport belt that faces east and extend it until the edge of the area. Finally, place a long handed inserter facing north just below the horizontal water pipe so that it outputs sulfur onto the belt. Connect electric poles.
+15. Place an inserter facing north to the north of the acid plant. North of the inserter place a transport belt that faces east and extend it until the edge of the area. Finally, place a long handed inserter facing north just below the horizontal water pipe so that it outputs sulfur onto the belt. Connect electric poles.
 
-16. To the south of the chemical plant, add an inserter facing south and add a horizontal transport belt under the inserter.
+16. To the south of the acid plant, add an inserter facing south and add a horizontal transport belt under the inserter.
 
 17. Connect the new belt to your iron and copper supplier belt. The system should now produce sulfuric acid. A second acid production plant could be added on the other side of the vertical water pipe, although one plant is usually enough.
 
-18. Place a vertical short pipe of 3 units long the east wall of the acid production plant. This will collect the output.
+18. Place a vertical short pipe of 3 units long the east wall of the acid production plant. This will collect the output and provide a spot to pipe away sulfuric acid in the future.
 
 19. Producing batteries. East of the vertical sulfuric acid pipe, place a new chemical plant.
 
 20. Use inserters to take iron and copper from the supply belt below. Set the new plant to produce batteries, which it should begin to do now. Use a long handed inserter to output the batteries onto a second belt below the metal supplier. More battery production plants can be added to the east, by running the sulfuric acid pipe across the north walls of the plants, which are empty tiles.
 
-21. Producing plastic. Head back to the horizontal petroleum gas pipe. On its eastern end add two chemical plants side by side, facing south (todo: verify direction). The plants should take petroleum gas directly from the pipe. They do not have to be wall-to-wall or aligned vertically with anything else. Set these plants to produce plastic.
+21. Producing plastic. Head back to the horizontal petroleum gas pipe. On its eastern end add two chemical plants side by side, facing south (todo: verify direction), although one plant would also be enough at the start. The plants should take petroleum gas directly from the pipe on their north walls. They do not have to be wall-to-wall with each other or aligned vertically with anything else. Set these plants to produce plastic.
 
 22. Place inserters facing north below the plastic production plants. Below, place a transport belt going east, as the plastic output belt.
 
-23. Place long handed inserters facing south next to the other inserters. Add a second belt below the first one. This will be the coal input belt, and it should run just in between the plastic output belt and the sulfur output belt from earlier. Add electric poles to the row of inserters. Plastic production will begin as soon as the coal arrives.
+23. Place long handed inserters facing south next to the other inserters. Add a second belt below the first one. This will be the coal input belt, and it should run just in between the plastic output belt and the sulfur output belt from earlier. Add electric poles to the rows reserved for inserters. Plastic production will begin as soon as the coal reaches the plants.
 
-24. Producing explosives. The recipe requires sulfur, coal, and water. You have sulfur and coal belts in parallel, and water can be supplied.
+24. Producing explosives. The recipe requires sulfur, coal, and water. You have sulfur and coal belts in parallel, and water can be supplied. A practical spot for placing this plant would be on the west side of the vertical water pipe segment.
 
 
 
