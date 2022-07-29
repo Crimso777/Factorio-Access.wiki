@@ -33,7 +33,7 @@ This water supply pump requires no fuel or electricity to operate. Its size is 2
 
 
 # Tips for setting up an offshore pump
-
+* The offshore pump placing assistant activates when trying place an offshore pump near water. It presents a list of options for valid placements, with the top of the list being the closest valid placement. After making a placement, the resulting location of the offshore pump can be found via the scanner.
 * It helps to find a straight shore line. Cursor Mode can help with the search. 
 * A suitable location will have a 3 by 2 rectangle of water tiles with a 3 by 2 rectangle of land tiles next to it, with the broad sides of the rectangles touching. The pump would be placed in the middle of the land tile rectangle, on the waterfront. The first pipe unit would be placed on the middle of the land tile rectangle, behind the pump.
 * When a pipe is filling up with water, a brief sound of rushing water is heard, but it ends quickly when the pipe becomes full and the pump stops.
