@@ -28,5 +28,6 @@ Chapters 1 and 2 introduce the basics of the game such as how inventories work, 
 In addition, we have added info about an optional preset map named Compass Valley. It comes with the mod with favorable map generation and is the same map for every player. Also we have added an unofficial list of early game achievements to serve as high-level guidance and a preview of the game features.
 
 # [Start main pages: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
-# [See also: Optional preset map: Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map:-Compass-Valley)
-# [See also: Early Game Achievements](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Achievements)
+# [See also 1: Optional preset map: Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map:-Compass-Valley)
+# [See also 2: Early Game Achievements](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Achievements)
+# [See also 3: Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
