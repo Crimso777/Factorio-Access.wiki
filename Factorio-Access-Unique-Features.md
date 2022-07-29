@@ -1,6 +1,6 @@
 # Factorio Access Unique Features
 
-Some features of the Factorio Access mod are unique to it because they work as alternatives to vision-based features. Therefore, vanilla Factorio players may have trouble following Factorio Access players as they use these features. Therefore these features are listed and explained briefly on this page.
+Some features of the Factorio Access mod are unique to it because they work as alternatives to vision-based features. Therefore, vanilla Factorio players may have trouble following Factorio Access players as they use these features. These features are listed and explained briefly on this page.
 
 The mod design is geared toward keeping the experience as vanilla as possible and so the unique features are meant to be only alternatives to the vanilla features that depend on vision.
 
