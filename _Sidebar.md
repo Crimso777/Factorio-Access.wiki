@@ -6,6 +6,8 @@
 
 [[Early Game Achievements]]
 
+[[Factorio Access Unique Features]]
+
 [[Chapter 1: Gameplay basics]]
 
 [[Chapter 2: Resources and mining]]
