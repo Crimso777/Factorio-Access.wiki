@@ -30,15 +30,15 @@ This feature is an alternative to running to a specific location, which is far e
 # The character menu
 The inventory screen is the same, but in the mod it is navigated using arrow keys instead of the mouse. The same applies for interacting with building inventories: The keyboard is used instead of the mouse.
 
-The crafting menu is also the same but players can cycle through the crafting tabs using the arrow keys and the audio menu, without the graphical menu changing recipe tabs in sync with it. The craftying queue is accessed from the character menu as well and it works the same as the graphical crafting queue..
+The crafting menu is also the same but players can cycle through the crafting tabs using the arrow keys and the audio menu, without the graphical menu changing recipe tabs in sync with it. The crafting queue is accessed from the character menu as well and it works the same way as the graphical crafting queue.
 
 
 # The technology tree
-The technology tree is accessed also from the character menu although the graphical interface is not shown. Therefore a player may be browing technologies while the screen shows only the character inventory.
+The technology tree is also accessed from the character menu, although the graphical interface is not shown. Therefore a player may be browsing technologies while the screen shows only the character inventory.
 
 
 # Building previews
-In the mod, a building can either be dropped directly in front of the character, or it can be precisely placed using the cursor. When the building is held by the cursor, it is always held by its top left corner even though the current graphical preview does not match the functional preview in terms of the position and rotation. We are working on fixing that.
+In the mod, a building can either be dropped directly in front of the character, or it can be precisely placed using the cursor. When the building is held by the cursor, it is always held by its top left corner, even though the current graphical preview does not match the functional preview in terms of the position and rotation. We are working on fixing that.
 
 In addition, the mod offers the option to nudge placed buildings, by essentially rapidly picking them up and putting them down one tile to the side.
 
@@ -54,13 +54,13 @@ This feature is an alternative to viewing the graphical interface for warnings a
 # Transport belt analyzer
 This tool allows reading the contents of an entire transport belt by interfacing with a single tile of it.
 
-This feature is an alternative to observing visually the transport belt contents.
+This feature is an alternative to visually observing the transport belt contents.
 
 
-# Extra item Info
+# Extra item info
 Pressing the L key when examining an item in the character menu reads a short description of it. This feature is possibly thanks thanks to the team writing and integrating the short descriptions for every item.
 
-This feature is an alternative to visually observing the geometry, properties, and behavior of a deployable item, as well as constantly switching windows to look at wiki pages.
+This feature is an alternative to visually observing the geometry, properties, and behavior of a deployable item, as well as constantly switching windows to look at item wiki pages.
 
 
 # Analyzing electricity connections
