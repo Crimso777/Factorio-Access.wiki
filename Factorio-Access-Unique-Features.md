@@ -58,7 +58,7 @@ This feature is an alternative to visually observing the transport belt contents
 
 
 # Extra item info
-Pressing the L key when examining an item in the character menu reads a short description of it. This feature is possibly thanks thanks to the team writing and integrating the short descriptions for every item.
+Pressing the L key when examining an item in the character menu reads a short description of it. This feature is possibly thanks to the team writing and integrating the short descriptions for every item.
 
 This feature is an alternative to visually observing the geometry, properties, and behavior of a deployable item, as well as constantly switching windows to look at item wiki pages.
 
