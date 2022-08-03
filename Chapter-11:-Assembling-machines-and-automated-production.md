@@ -21,5 +21,14 @@ The three machines needed to start automated production are inserters, transport
 
 The machines also need to be powered, and so several electric poles are also needed. Other things that help with automation include chests, which can serve as item buffers; automated trains, which provide an alternative to transport belts; and logistic robots, which again provide an alternative to transport belts, in the late game.
 
+# Concept: Rows of assembling machines
+An assembling machine can be accessed from all four sides, but when arranged in rows, they are accessible mainly from two opposite sides, where transport belts run in parallel to the machine rows. A regular inserter can be used to access a belt that is one tile apart from the assembler, and a long handed inserter can be placed next to the regular inserter and reach over the first belt to access a second belt next to it. By applying this design on both sides, a row of assembling machines has easy access to four different transport belts. If each belt is reserved for a different item, this means a row of assembling machines can easily be set up to craft a recipe with up to three input ingredients and one output product. 
+
+However, transport belts can be set up with sideloading junctions such that they have different items on their left and right lanes, which means that the four accessible belts can actually reliably carry up to eight different items, which is enough for nearly every recipe in the game.
+
+The assembling machines on the rows could be placed tightly in order to fit the most assembling machines in an area, or the machines can be spaced apart so that you can walk or apply direct insertion in between them.
+
+The next chapter features more concepts and techniques and tips about factory design.
+
 
 # [Next page: "Chapter 12: Factory Building Guidance"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12:-Factory-Building-Guidance)
