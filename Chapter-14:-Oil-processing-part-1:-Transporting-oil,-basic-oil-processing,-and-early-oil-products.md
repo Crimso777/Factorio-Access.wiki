@@ -41,7 +41,7 @@ A complete setup for basic oil processing can produce solid fuel, sulfur, sulfur
 As an alternative, it is possible to split up the oil processing area to make different recipes in different areas. For example, one area can make only solid fuel, sulfur and plastic; and another area can make only acid and batteries. This would lead to the main area requiring only crude oil, coal, and water. The second area would require water, sulfur, iron, copper, and perhaps barrels.
 
 
-#Technique: Basic oil processing row
+# Technique: Basic oil processing row
 The simple way to set up a row of refineries with basic oil processing is to sandwich them between a pair of pipes. After one refinery is placed, a pipe running across its back wall would surely interface with its input for crude oil and a pipe running across its front wall would surely collect petroleum gas from its output. These pipes can be extended and additional refineries can be easily placed in between them with the same orientation as the first. Small electric poles running alongside the crude oil pipe would be able to power the refineries.
 
 
