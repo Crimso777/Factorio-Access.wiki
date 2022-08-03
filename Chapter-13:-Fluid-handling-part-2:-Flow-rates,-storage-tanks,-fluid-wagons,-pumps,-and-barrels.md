@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 12: Cars and Trains"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12%3A-Cars-and-Trains)
+# [Previous page: "Chapter 12: Factory Building Guidance"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12:-Factory-Building-Guidance)
 
 # Fluid flow rates
 While a fluid moves by itself through a fluid system such as a long pipeline, its flow rate decreases as the pipe length increases. The decrease in flow rate does not matter for pipelines with very few machines connected, but the difference becomes a problem if pipeline is super long and the fluid demand from the pipeline is high. The easiest solution to this problem is to move as much as possible as of the pipeline underground because underground pipe segments do not count towards the flow rate calculations. A second solution is building a second non-touching pipeline alongside the first to support a greater total flow volume. The third solution is placing pumps regularly along the pipeline, with pump between any 16 or so pipe units (including pipe to ground units but not underground segments), although the pumps need to be powered.
