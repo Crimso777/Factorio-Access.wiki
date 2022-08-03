@@ -45,7 +45,7 @@ As an alternative, it is possible to split up the oil processing area to make di
 The simple way to set up a row of refineries with basic oil processing is to sandwich them between a pair of pipes. After one refinery is placed, a pipe running across its back wall would surely interface with its input for crude oil and a pipe running across its front wall would surely collect petroleum gas from its output. These pipes can be extended and additional refineries can be easily placed in between them with the same orientation as the first. Small electric poles running alongside the crude oil pipe would be able to power the refineries.
 
 
-# Technique: sulfur plant row (pipe sideways plant pipe)
+# Technique: sulfur plant row
 The easy way to arrange sulfur producing chemical plants is to lay them out in a row with 1 tile of space between each pair, although it is also worth noting that your practically need very few such plants because of how fast they work. The key to this design is to turn the chemical plants sideways, so that the output of one plant faces the input of the other as they are arranged in row.
 
 Afterwards, a pipe is run along both side walls of the chemical plants. One of the pipes has petroleum gas and the other has water. Use the cursor to check if the petroleum gas input is located next to the petroleum gas pipe. If not, you can simply rotate all the chemical plants by 180 degrees to make the inputs line up correctly.
