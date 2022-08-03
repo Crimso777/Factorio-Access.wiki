@@ -84,7 +84,7 @@ Usually every area has some input belts and output belts. All these belts need t
 Another idea for transporting large quantities of items across a larger base is the use of trains. And another alternative that becomes available in the late game is moving items between areas via flying logistic robots.
 
 
-#Concept: The main bus base design
+# Concept: The main bus base design
 The main bus is a popular idea for designing factories. Similar to how data buses run parallel to each other on an electronic circuit, the essential idea of the main bus is to have the transport belts for commonly used ingredients running parallel to each other in a long uninterrupted line that forms the central highway of the factory. Production areas are located along one or two sides of the main bus, usually with their rows running perpendicular to the direction of the bus. Splitters and underground belts are used extensively to split the bus belts to create branches that go off into the production areas. Similarly, output belts from production areas are brought to the bus to joined to it via underground belts and splitters. An extensive main bus tends to be fifty tiles to a hundred tiles in thickness, and with two-tile-wide spaces in between the belts for different item types so that splitters and underground belts can be placed without creating too much commotion.
 
 The bus typically begins with groups of furnaces that output onto multiple belts that are reserved for iron, copper, and steel. In addition the bus has belts for coal, stone, and stone bricks. Since electronic circuits are used in so many recipes, there is a belt for them too, that comes out from a production area that takes in some of the iron and copper. Some intermediates like iron gear wheels may also have belts on the main bus, but they can also be substituted by having more iron belts and applying last step production.
@@ -96,7 +96,7 @@ The "mall" is the community-given name to an area with assembling machines that 
 A mall can be designed with each machine having an input chest and an output chest and being supplied by hand. Alternatively, malls can be designed using assembling machine rows that take advantage of direct insertion.
 
 
-#Concept: Rows of assembling machines
+# Concept: Rows of assembling machines
 
 An assembling machine can be accessed from all four sides, but when arranged in rows, they are accessible mainly from two opposite sides, where transport belts run in parallel to the machine rows. A regular inserter can be used to access a belt that is one tile apart from the assembler, and a long handed inserter can be placed next to the regular inserter and reach over the first belt to access a second belt next to it. By applying this design on both sides, a row of assembling machines has easy access to four different transport belts. If each belt is reserved for a different item, this means a row of assembling machines can easily be set up to craft a recipe with up to three input ingredients and one output product. 
 
