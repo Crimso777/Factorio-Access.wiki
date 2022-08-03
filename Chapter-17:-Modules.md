@@ -1,9 +1,9 @@
-# [Previous page: Chapter 16: "Blueprints and planners"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16%3A-Blueprints-and-planners)
+# [Previous page: Chapter 16: "Cars and Trains"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16:-Cars-and-Trains)
 
 
 
 # Modules basics
-Modules are devices that can be placed inside various machines to modify how they behave. Basic modules require circuits and advanced circuits to make. Higher tier modules have stronger effects and require processing units to make. There are three types of modules and the effects of multiple modules stack linearly.
+Modules are devices that can be placed inside various machines to modify how they behave. Basic modules require circuits and advanced circuits to make, which requires basic oil processing. Higher tier modules have stronger effects and require processing units to make. There are three types of modules and the effects of multiple modules stack linearly.
 
 # Efficiency modules
 Efficiency modules decrease the power consumption of machines. They also decrease the pollution output because it is directly proportional to the power consumption.  Efficiency modules make the most difference when used in the most polluting machines, which are electric mining drills, pumpjacks, oil refineries, and chemical plants. Tier 1 efficiency modules decrease power consumption and pollution by 30%. When multiple efficiency modules are used in the same machine, their maximum reduction effect is 80%.
