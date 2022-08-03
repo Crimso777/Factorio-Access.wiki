@@ -1,5 +1,6 @@
 # [Previous page: "Chapter 13: Fluid handling part 2: Flow rates, storage tanks, fluid wagons, pumps, and barrels"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13%3A-Fluid-handling-part-2%3A-Flow-rates%2C-storage-tanks%2C-fluid-wagons%2C-pumps%2C-and-barrels)
 
+
 # Obtaining and transporting oil
 Oil is extracted from the ground using pumpjacks, which can only be built on top of oil pools that are found already exposed in oil fields. Every oil pool has a yield percentage which translates to how much oil is extracted in each cycle of the pumpjack. This yield decreases as the pool gets drained, but it never reaches zero, meaning that you are guaranteed a trickling supply of crude oil in the late game, although usually it becomes inefficient enough for you to seek additional oil fields.
 
@@ -9,45 +10,91 @@ The oil pipeline option is generally the cheapest one. For the pipeline, a singl
 
 The second main challenge with obtaining oil is getting power to your oil fields in order to make the pumpjacks work. One option for this is to have long power lines running alongside your pipeline or train line, which is quite doable with big electric poles. The other option is to generate power locally at the oil fields. Solar panels are quite feasible in this use case because even when they don't work at night, they tend to be enough to keep your oil supply going. Alternatively, you can turn some of the local oil into solid fuel to run a local steam engine plant.
 
+
 # Oil processing overview
 Oil processing in Factorio begins at the oil refinery building, which can do either basic oil processing or advanced oil processing or also coal liquification. Afterward, the fluids produced at the oil refinery are piped into chemical plants, which produce further fluids and/or oil products to be used around the factory. Many oil processing recipes require water and so it is generally recommended to build your petrochemical area near a water source or to build a water pipeline to it. Basic oil processing is sufficient by itself throughout the mid game but the late game recipes require products obtained via advanced oil processing.
+
 
 # Oil refinery
 The oil refinery is a 5x5 building that consumes a lot of power (around half a steam engine's worth). It consists of several pipes, tanks, and a smokestack that blasts out black smoke during operation. It has two input pipes on its back with a tile of space between them and three output pipes along its front, with a tile of space in between adjacent outputs. A single oil refinery has decent production rates in general, but as with anything else in Factorio, it is useful to have multiple of them.
 
-# Basic oil processing
-Basic oil processing is the first available refinery recipe, and it turns an input of crude oil into an output of petroleum gas that is accessible from one of the output pipes at corner of the front face. This recipe does not require water. After using basic oil processing for early chemical science production, one is able to unlock advanced oil processing, but one can continue with basic oil processing to cover most of their oil product needs, if they prefer.
 
 # Chemical plant
 A chemical plant is a 3x3 building that works just like an assembling machine, but it involves chemical processes that can input and/or output fluids via pipes. The building has a large storage tank, various pipes, and a smokestack that blasts out smoke while the building is operating. Its two input pipes are along its back with one tile of space in between them, and its two output pipes are similarly across its front with a tile of space in between them. The building consumes half as much power as an oil refinery. For chemical plant recipes, the input pipe for each fluid is at a fixed corner of the building that cannot be swapped, although the building can be rotated to face four directions. Apart from making oil products, chemical plants are also useful for cracking purposes after unlocking advanced oil processing.
 
+
 # Basic oil products
 Oil products are generally produced in chemical plants. The first available oil products in Factorio are sulfur, plastic, solid fuel, and explosives. Sulfur is made from petroleum gas and water. It is used in making chemical science packs, and it can be further processed to make sulfuric acid, which can be used to make batteries and other things. Plastic is made from coal and petroleum gas, and it is used in making advanced circuits and various composite materials. Solid fuel is a processed fuel that can be made from various fluids including petroleum gas. It has higher energy density than coal and performs better in vehicles. Explosives are used for clearing cliffs and producing various heavy armaments. There are some other oil products in Factorio, but they require advanced oil processing.
 
-# Setting Up an area for basic oil products
+
+# Basic oil processing
+Basic oil processing is the first available refinery recipe, and it turns crude oil into petroleum gas. The crude oil is fed from an input pipe interface behind the refinery building and the petroleum gas output is at a front face corner of the building. 
+
+When compared to advanced oil processing, basic oil processing is a lot simpler to set up because it has only one input and only one output. It also uses less space. However, it produces only about half as much output for the same amount of crude oil, and it does not produce heavy oil or light oil, which are needed for later recipes. Nevertheless, you can still use basic oil processing for the majority of your petroleum gas needs throughout the game.
+
+
+# Setting up a basic oil processing area
+Generally, it is practical to set up oil processing using buildings arranged in rows. Just like how one arranges rows of assembling machines with transport belts for different items around them, one can arrange rows of chemical plants and oil refineries with pipes of different fluids around them. Individual techniques for arranging machines in rows have been outlined below.
+
+A complete setup for basic oil processing can produce solid fuel, sulfur, sulfuric acid, batteries, and plastic. As ingredients, the setup needs crude oil to make the petroleum gas, water to make sulfur, coal to make plastic, and finally iron and copper plates to make sulfuric acid and batteries. In addition, a supply of empty barrels, or steel to make empty barrels, may be useful in order to transport sulfuric acid, although it can also be piped. The area also needs a good amount of space to arrange pipes and belts, with at least 20 tiles by 20 tiles to do things comfortably.
+
+As an alternative, it is possible to split up the oil processing area to make different recipes in different areas. For example, one area can make only solid fuel, sulfur and plastic; and another area can make only acid and batteries. This would lead to the main area requiring only crude oil, coal, and water. The second area would require water, sulfur, iron, copper, and perhaps barrels.
+
+
+#Technique: Basic oil processing row
+The simple way to set up a row of refineries with basic oil processing is to sandwich them between a pair of pipes. After one refinery is placed, a pipe running across its back wall would surely interface with its input for crude oil and a pipe running across its front wall would surely collect petroleum gas from its output. These pipes can be extended and additional refineries can be easily placed in between them with the same orientation as the first. Small electric poles running alongside the crude oil pipe would be able to power the refineries.
+
+
+# Technique: sulfur plant row (pipe sideways plant pipe)
+The easy way to arrange sulfur producing chemical plants is to lay them out in a row with 1 tile of space between each pair, although it is also worth noting that your practically need very few such plants because of how fast they work. The key to this design is to turn the chemical plants sideways, so that the output of one plant faces the input of the other as they are arranged in row.
+
+Afterwards, a pipe is run along both side walls of the chemical plants. One of the pipes has petroleum gas and the other has water. Use the cursor to check if the petroleum gas input is located next to the petroleum gas pipe. If not, you can simply rotate all the chemical plants by 180 degrees to make the inputs line up correctly.
+
+Once the inputs are lined up, add a single pipe unit in front of each input so that an L-shaped pipe connects the input with its respective pipe. Since the sulfur plant output pipes produce nothing, they do not connect. 
+
+The last step is to collect the sulfur. This is done by placing long handed inserters that face the chemical plants, one per plant, alongside one of the fluid pipes without any gaps. The inserters will reach over the pipes and take out sulfur from the plants and place the sulfur on the tiles one beyond the tiles behind them. This marks where the sulfur output belt is placed, one tile away from the long handed inserters. As for powering the row, a small electric pole placed next to each inserter would be able to reach the respective chemical plant. 
+
+
+# Technique: plastic plant row
+Chemical plants that produce plastic can be arranged wall-to-wall in a row, all facing the same direction. A single pipe is run along the back walls of the plants to supply them with petroleum gas.
+
+On the front side of each plant, a small electric pole, a regular inserter, and long handed inserter is added, with one being for the input and the other for the output. By the inserters the coal input belt and the plastic output belt can be placed.
+
+
+# Technique: acid and battery plants row
+Sulfuric acid plants, battery plants, and also assembling machines for barreling sulfuric acid, can all be placed in the same row, and in practice, one of each is enough for most purposes.
+
+The plants can be placed all facing the same direction, with a tile of space in between each pair. Then a water pipe is run across the back wall and an empty pipe is run along the front wall. Next, the recipes are assigned to the plants. Battery plants need to be rotated by 180 degrees to collect from the acid pipe instead of the water pipe. An assembling machine to barrel the acid also needs to be rotated correctly to face the acid pipe. Make sure to have acid plants at the start of the row, then have the battery plants, and at the end have the assembling machines. 
+
+After settling the recipes, it saves some space to remove the water pipe that stretches after the last sulfuric acid plant. Now, as done with the sulfur and plastic plant setups, transport belts and inserters can be added on either sides of the chemical plant rows to supply the metal plates and sulfur, and output the batteries. Some sideloading will be necessary to make all the needed ingredients easily available. Alternatively, it may be simpler to just have battery plants on a separate row.
+
+
+# Full Tutorial: Setting Up an area for basic oil products
 Generally, it is practical to set up oil processing in consecutive rows, as done with assembling machines. In essence, the refineries and chemical plants replace the assembling machines and the pipes replace the transport belts. In this explanation we will start with a crude oil pipe entering the area from the north and build towards the south. Most recipes have only one ingredient, so basic oil processing is fairly straightforward. The complete area requires a supply of crude oil, water, coal, copper plates, and iron plates. The area produces sulfur, sulfuric acid, batteries, and plastic. The area needs to be at least 30 tiles high and 15 tiles wide.
 
 The setup in a glance:
 
-Top row: horizontal crude oil pipe
+* Top row: horizontal crude oil pipe
 
-Below it: oil refineries
+* Below it: oil refineries
 
-Below them: horizontal petroleum gas pipe
+* Below them: horizontal petroleum gas pipe
 
-On its west end: A sulfur production plant with a horizontal water pipe below it.
+* On its west end: A sulfur production plant with a horizontal water pipe below it.
 
-Below the pipe: long-handed sulfur output inserter, the sulfur output belt.
+* Below the pipe: long-handed sulfur output inserter, the sulfur output belt.
 
-Below the sulfur belt: inserter for sulfur input, below which is the chemical plant producing sulfuric acid, and to its east is a storage tank and then the chemical plant producing batteries.
+* Below the sulfur belt: inserter for sulfur input, below which is the chemical plant producing sulfuric acid, and to its east is a storage tank and then the chemical plant producing batteries.
 
-Below the battery plant: inserters and two transport belts for supplying copper and iron and taking away produced batteries.
+* Below the battery plant: inserters and two transport belts for supplying copper and iron and taking away produced batteries.
 
-Optional: Explosives plant to the west of the sulfuric acid plant or east of the battery plants.
+* Optional: Explosives plant to the west of the sulfuric acid plant or east of the battery plants.
 
-Meanwhile on the east end of the petroleum gas pipe: two chemical plants connected directly to the horizontal petroleum gas pipe.
+* Meanwhile on the east end of the petroleum gas pipe: two chemical plants connected directly to the horizontal petroleum gas pipe.
 
-Below them: Inserters, a belt for taking away the produced plastic, and a belt below it for supplying coal.
+* Below them: Inserters, a belt for taking away the produced plastic, and a belt below it for supplying coal.
+
+Now to build this set up in steps:
 
 1. Producing petroleum gas. Add a small underground segment to the crude oil pipeline using pipes to ground, at least one high, so that you can cross over the pipe. 
 
