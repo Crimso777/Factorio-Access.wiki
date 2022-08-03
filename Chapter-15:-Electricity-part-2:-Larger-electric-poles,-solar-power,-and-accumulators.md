@@ -23,4 +23,4 @@ In terms of priorities within an electric network, accumulators get recharged us
 
 
 
-# [Next page: Chapter 16: "Blueprints and planners"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16%3A-Blueprints-and-planners)
+# [Next page: Chapter 16: "Cars and Trains"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16:-Cars-and-Trains)
