@@ -82,4 +82,4 @@ The main bus is a popular technique for designing factories. Similar to how data
 The "mall" is the community-given name to an area with assembling machines that produce intermediate items and machines, specifically for you to use when building your factory, rather than being used for science production. There is no standard for which recipes a mall should contain, but popular recipes for a starter level mall include the most frequently used items such as iron gear wheels, electronic circuits, pipes, assembling machines, transport belts, underground belts, splitters, inserters, and long handed inserters. The assembling machines in malls typically have small output buffers to pick up the items from, such as chests with restricted inventories, or short transport belts that connect to nothing.
 
 
-# [Next page: "Chapter 12: Cars and Trains"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12%3A-Cars-and-Trains)
+# [Next page: "Chapter 12: Factory Building Guidance"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12:-Factory-Building-Guidance)
