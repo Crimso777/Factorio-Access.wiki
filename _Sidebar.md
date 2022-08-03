@@ -30,7 +30,7 @@
 
 [[Chapter 11: Assembling machines and automated production]]
 
-[[Chapter 12: Cars and Trains]]
+[[Chapter 12: Factory Building Guidance]]
 
 [[Chapter 13: Fluid handling part 2: Flow rates, storage tanks, fluid wagons, pumps, and barrels]]
 
@@ -38,7 +38,7 @@
 
 [[Chapter 15: Electricity part 2: Larger electric poles, solar power, and accumulators]]
 
-[[Chapter 16: Blueprints and planners]]
+[[Chapter 16: Cars and Trains]]
 
 [[Chapter 17: Modules]]
 
