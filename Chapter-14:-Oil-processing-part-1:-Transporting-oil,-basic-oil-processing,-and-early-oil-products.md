@@ -42,10 +42,10 @@ As an alternative, it is possible to split up the oil processing area to make di
 
 
 # Technique: Basic oil processing row
-The simple way to set up a row of refineries with basic oil processing is to sandwich them between a pair of pipes. After one refinery is placed, a pipe running across its back wall would surely interface with its input for crude oil and a pipe running across its front wall would surely collect petroleum gas from its output. These pipes can be extended and additional refineries can be easily placed in between them with the same orientation as the first. Small electric poles running alongside the crude oil pipe would be able to power the refineries.
+The simple way to set up a row of refineries with basic oil processing is to sandwich them between a pair of pipes. After one refinery is placed, a pipe running across its back wall would surely interface with its input for crude oil and a pipe running across its front wall would surely collect petroleum gas from its output. These pipes can be extended and additional refineries can be easily placed in between them, with the same orientation as the first. Small electric poles running alongside the crude oil pipe would be able to power the refineries.
 
 
-# Technique: sulfur plant row
+# Technique: Sulfur plant row
 The easy way to arrange sulfur producing chemical plants is to lay them out in a row with 1 tile of space between each pair, although it is also worth noting that your practically need very few such plants because of how fast they work. The key to this design is to turn the chemical plants sideways, so that the output of one plant faces the input of the other as they are arranged in row.
 
 Afterwards, a pipe is run along both side walls of the chemical plants. One of the pipes has petroleum gas and the other has water. Use the cursor to check if the petroleum gas input is located next to the petroleum gas pipe. If not, you can simply rotate all the chemical plants by 180 degrees to make the inputs line up correctly.
@@ -55,42 +55,44 @@ Once the inputs are lined up, add a single pipe unit in front of each input so t
 The last step is to collect the sulfur. This is done by placing long handed inserters that face the chemical plants, one per plant, alongside one of the fluid pipes without any gaps. The inserters will reach over the pipes and take out sulfur from the plants and place the sulfur on the tiles one beyond the tiles behind them. This marks where the sulfur output belt is placed, one tile away from the long handed inserters. As for powering the row, a small electric pole placed next to each inserter would be able to reach the respective chemical plant. 
 
 
-# Technique: plastic plant row
-Chemical plants that produce plastic can be arranged wall-to-wall in a row, all facing the same direction. A single pipe is run along the back walls of the plants to supply them with petroleum gas.
+# Technique: Plastic plant row
+Chemical plants that produce plastic can be arranged in a row with zero or one tiles of space in between, and all facing the same direction. A single pipe is run along the back walls of the plants to supply them with petroleum gas.
 
 On the front side of each plant, a small electric pole, a regular inserter, and long handed inserter is added, with one being for the input and the other for the output. By the inserters the coal input belt and the plastic output belt can be placed.
 
 
-# Technique: acid and battery plants row
-Sulfuric acid plants, battery plants, and also assembling machines for barreling sulfuric acid, can all be placed in the same row, and in practice, one of each is enough for most purposes.
+# Technique: Sulfuric acid plants row
+Sulfuric acid plants can be placed in simple rows sandwiched between pipes, although one or two would be enough for most cases.
 
-The plants can be placed all facing the same direction, with a tile of space in between each pair. Then a water pipe is run across the back wall and an empty pipe is run along the front wall. Next, the recipes are assigned to the plants. Battery plants need to be rotated by 180 degrees to collect from the acid pipe instead of the water pipe. An assembling machine to barrel the acid also needs to be rotated correctly to face the acid pipe. Make sure to have acid plants at the start of the row, then have the battery plants, and at the end have the assembling machines. 
+The plants can be placed all facing the same direction, with zero or one tiles of space in between each pair. Then a water pipe is run across the back wall and an empty pipe is run along the front wall, for it to collect sulfuric acid. 
 
-After settling the recipes, it saves some space to remove the water pipe that stretches after the last sulfuric acid plant. Now, as done with the sulfur and plastic plant setups, transport belts and inserters can be added on either sides of the chemical plant rows to supply the metal plates and sulfur, and output the batteries. Some sideloading will be necessary to make all the needed ingredients easily available. Alternatively, it may be simpler to just have battery plants on a separate row.
+After settling the recipes, long handed inserters to feed solid ingredients are placed by either of the pipes, one or two per plant. You can either have one belt with iron plates and sulfur on its left and right lanes, or you can have a belt of iron on one side of the plants and a belt of sulfur on the other side.
 
+# Technique: Battery plants row
+Battery plants can be placed like plastic plants, in a row with one or zero tiles of space in between them. A pipe is run along the back walls of all the plants to supply the sulfuric acid. Along the fronts, you need a regular inserter and a long handed inserter each, for item inputs and outputs. Beyond the inserters, place an input belt with iron and copper on its lanes, and the battery output belt. If you prefer to have one type of item per belt, you can use three belts and the techniques to reach belts that are three tiles away.
 
 # Full Tutorial: Setting Up an area for basic oil products
-Generally, it is practical to set up oil processing in consecutive rows, as done with assembling machines. In essence, the refineries and chemical plants replace the assembling machines and the pipes replace the transport belts. In this explanation we will start with a crude oil pipe entering the area from the north and build towards the south. Most recipes have only one ingredient, so basic oil processing is fairly straightforward. The complete area requires a supply of crude oil, water, coal, copper plates, and iron plates. The area produces sulfur, sulfuric acid, batteries, and plastic. The area needs to be at least 30 tiles high and 15 tiles wide.
+In this explanation we will start with a crude oil pipe entering the area from the north and build towards the south. The complete area requires a supply of crude oil from the north, water from the south, and then from either east or west coal, copper plates, and iron plates. The area produces sulfur, sulfuric acid, batteries, and plastic. The area needs to be at least 30 tiles high and 15 tiles wide and can be expanded to produce also explosives and solid fuel.
 
 The setup in a glance:
 
-* Top row: horizontal crude oil pipe
+* Top row: Horizontal crude oil pipe
 
-* Below it: oil refineries
+* Below it: Oil refineries
 
-* Below them: horizontal petroleum gas pipe
+* Below them: Horizontal petroleum gas pipe
 
-* On its west end: A sulfur production plant with a horizontal water pipe below it.
+* On its west end: One sulfur production plant with a horizontal water pipe below it.
 
-* Below the pipe: long-handed sulfur output inserter, the sulfur output belt.
+* Below the pipe: One long-handed sulfur output inserter, the sulfur output belt.
 
-* Below the sulfur belt: inserter for sulfur input, below which is the chemical plant producing sulfuric acid, and to its east is a storage tank and then the chemical plant producing batteries.
+* Below the sulfur belt: regular inserter for sulfur input, below which is one sideways chemical plant producing sulfuric acid, and to its east is a storage tank and then the chemical plant producing batteries.
 
 * Below the battery plant: inserters and two transport belts for supplying copper and iron and taking away produced batteries.
 
 * Optional: Explosives plant to the west of the sulfuric acid plant or east of the battery plants.
 
-* Meanwhile on the east end of the petroleum gas pipe: two chemical plants connected directly to the horizontal petroleum gas pipe.
+* Meanwhile on the east end of the petroleum gas pipe: Two chemical plants for plastic, connected directly to the horizontal petroleum gas pipe.
 
 * Below them: Inserters, a belt for taking away the produced plastic, and a belt below it for supplying coal.
 
