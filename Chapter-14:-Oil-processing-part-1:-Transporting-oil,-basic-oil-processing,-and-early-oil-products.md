@@ -68,6 +68,8 @@ The plants can be placed all facing the same direction, with zero or one tiles o
 
 After settling the recipes, long handed inserters to feed solid ingredients are placed by either of the pipes, one or two per plant. You can either have one belt with iron plates and sulfur on its left and right lanes, or you can have a belt of iron on one side of the plants and a belt of sulfur on the other side.
 
+At the end of the row, or perhaps in a nearby area connected via underground pipes, you can set up a tier 2 assembling machine that takes empty barrels and fills them with sulfuric acid, so that the acid can be transported to other parts of the factory via belts. Alternatively, you can have the acid pipes travel across the factory.
+
 # Technique: Battery plants row
 Battery plants can be placed like plastic plants, in a row with one or zero tiles of space in between them. A pipe is run along the back walls of all the plants to supply the sulfuric acid. Along the fronts, you need a regular inserter and a long handed inserter each, for item inputs and outputs. Beyond the inserters, place an input belt with iron and copper on its lanes, and the battery output belt. If you prefer to have one type of item per belt, you can use three belts and the techniques to reach belts that are three tiles away.
 
