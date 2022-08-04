@@ -68,6 +68,10 @@ In the mod, building previews announce whether the building will be within range
 
 This feature is an alternative to the visual overlay that tells which tiles have electricity coverage.
 
+# Offshore pump placement menu
+In the mod, when you try to place an offshore pump near water, the game automatically find and lists valid locations, starting from those nearest to you. Upon selecting an option, the pump is automatically placed. 
+
+This feature is an alternative to to the visual overlay that shows which pump placements are valid.
 
 # Combat
 Combat is not yet fully accessible in this mod. Therefore players are recommended to play in peaceful mode or with enemies removed.
