@@ -15,6 +15,13 @@ The good news is that you are a very skilled engineer who can craft a lot of thi
 
 The first thing you will need to do is to mine some metals and start smelting them. You have some fuel burning machines available to you at the start, and a steady coal supply would be useful. You will need to gather some resources and do some crafting by hand. This way you can build your first electric power system, which will support your first research labs. As you do research, you will unlock new technologies that will help you automate the production of further research, and other technologies that will unlock new mechanics.
 
+# Mod accessibility overview
+Factorio has a large variety of features, many of which are optional. As of 4 August 2022, Factorio Access supports all the core gameplay features such as navigation, crafting, building, and research. Furthermore, support is added for analyzing power grids, pipes, and transport belts. Several unique features have been added to the mod to work as alternatives to vision-based features, and they are listed in the page linked below. Key information about items and buildings in the game can be found summarized in game and in detail on this wiki. As for assistance with factory design, this wiki and other information sources are available.
+
+As of right now, it is possible to reach the end goal of building and launching a space rocket. Meanwhile, feedback is being received from the community about how to improve the core gameplay features. 
+
+Meanwhile, accessibility is not yet added for various optional features, some of which are pretty central to the gameplay experience. Features to be added include trains, combat, multiplayer, and flying robots.
+
 
 # Information sources overview
 
@@ -23,7 +30,7 @@ For information about how to install the mod and a summary of the controls, see 
 
 # Wiki chapters overview
 
-Chapters 1 and 2 introduce the basics of the game such as how inventories work, controls, how progress in the game is measured, what resources exist, and how to gather them. Chapters 3 to 6 cover the machines and systems of the very early game known as the "burner era". Chapter 7 introduces electric power and Chapter 8 explains research and technology. Chapters 9 to 11 cover the tools and concepts of automation, which lie at the heart of the game. Chapters 12 and onward cover later systems and concepts that get unlocked as technology progresses.
+Chapters 1 and 2 introduce the basics of the game such as how inventories work, controls, how progress in the game is measured, what resources exist, and how to gather them. Chapters 3 to 6 cover the machines and systems of the very early game known as the "burner era". Chapter 7 introduces electric power and Chapter 8 explains research and technology. Chapters 9 to 12 cover the tools and concepts of automation, which lie at the heart of the game. Chapters 13 and onward cover later systems and concepts that get unlocked as technology progresses.
 
 In addition, we have added info about an optional preset map named Compass Valley. It comes with the mod with favorable map generation and is the same map for every player. Also we have added an unofficial list of early game achievements to serve as high-level guidance and a preview of the game features.
 
