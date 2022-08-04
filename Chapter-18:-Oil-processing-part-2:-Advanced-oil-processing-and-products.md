@@ -12,7 +12,9 @@ This entry is yet to be written.
 A third mode that oil refineries have is coal liquification, which is unlocked with production science in the mid to late game. It requires regular solid coal, a bit of heavy oil, and some steam as inputs, and it produces mostly heavy oil, some light oil, and a bit of petroleum gas. The piping for coal liquification is as messy as with advanced oil processing, but it allows one to substitute for oil with coal in case of an oil shortage and it also allows extracting more chemical energy per unit from the coal that gets processed.
 
 # Advanced oil products
-Advanced oil products are lubricant and rocket fuel. Lubricant is used for advanced mechanical systems like robotics and express transport belts and rocket fuel is an extra-processed fuel that is superior to solid fuel and is required for assembling space rockets.
+Advanced oil products are lubricant and rocket fuel. Lubricant is made from heavy oil and is used for advanced mechanical systems like robotics and express transport belts. Rocket fuel is an extra-processed fuel made from light oil and solid fuel. Rocket fuel is superior to solid fuel in energy density and performance, and is required for assembling space rockets. 
+
+Furthermore, heavy oil and light oil can also be converted into solid fuel, with light oil being far more efficient at this than heavy oil or petroleum gas.
 
 
 
