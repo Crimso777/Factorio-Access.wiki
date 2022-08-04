@@ -124,7 +124,7 @@ Finally, if you plan to set up multiple recipes in an area, make sure to set up 
 # Technique: Tight assembling machine rows
 This layout is essentially the same as using simple and spaced rows, but making the rows tighter allows one to fit more assembling machines into the same area. The downsides are that this makes navigation in the area more difficult, that it does not leave space for setting up any direct insertion, and that it requires twice as many electric poles to build. Usually, using space freely is neater than trying to tightly pack everything, but there can be times where you may want to replace a simple row with a tight row to slightly boost the overall production there.
 
-The way to build this setup is the same as that of simple assembling machine row, except that this time that a small electric pole must be placed on both sides of each machine, perhaps in line with the center of each machine. Consequently, there is less space for inserters and so one needs to think more carefully about which inserters are needed. If you use medium electric poles instead, then every second machine needs a pair instead of every single one.
+The way to build this setup is the same as that of simple assembling machine row, except that this time that a small electric pole must be placed on both sides of every second machine, perhaps in line with the center of the machine. Consequently, there is less space for inserters and so one needs to think more carefully about which inserters are needed. If you use medium electric poles instead, then every second machine needs a pair instead of every single one.
 
 
 # Technique: Double assembling machine rows
@@ -168,7 +168,7 @@ At the start of the input belt, create a sideloading junction from your coal and
 # Technique: High capacity furnace row 
 This design uses more inserters and belts than the simple design and requires an additional tile row of space. However, the design can be repeated for longer on a longer row because a full belt of ore is provided instead of half a belt. This setup will support up to 48 stone furnaces in row with a regular transport belt. Furthermore the larger footprint makes the design easy to replace later on with electric furnaces.
 
-Start by placing a row of stone or steel furnaces with a tile of space between each and place a small electric pole in every second space. As with the simple design, the other spaces can be walked through, which is extra useful for long rows.
+Start by placing a row of stone or steel furnaces with a tile of space between each and place a small electric pole in every second space. As with the simple design, the other spaces can be walked through, which is extra useful for long rows. If you prefer to have a tighter area with more furnaces and no walking through, then you can instead have wall-to-wall pairs of furnaces with an electric pole placed between every pair.
 
 On the input side of the row, run the coal and ore belts, and run the output belt on the other side. Place a long handed inserter and regular inserter on the input side of both belts and a regular inserter on the output side.
 
@@ -203,7 +203,7 @@ Now that the the first five machines on both rows are set up, the other machines
 
 These later assembling machines can output into chests or onto short transport belt segments that serve as output buffers. Meanwhile, the science pack assemblers can be located at the ends of their rows so that they can output onto new output belts using long handed inserters and these belts can be destined to science labs.
 
-There are different versions of this nifty compact setup that one can try, and certainly larger factories would benefit from less compact setups because this setup can barely keep up with only one lane of iron plates being supplied to it. As a modification, for example, the copper lane cane be on a new belt that stretches across the top row and the plates belt can have two lanes of iron plates instead. And later the belt can be upgraded to a fast belt and carry one lane of iron and one lane of steel instead. There are many possibilities as you keep tinkering.
+There are different versions of this nifty compact setup that one can try, and certainly larger factories would benefit from less compact setups because this setup can barely keep up with only one lane of iron plates being supplied to it. As a modification, for example, the copper lane cane be on a new belt that stretches across the top row and the plates belt can instead have two lanes of iron plates. And later the plates belt can be upgraded to a fast belt and carry one lane of iron and one lane of steel. There are many possibilities as you keep tinkering.
 
 
 
