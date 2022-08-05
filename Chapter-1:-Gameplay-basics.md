@@ -37,7 +37,16 @@ Other navigation options exist as well, such as teleporting to the location of t
 # The entity scanner
 The engineer's portable scanner identifies and reports nearby entities and always has enough power to work. Run the scanner by pressing END. This will index all entities within about 250 tiles. The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the ordering. You can cycle through the list using PAGE UP and PAGE DOWN or reread the currently selected entity by pressing HOME. If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you hold SHIFT you can cycle between distance mode and counter mode. 
 
-You can also press CONTROL + HOME to move the cursor to the selected entity, although cursor interactions are very limited for entities that are more than about 8 tiles away. The cursor can report the entity coordinates by pressing K and it can be returned by pressing J.
+You can also press CONTROL + HOME to teleport to the selected entity.
+
+# Fast travel
+The fast travel feature allows you to define and name points in the world that you can teleport to whenever you want. 
+
+Press V to open the fast travel menu. 
+
+Press W and S to navigate defined points and press A and D to navigate options such as renaming a point, deleting a point, or creating a new point. 
+
+It is useful to set up fast travel to areas you want to revisit frequently, such as your power generation area or storage area.
 
 
 # Interacting with entities
@@ -110,7 +119,7 @@ If you want to deploy a new entity exactly next to the output of an already-plac
 # Rotating and nudging
 Some deployed entities can be rotated, such as mining drills. You can rotate the entity preview of an item held in hand by 90 degrees by pressing R. Similarly, you can rotate an entity on the ground by selecting it with the cursor and pressing R. The reader will announce the current rotation of the entity after every press.
 
-To nudge an entity by one tile, select it with the cursor and then press CONTROL + SHIFT + DIRECTION, where the direction is one of W A S D.
+To nudge an entity by one tile, select it with the cursor and then press CONTROL + SHIFT + DIRECTION, where the direction is one of W A S D. Note that nudging bypasses normal placement checks and may cause entities to overlap.
 
 
 # Cursor shortcut 1: The quickbar
