@@ -96,7 +96,7 @@ The item in hand is held by the cursor. Usually an item comes to hand by picking
 You can query the item currently in hand by pressing Q. You can put it away by pressing SHIFT + Q and it is returned to the inventory.
 
 
-# Deploying items
+# Deploying items (or building)
 If the item in hand is deployable, the cursor will automatically be trying to place it as a deployed entity and thus be showing a preview of the entity. Note that the graphical previews that appear in cursor mode are sometimes different from the actual previews.
 
 Since you cannot place entities on the tile you stand on, you may need to move out of the way of machines you are trying to place on a precise spot.
@@ -107,7 +107,10 @@ It is much easier to precisely place entities when in cursor mode, because you c
 
 If you want to deploy a new entity exactly next to the output of an already-placed entity, cursor mode is again helpful because you can use it to locate the output tile of the already-placed entity and count tiles to place the second entity.
 
+# Rotating and nudging
 Some deployed entities can be rotated, such as mining drills. You can rotate the entity preview of an item held in hand by 90 degrees by pressing R. Similarly, you can rotate an entity on the ground by selecting it with the cursor and pressing R. The reader will announce the current rotation of the entity after every press.
+
+To nudge an entity by one tile, select it with the cursor and then press CONTROL + SHIFT + DIRECTION, where the direction is one of W A S D.
 
 
 # Cursor shortcut 1: The quickbar
