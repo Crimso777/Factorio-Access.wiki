@@ -30,10 +30,10 @@ Reference chapters: 4 and 5, also 9 and 10.
 Reference chapters: 4 and 5, also 9 and 10.
 
 10. Look, no hands! : Use transport belts, electric inserters, and other machines to build a system that produces and consumes automation science packs entirely by itself. 
-Reference chapters: 11.
+Reference chapters: 11, 12.
 
 11. Machineception: Have an assembling machine making assembling machines for you. This can be the start of a production area where machines are produced to help speed up building the factory.
-Reference chapters: 11.
+Reference chapters: 11, 12.
 
 12. Leveling up: Finish researching a technology that requires two different types of science packs.
 Reference chapters: 8.
@@ -42,7 +42,7 @@ Reference chapters: 8.
 Reference chapters: 4 and 5, also 9 and 10.
 
 14. Now you’ve got it: Build a system that produces and consumes both automation science packs and logistics science packs by itself. Tip: You may prefer to remove the system you had built before and start over. This is a normal part of the game.
-Reference chapters: 11.
+Reference chapters: 11, 12.
 
 15. Pump up the future: Build a pumpjack over an oil pool. Tip: Oil deposits tend to be far away from the crash site and pumpjacks require electricity.
 Reference chapters: 13 and 14.
