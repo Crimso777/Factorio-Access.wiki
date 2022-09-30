@@ -37,7 +37,7 @@ Balancing with splitters is not limited to only two belts. Many in the Factorio 
 
 
 # Splitter Filtering
-A splitter can be set up to reserve one of its two outputs to a specific item, while all other items are directed to the other output. This is very useful for sorting out belts that have various items on them or that have their lanes get mixed up. Note that one output being full will likely block the other output too because the splitter has no internal buffer, and this can cause the input belts to get blocked.
+This feature is yet to be added to Factorio Access. A splitter can be set up to reserve one of its two outputs to a specific item, while all other items are directed to the other output. This is very useful for sorting out belts that have various items on them or that have their lanes get mixed up. Note that one output being full will likely block the other output too because the splitter has no internal buffer, and this can cause the input belts to get blocked.
 
 
 
