@@ -172,7 +172,7 @@ The picker tool also has a couple unique shortcuts. For example if you select or
 
 
 # Cursor shortcut 5: Copy entity settings
-When the cursor is over an entity and your hand is empty, copy entity settings with SHIFT + RIGHT BRACKET, and paste the settings on another entity with SHIFT + LEFT BRACKET. The best examples of this feature is copying the recipe from one assembling machine to another, or copying the filter setting from one filter inserter to another.
+When the cursor is over an entity and your hand is empty, copy entity settings with SHIFT + RIGHT BRACKET, and paste the settings on another entity with SHIFT + LEFT BRACKET. The best examples of this feature is copying the recipe from one assembling machine to another, or copying the filter setting from one filter inserter to another. You can hear sound cues when settings are copied and pasted, although the game currently will not explicitly tell you what changes after a paste action.
 
 
 # Crafting
