@@ -5,7 +5,7 @@
 # Assembling machine
 The assembling machines is the key component for automating production in your factory. It is a 3x3 square machine with turning cogs and other parts sticking out of it. Inserters can access the machine from any of the twelve tiles around it and long handed inserters can access it from one tile further away.
 
-An assembling machine can be configured manually to produce one recipe at a time. When set, the machine will keep trying to craft the recipe as long as it has power, ingredients, and output space. It accepts one batch of items at a time and has no crafting queue. Unlike crafting by hand, assembling machines cannot start with basic materials and do intermediate crafting steps themselves, so they must be given the exact ingredients for their recipes.
+An assembling machine can be configured manually to produce one recipe at a time. When set, the machine will keep trying to craft the recipe as long as it has power, ingredients, and output space. It accepts one batch of items at a time and has no crafting queue. Unlike crafting by hand, assembling machines cannot start with basic materials and do intermediate crafting steps themselves, so they must be given the exact ingredients for their recipes. The inventory slots inside a configured assembling machine are all reserved for particular ingredients or products of the machine's recipe.
 
 Assembling machines rely on electric power and can have items inserted or removed from any of their nine tiles. The machine can hold up to a stack of each input and output. Level 1 assembling machines craft at half the speed of handcrafting. Higher level assembling machines craft faster and can use modules and process fluids but they consume much more power.
 
