@@ -1,11 +1,14 @@
 # [Previous page: "Home"](https://github.com/Crimso777/Factorio-Access/wiki/Home)
 
+# Note about this chapter
+This chapter covers the basics and the details about controls and concepts in the game. The addition of details makes the chapter exceptionally long. Therefore feel free to skip reading some sections depending on what you want to find out about.
+
 # Starting the game
-Be sure to have your screen reader running before starting the launcher. The game can be started by running launcher.exe inside the Factorio folder. This will open the custom starting menu. You can create a new savegame or continue an old one. Afterwards, the game will start loading, as indicated by the Factorio music riff. 
+Be sure to have your screen reader running before starting the launcher. The game can be started by running launcher.exe inside the Factorio folder. This will open the custom starting menu. You can create a new savegame or continue an old one. One new game map option is our handpicked preset map known as Compass Valley, about which more info can be found on the respective wiki page. Afterwards, the game will start loading, as indicated by the Factorio music riff. 
 
 Loading time can take anywhere between 10 seconds and a few minutes, depending on your computer specs, whether the game was recently updated, and also the graphics settings. The game is ready to play when you start hearing ambient sounds.
 
-Every game session must start with callibration. All you have to do is first press TAB and then press SPACE. Note that callibration is no longer needed after version 0.2.0.
+Every game session must start with calibration. All you have to do is first press TAB and then press SPACE. Note that calibration is no longer needed after version 0.2.0.
 
 
 # Entities
@@ -35,9 +38,11 @@ Other navigation options exist as well, such as teleporting to the location of t
 
 
 # The entity scanner
-The engineer's portable scanner identifies and reports nearby entities and always has enough power to work. Run the scanner by pressing END. This will index all entities within about 250 tiles. The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the ordering. You can cycle through the list using PAGE UP and PAGE DOWN or reread the currently selected entity by pressing HOME. If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you hold SHIFT you can cycle between distance mode and counter mode. 
+The engineer's portable scanner identifies and reports nearby entities and always has enough power to work. Run the scanner by pressing END. This will index all entities within about 1000 tiles. The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the list ordering. You can cycle through different entity types on the list using PAGE UP and PAGE DOWN and you can switch between different instances of the same entity type using SHIFT + PAGE UP or SHIFT + PAGE DOWN. You can reread the currently selected entity by pressing HOME. 
 
-You can also press CONTROL + HOME to teleport to the selected entity.
+If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you press N or SHIFT + N, you can cycle between the scanner list sorting formats: distance mode and counter mode. 
+
+In cursor mode, teleport the cursor to the selected entity by pressing CONTROL + HOME. Outside of cursor mode the same key shortcut can be used to teleport your character to the selected entity.
 
 # Fast travel
 The fast travel feature allows you to define and name points in the world that you can teleport to whenever you want. 
@@ -95,8 +100,15 @@ An entity inventory is opened along with its interface by selecting it with the 
 
 Selected items can be picked up to your hand using LEFT BRACKET. Then you can put them into a selected slot by pressing LEFT BRACKET or you can move them into your own inventory by pressing SHIFT + Q. You can also use various smart inserting techniques to quickly and easily interact with entity inventories.
 
+
 # Inventory shortcut 1: Smart inserting items between open inventories
 The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item in one inventory, you press SHIFT + LEFT BRACKET and the item's stack will automatically move to an applicable slot in the other inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot and you can smart insert the furnace's smelted output into your inventory. If there are no applicable slots due to reasons such as the destination slots being full, the selected item stack empties as much as possible and then it does not move.
+
+
+# Inventory shortcut 2:-Bulk stack transfer between open inventories. When you have a building inventory open, pressing CONTROL + LEFT BRACKET for a selected item in an inventory will cause an attempt to transfer the entire supply of this item to the other inventory. Non-transferred items will remain in their original inventory. Similarly, pressing CONTROL + RIGHT BRACKET will try to transfer half of the entire supply of the selected item.
+
+
+# Inventory shortcut 3:-Inventory transfer between open inventories. When you have a building inventory open and select an empty slot, pressing CONTROL + LEFT BRACKET will cause an attempt to transfer the full contents of the selected inventory into the other inventory. This is useful for easily filling up labs and assembling machines with everything applicable from your own inventory instead of searching for items individually. Non-transferred items will remain in their original inventory. Similarly, pressing CONTROL + RIGHT BRACKET on an empty slot will try to transfer half of the entire supply of every item.
 
 
 # Items in hand
@@ -116,6 +128,7 @@ It is much easier to precisely place entities when in cursor mode, because you c
 
 If you want to deploy a new entity exactly next to the output of an already-placed entity, cursor mode is again helpful because you can use it to locate the output tile of the already-placed entity and count tiles to place the second entity.
 
+
 # Rotating and nudging
 Some deployed entities can be rotated, such as mining drills. You can rotate the entity preview of an item held in hand by 90 degrees by pressing R. Similarly, you can rotate an entity on the ground by selecting it with the cursor and pressing R. The reader will announce the current rotation of the entity after every press.
 
@@ -124,6 +137,7 @@ To nudge an entity by one tile, select it with the cursor and then press CONTROL
 
 # Cursor shortcut 1: The quickbar
 Some items such as coal will be needed frequently. You can use the quickbar to make them easy to get in hand. To add an item to the quickbar, select it at the inventory and then press CONTROL + NUMBER for any number from 1 to 9. Now that the quickbar is set, every time you press the respective number key, the item will come to your hand from your inventory if you have any of it. You can press the same number again to put the item away.
+
 
 # Quickbar setup suggestions
 Based on the most used items, the following quickbar setups are recommended.
@@ -154,6 +168,7 @@ If the cursor is hovering over a machine and you have more of the same machine i
 
 The picker tool also has a couple unique shortcuts. For example if you select ore on the ground and press SHIFT + Q you will automatically get a mining drill in hand from the inventory.
 
+
 # Cursor shortcut 5: Copy entity settings
 When the cursor is over an entity and your hand is empty, copy entity settings with SHIFT + RIGHT BRACKET, and paste the settings on another entity with SHIFT + LEFT BRACKET. The best examples of this feature is copying the recipe from one assembling machine to another, or copying the filter setting from one filter inserter to another.
 
@@ -172,6 +187,7 @@ You can continue doing other things while manual crafting continues in the backg
 The main issue with manual crafting is that the engineer can work on only one recipe instance at a time. Therefore automating the crafting process with machines is preferable, after you unlock assembling machines via research. You can run multiple machines in parallel and if you set up enough automation, hand crafting becomes rarely needed. More information about assembling machines and automated crafting is available in Chapter 11.
 
 Another limitation of crafting by hand is that some recipes such as chemical recipes requiring specialized buildings.
+
 
 # Item categories
 Items in Factorio are grouped into four main categories. The crafting menu is organized according to these categories and items in chest or player inventories are always ordered according to their categories and their positions within the categories.
@@ -198,7 +214,8 @@ Every machine has a number of inventory slots, which are usually filtered to all
 
 
 # Machine statuses
-Every production machine or building works continuously until it runs out of either energy, ingredients, or output space. A machine that is operating without issues, it is in "working" (green) status and also makes an audible sound as it runs. If a machine's output is full or if it has partial power, it has a caution (yellow) status about these issues, but it does not necessarily require attention and is able to keep running. If the machine is missing ingredients or is completely out of energy, it has an error (red) status and may require attention because it ceases operation until the issue is resolved.
+When your hand is empty, you can read the status of an applicable machine that you are facing by pressing RIGHT BRACKET. Every production machine or building works continuously until it runs out of either energy, ingredients, or output space. A machine that is operating without issues, it is in "working" (green) status and also makes an audible sound as it runs. If a machine's output is full or if it has partial power, it has a caution (yellow) status about these issues, but it does not necessarily require attention and is able to keep running. If the machine is missing ingredients or is completely out of energy, it has an error (red) status and may require attention because it ceases operation until the issue is resolved.
+
 
 # Warning menu
 Some critical issues with machines generate warning signals, which are separate from machine status reports. Warnings appear as graphical icons that flash on top of the machines. Warnings are generated for buildings that are out of fuel, out of power, or not connected to an electric grid. In addition, turrets without ammo or structures that receive damage also generate warnings.
