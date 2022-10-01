@@ -21,9 +21,9 @@ A sideloading junction is useful when you have two belts with one item type each
 
 
 # Transport line analyzer tool
-Press LEFT BRACKET to open the interface of a selected transport belt unit. This will read the ID number assigned to the entire belt that this unit is a part of. Press TAB to switch between different information tabs.
+This tools provides overviews of all the items currently on a transport belt, including individual lanes and parts of the belt that are upstream or downstream from the unit being analyzed. The analyzer also announces which lane is on which side of the belt.
 
-This entry needs to be expanded!
+Press LEFT BRACKET to open the interface of a selected transport belt unit. This will read the ID number assigned to the entire belt that this unit is a part of. Press TAB to switch between different information tabs. Use W A S D to navigate between the two lane options within the same tab.
 
 
 # Building tips for transport belts
