@@ -105,10 +105,12 @@ Selected items can be picked up to your hand using LEFT BRACKET. Then you can pu
 The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item in one inventory, you press SHIFT + LEFT BRACKET and the item's stack will automatically move to an applicable slot in the other inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot and you can smart insert the furnace's smelted output into your inventory. If there are no applicable slots due to reasons such as the destination slots being full, the selected item stack empties as much as possible and then it does not move.
 
 
-# Inventory shortcut 2:-Bulk stack transfer between open inventories. When you have a building inventory open, pressing CONTROL + LEFT BRACKET for a selected item in an inventory will cause an attempt to transfer the entire supply of this item to the other inventory. Non-transferred items will remain in their original inventory. Similarly, pressing CONTROL + RIGHT BRACKET will try to transfer half of the entire supply of the selected item.
+# Inventory shortcut 2:-Bulk stack transfer between open inventories. 
+When you have a building inventory open, pressing CONTROL + LEFT BRACKET for a selected item in an inventory will cause an attempt to transfer the entire supply of this item to the other inventory. Non-transferred items will remain in their original inventory. Similarly, pressing CONTROL + RIGHT BRACKET will try to transfer half of the entire supply of the selected item.
 
 
-# Inventory shortcut 3:-Inventory transfer between open inventories. When you have a building inventory open and select an empty slot, pressing CONTROL + LEFT BRACKET will cause an attempt to transfer the full contents of the selected inventory into the other inventory. This is useful for easily filling up labs and assembling machines with everything applicable from your own inventory instead of searching for items individually. Non-transferred items will remain in their original inventory. Similarly, pressing CONTROL + RIGHT BRACKET on an empty slot will try to transfer half of the entire supply of every item.
+# Inventory shortcut 3:-Inventory transfer between open inventories. 
+When you have a building inventory open and select an empty slot, pressing CONTROL + LEFT BRACKET will cause an attempt to transfer the full contents of the selected inventory into the other inventory. This is useful for easily filling up labs and assembling machines with everything applicable from your own inventory instead of searching for items individually. Non-transferred items will remain in their original inventory. Similarly, pressing CONTROL + RIGHT BRACKET on an empty slot will try to transfer half of the entire supply of every item.
 
 
 # Items in hand
