@@ -1,20 +1,25 @@
 # [Previous page: "Chapter 15: Electricity part 2: Larger electric poles, solar power, and accumulators"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15%3A-Electricity-part-2%3A-Larger-electric-poles%2C-solar-power%2C-and-accumulators)
 
 
-# Burner vehicles
-Burner vehicles in Factorio include cars, trains, and tanks. They are powered by burner fuels, which get consumed when the vehicle is accelerating. More processed fuels offer bonuses to the acceleration and top speed of burner vehicles. Picking up the vehicles deletes partially consumed fuels.
+# Vehicles
+In Factorio you can build and ride a variety of vehicles including cars and trains. They are powered by burner fuels, like coal, that are consumed to make vehicles accelerate. More processed fuels offer bonuses to the acceleration and top speed of burner vehicles. Picking up the vehicles deletes partially consumed fuels.
+
+# Vehicle Controls
+Most vehicles are driven in the same way. Place the crafted vehicle with LEFT BRACKET and insert fuel using the shortcut of taking the fuel into your hand and inserting it into the selected vehicle with CONTROL + LEFT BRACKET. 
+Enter or exit the vehicle using the ENTER key. Accelerate using W and brake or accelerate in reverse using S. Steer to the left and right using A and D.
+In addition, you can learn the vehicle's current heading and co-ordinates by pressing K, and you can get info about the vehicle using L.
  
 # Car
 A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer and is very easy to crash because of all the obstacles across the world. It is driven with W A S D.
 
-The car has a machine gun on its roof that has a 50% higher rate of fire and two tiles longer range when compared to a handheld submachine gun. The car's trunk has 80 inventory slots of storage and inserters can interact with a car as with a chest. It can also be moved on top of transport belts.
+The car has a machine gun on its roof that has a 50% higher rate of fire and two tiles longer range when compared to a handheld submachine gun. You can add ammo to the car the same way you add fuel. The car's trunk has 80 inventory slots of storage and inserters can interact with a car as with a chest. It can also be moved on top of transport belts.
  
 Colliding with objects is a common concern with cars, whether accidental or intentional. Both the car and the object collided with may take damage. The damage is dependent on the speed of the car and the health of the target; small biters and trees can be safely rammed but colliding with big biters can easily destroy the vehicle and its contents. If the car is destroyed, its inventory is destroyed with it, though the player gets ejected and not killed.
  
 # Railway
-The railway is a popular transport method in Factorio that consists of trains, their wagons, and rails. They can also contain train stations and possibly rail signals and railway junctions where different rails can split or merge or cross. Trains on rail systems can be operated either manually or automatically, sometimes with the assistance of rail signals. Rails must be laid on top of walkable surfaces and they cannot curve sharply, which makes them require a lot of space. Since rails and rail vehicles require steel craft, setting up a rail line can be expensive. Despite the costs, trains are popular because they can move large quantities of items over large distances at high speeds and they allow engineers to travel between distant locations with low effort.
+The railway is an iconic transport method in Factorio that consists of trains, their wagons, and rails. Trains are primarily used to carry items over long distances in large quantities and with speed. Rail systems can also contain train stations and possibly rail signals and railway junctions where different rails can split or merge or intersect. Trains on rail systems can be operated either manually or automatically, often with the assistance of rail signals. Rails can be laid on top of walkable surfaces and they cannot curve sharply, which makes the turns require a lot of space. Since rails and rail vehicles require steel plates to craft, setting up a rail line can be expensive but the efficiency it brings is often satisfying.
  
-Railway construction is known to take time and experience master, especially if one wants to create an automatic rail network with high traffic and several intersections and interconnected stations. However, it is fairly easy to construct simple railways with low traffic and few or no intersections.
+A simple railway with one train per rail line is straightforward to build. At the other end of the scale is a fully automated rail network with interconnected lines and high traffic. Advanced railway construction requires planning and a good understanding of rail signals.
  
 # Rail
 A rail unit is a piece of a track for trains to travel on in either of two opposing directions. It consists of a gravel floor under two parallel steel bars that are spaced and shaped such that the wheels of locomotives and wagons can securely travel on them. Rail units are two tiles thick and two tiles long and they can only be placed on evenly numbered coordinates on the map such that two rail units can never be exactly one tile apart. When rail units that are parallel to each other a placed side by side, they form a straight train track.
