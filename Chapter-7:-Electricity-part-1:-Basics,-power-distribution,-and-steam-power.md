@@ -39,7 +39,7 @@ A single steam engine can produce 900 kilowatts of power, which means one or two
 
 5. Grab the 3x5 steam engine from your inventory and enable cursor mode so that you hold it freely and from the top left corner. Note that the graphical preview of cursor mode is incorrect.
 
-6. Move the cursor to the upper middle tile of the boiler. The reader should identify this tile as an output. Note that the reader identifies the water outputs too but it calls them inputs as well, while the steam output is exclusively an output.
+6. Move the cursor to the upper middle tile of the boiler. The reader should identify this tile as the steam output.
 
 7. Move the cursor 1 to the west so that the center of the steam engine preview is now aligned with the boiler steam output. Note that the graphical preview of cursor mode is incorrect.
 
@@ -47,7 +47,7 @@ A single steam engine can produce 900 kilowatts of power, which means one or two
 
 9. Try to place the steam engine. Ideally, this should work. If not, there may be obstacles in the area north of the boiler. You can go there and check with the scanner.
 
-10. Assuming you set up the offshore pump nearby, connect water pipes to the boiler from its east or west side, from the southern corner. 
+10. Assuming you set up the offshore pump nearby, connect water pipes to the boiler from its east or west side, from the inputs on the southern corners. 
 
 11. Add wood or coal to the boiler. If everything is correct, you should now hear the boiler work for a few seconds until the steam storage fills up.
 
@@ -57,7 +57,7 @@ Extras:
 
 13. While you are there, why not add a second steam engine above the first one, since one boiler supports two steam engines? One again with the steam engine in hand, find the northern steam output of the first steam engine. This time the output is also an input, since steam can pass through the engine. Move one tile west and five tiles north and place the engine. Make sure it is connected to the electric grid by placing a small electric pole near it, north of the first electric pole.
 
-14. On a tile directly south of the boiler, place a burner inserter facing south. Below the inserter place a chest so that you can have a large fuel buffer to feed the boiler. Note that the inserter will not insert more than five units of fuel at a time but will keep refueling the boiler until the chest is empty. Instead of a chest, or leading to the chest, you can also add a transport belt carrying coal from a coal patch.
+14. On a tile directly south of the boiler, place a burner inserter facing south. Below the inserter place a chest so that you can have a large fuel supply in it to feed the boiler. Note that the inserter will not insert more than five units of fuel at a time but will keep refueling the boiler until the chest is empty. Instead of a chest, or leading to the chest, you can also add a transport belt carrying coal from a coal patch.
 
 
 
