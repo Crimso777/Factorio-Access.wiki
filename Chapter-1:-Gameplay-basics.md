@@ -130,6 +130,8 @@ It is much easier to precisely place entities when in cursor mode, because you c
 
 If you want to deploy a new entity exactly next to the output of an already-placed entity, cursor mode is again helpful because you can use it to locate the output tile of the already-placed entity and count tiles to place the second entity.
 
+# Build lock mode
+If you press CONTROL + B with an item in hand, it will enable build lock mode, where the game will try to build an entity every time the player or cursor is moved. This is useful for when you want to build repeating structures such as pipes or rails. Switching in or out of cursor mode or emptying your hand automatically disables build lock mode, and you can also do so by pressing CONTROL + B again.
 
 # Rotating and nudging
 Some deployed entities can be rotated, such as mining drills. You can rotate the entity preview of an item held in hand by 90 degrees by pressing R. Similarly, you can rotate an entity on the ground by selecting it with the cursor and pressing R. The reader will announce the current rotation of the entity after every press.
