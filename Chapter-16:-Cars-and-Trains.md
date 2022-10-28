@@ -7,7 +7,7 @@ In Factorio you can build and ride a variety of vehicles including cars and trai
 # Vehicle Controls
 Most vehicles are driven in the same way. Place the crafted vehicle with LEFT BRACKET and insert fuel using the shortcut of taking the fuel into your hand and inserting it into the selected vehicle with CONTROL + LEFT BRACKET. 
 Enter or exit the vehicle using the ENTER key. Accelerate using W and brake or accelerate in reverse using S. Steer to the left and right using A and D.
-In addition, you can learn the vehicle's current heading and co-ordinates by pressing K, and you can get info about the vehicle using L.
+In addition, you can learn the vehicle's current heading, speed, and co-ordinates by pressing K, and you can get info about the vehicle using L.
  
 # Car
 A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer and is very easy to crash because of all the obstacles across the world. It is driven with W A S D.
@@ -79,7 +79,7 @@ The first available option is placing straight rails directly, like with other s
 
 The second option is the rail appender tool, which is the default building option. Pressing LEFT BRACKET with a rail in hand will look for a nearby end rail and place down the rail in hand to extend it. This tool is great for extending straight or diagonal rails but it does not place down or extend curved rails.
 
-The third option is the railway structure building menu, for building structures such as turns, stations, intersections, and junctions. The menu is opened by pressing CONTROL + LEFT BRACKET on a rail in front of you. Then you can go down the menu to select the structure of your choice and have it built with the selected rail as its anchor point. End rails offer far more options, and building a structure requires you to have enough of the required items in your inventory.
+The third option is the railway structure building menu, for building structures such as turns, stations, intersections, and junctions. The menu is opened by pressing SHIFT + LEFT BRACKET on a rail in front of you. Then you can go down the menu to select the structure of your choice and have it built with the selected rail as its anchor point. End rails offer far more options, and building a structure requires you to have enough of the required items in your inventory.
 
 In later versions of the mod, a new available tool will be the rail corner connector tool, which will allow automatically connecting two end rails with a curved rail if they are 45 degrees apart from each other. Similarly there will be an automatic intersection connector tool for any end rail that ends next to another rail.
 
@@ -117,7 +117,7 @@ A train can be built by placing locomotives and wagons side by side upon a rail.
 
 Trains are often described in the community using number triplets such as 1-2-1 or 2-8-2, which refers to the number of front facing locomotives, the number of wagons, and the number of back facing locomotives respectively. Small trains such as 1-2-1 trains are popular and versatile, although train networks designs have been made ranging from tiny 1-1-0 trains, up to trains with over 100 vehicles.
 
-A train can be renamed by opening the menu of any of its locomotives via LEFT BRACKET. Note that you have to name a train again if you modify it. The train menu also contains other information about the train. 
+A train can be renamed by opening the menu of any of its locomotives via LEFT BRACKET. Note that you have to name a train again if you modify it. The train menu also contains other information about the train, such as how many of each vehicle it has. 
 
 
 
@@ -128,9 +128,9 @@ Pressing L gives additional information about the train such as its ID and its o
 
 Pressing K reveals the current heading and coordinates of the train. 
 
-Pressing J announces the rail structure ahead of the currently boarded locomotive, while pressing SHIFT + J does the same for the structure behind this locomotive. If there is a train stop nearby, the J key will assist in aligning with the stop by reporting the precise distance between it and the current locomotive.
+Pressing J announces the rail structure ahead of the currently boarded locomotive, while pressing SHIFT + J does the same for the structure behind this locomotive. If there is a train stop nearby, the J key will assist in aligning with the stop by reporting the precise distance between it and the front vehicle of the train.
 
-In the future the mod will also support sub-automatic and automatic control using the game’s train scheduling feature.
+In the future the mod will also support sub-automatic and automatic train control, using the game’s train scheduling feature.
 
 
 
@@ -140,6 +140,11 @@ A train station consists of a train stop, the rails before it, and any other mac
 Train stops are necessary for setting up automatic trains. They work in only one direction and so must be rotated correctly when placed. Furthermore, they can only be placed on vertical or horizontal rails.  A train stop can be renamed by opening its menu with LEFT BRACKET.
 
 Rails before a train stop are automatically identified as station rails. Moving the cursor on one will read the station space for the rail. This refers to which part of which wagon would align with the rail in question when a train is aligned with the train stop. This information can be used to determine where to place machines such as inserters for loading cargo wagons.
+
+To load cargo wagons, place inserters that face away from the rail, next to the assigned station space, without any gaps. To unload cargo wagons, do the same with inserters facing into the rail.
+
+To load a fluid wagon, a pumps need to be placed facing towards the rail, again without any gaps. Similarly, a pump facing away can unload.
+
 
 
 
@@ -153,9 +158,153 @@ Rail signals can normally be manually placed and they report their information u
 
 
 
-# Tutorial: Building a Simple Railway
-COMING SOON
+# Tutorial: Building a Basic Railway
+The aim in this tutorial is to build a basic railway from a smelting area in the main base to a mine area near a distant ore patch. This design uses a single rail line with a one-sided terminus train station at each end, and no junctions, and a single train with one locomotive on each end and one cargo wagon in the middle.
 
+## Step 1. Build the train unloading station
+* Find an empty space for the station. The space needs to be about 10 tiles wide and 20 tiles long. You will need about 12 rails, 1 train stop, 6 chests, 6 inserters, and some electric poles.
+
+* For a train that is 3 vehicles long, you will need about 12 straight rails. Place the first rail by holding rails in hand and pressing CONTROL + LEFT BRACKET. This marks the base side corner of the train station.
+
+* Walk over to the none-base side of the placed rail and use CONTROL + LEFT BRACKET to place the a second rail and repeat this for a third rail. This will allow the first rail’s end direction to be identified correctly.
+
+* With a train stop item ready in your inventory, approach the first rail, and open the rail builder from it by pressing SHIFT + LEFT BRACKET. Navigate down the menu to select the “Train stop” and get it built by pressing LEFT BRACKET. Now the rails will be identified as station rails. You can press LEFT BRACKET on the train stop to open its menu and rename it.
+
+* Walk to the other end of the rail and grab rails in hand. Use the appending tool to keep placing rails as you walk by pressing only LEFT BRACKET. Alternatively, you can enable build lock with rails in hand by pressing CONTROL + B. Your station rail will be long enough when the last placed rail is identified as the front part of station space 3, meaning that station spaces 0, 1, and 2, have been added for the three vehicles of the train. 
+
+* Now to add the train unloading machinery, walk over to the middle rail of station space 1, where the cargo wagon is meant to park.
+
+* Place inserters along the side of the rail. They need to face the rail in order to unload from a wagon there. The wagon has access to a total of 6 tiles distributed across the 3 or 4 rail units that define its station space in terms of parts such as the front, middle, and back. Some of the rails also include gap spaces that represent the single tile gaps between vehicles of a train. 
+
+* Behind each inserter place a chest. The cargo wagon will unload into these chests which can altogether hold more items than the wagon can, forming a buffer. From these chests you can move the arriving ore into the factory using inserters and belts.
+
+* Place electric poles around the inserters. Typically, you can fit 6 inserters in between a pair of medium electric poles that are aligned with the rail space gaps. Alternatively, you can remove one of the middle inserters and replace it with a small electric pole.
+
+* The station is now ready.
+
+## Step 2. Build the train
+* Craft 2 locomotives and 1 cargo wagon.
+
+* With the locomotive in hand, approach the train stop Find and face the station locomotive space middle part. Press LEFT BRACKET without standing on the rail to place the locomotive.
+
+* Check that the locomotive and the train stop are facing the same direction. If not, rotate the locomotive by selecting it with the cursor and pressing SHIFT + R.
+
+* Now find and face the middle part of station space 1. Grab the cargo wagon from the inventory and place it with LEFT BRACKET without standing on the rail. The cargo wagon should connect automatically with the locomotive.
+
+* Now add the second locomotive to rail space 2 in a similar fashion. Note that the locomotive needs to be facing the opposite direction as the first locomotive. If this is not the case, press SHIFT + G on the locomotive to detach it from the cargo wagon. Then you can rotate it by pressing SHIFT + R on it. Finally you can reattach it by pressing G.
+
+* The train should now be built. You can verify its vehicle counts or rename it from the train menu. Open the train's menu by pressing LEFT BRACKET on a locomotive and following the instructions. Notably, this menu is navigated using ARROW KEYS because W and S are used to drive. 
+
+*If the train does not have the correct locomotive and wagon count, you can connect the vehicles together by walking along the train and pressing G.
+
+* Add coal to the locomotives by grabbing a stack of coal from your inventory and dropping it into the cursor selected locomotives with CONTROL + LEFT CLICK. Each locomotive can hold up to 3 stacks of fuel.
+
+* The train has been built!
+
+## Step 3. Lay down the rails from the unloading station to the ore patch.
+
+* Make sure you craft plenty of rails. One rail is 2 tiles long and so an ore patch that is 1000 tiles away will need at least 500 rails placed. You might also want to craft some cliff explosives. Note that you will also need electric power at the ore patch, so you can maybe bring some big electric poles with you or solar panels.
+
+* Walk over to the rail at the end of the station. Use the scanner tool to locate the ore patch you want to reach. Depending on the direction of the ore patch, build a rail turn at this end rail, or simply extend it using the appender tool.
+
+* Keep extending the rail towards the ore patch. Enabling the build lock with CONTROL + B is extra useful here. It may also be useful to scan for nearby obstacles such as lakes so that you can build around them.
+
+* If you need to backtrack, rails and signals can be mined with X to pick them up. If you need to remove a structure, it needs to be mined piece by piece.
+
+* An alternative to building around obstacles is to clear them. Trees and rocks can be mined or chopped away, cliffs can be removed with cliff explosives, and water can be covered with landfill although it costs huge amounts of stone. If you encounter enemy bases, non-peaceful enemies might attack rails and trains near their bases. 
+
+* When you are 15 to 20 tiles away from the edge of the destination ore patch, you are close enough to build a station.
+
+
+## Step 4. Build the loading station by the ore patch.
+
+* The loading station requires the same materials as the unloading station and it has the same design except that the inserters face away from the rails instead of towards them. An additional thing you need at the ore patch is a power supply.
+
+* Make sure that the final part of the rail is either vertical or horizontal so that a train stop can be placed.
+
+* Extend the last part of the rail by 10 to 12 straight rail units using the rail appender.
+
+* On the end rail, open the rail builder menu with SHIFT + LEFT BRACKET and then build the ore patch train stop. Open the train stop's menu with LEFT BRACKET and use it to rename the stop.
+
+* Find the station rail marking the middle of station space one, and place the inserters that face away from the rail, along this space.
+
+* Place a chest in front of each inserter and electric poles as before, although they might not connect to any power sources.
+
+* If you have any solar panels, now is a good time to place them down in a nearby clear area.
+
+* If you have electric poles, you can follow the rail back to the base without walking directly on it and place electric poles along the way. Build lock for small electric poles spaces them apart automatically.
+
+
+## Step 5. Test drive the train.
+
+* Back at the unloading station, make sure all locomotives are fueled and enter the locomotive facing away from the base. It is important to enter this particular locomotive because the locomotive you enter decides which direction is forward.
+
+* Press W to drive forward a little. Then press J to verify that the second train stop lies at the end of this very long and uninterrupted rail segment. Press SHIFT + J to look at the other direction to see the nearby train stop behind the train. Note that the J key reports the distances as direct lines and does not account for the curving of the rails.
+
+* Accelerate forward for a few more seconds. Press K to check your heading and speed. Keep the speed below 100 kilometers per hour unless the train stop is several hundred tiles away. When the train stop is less than 100 meters away, press S to slow down.
+
+* When the train stop is within 25 meters, the J key will announce the distance left more precisely. Use the W and S keys to move the train until the J key announces that you are aligned with the train stop.
+
+* Note that if the train is moving fast when it reaches an end rail it will stop suddenly but without damaging anything. This is an alternative way to park the train at a terminus station, and then you can pull it back by a few meters to align it.
+
+* Once the train is aligned, you have parked it successfully, and the train is ready to load from the chests. If you have power set up, you can test loading the cargo wagon by putting a test item into one of the chests.
+
+*You can verify the contents of the cargo wagon by checking it with the cursor or pressing RIGHT BRACKET on it.
+
+* You can similarly drive back to the other station by entering the other locomotive.
+
+# Quick reference for Controls for Rails and Trains
+
+## Rail Building and Examining
+
+-Place a straight rail in hand: CONTROL + LEFT BRACKET with rail in hand
+
+-Append rail in hand to a nearby or selected end rail: LEFT BRACKET with rail in hand. Also accepts RIGHT BRACKET.
+
+-Open the rail structure builder menu: SHIFT + LEFT BRACKET and follow the menu. Note that end rails and straight rails have more options. Structures include turns, train stops, and some junctions.
+
+-Get the first entity ahead in direction 1: LEFT BRACKET with empty hand.
+
+-Get the first entity ahead in direction 2: RIGHT BRACKET with empty hand.
+
+
+## Train Building and Examining
+
+-Place rail vehicles: LEFT BRACKET on an empty rail. Locomotives snap into place at train stops. Nearby vehicles connect automatically upon placing.
+
+-Manually connect rail vehicles: G
+
+-Disconnect rail vehicles: SHIFT + G
+
+-Rotate rail vehicles: SHIFT + R, but they must be disconnected first.
+
+-Open train menu: LEFT BRACKET
+
+-Add fuel to a locomotive: With fuel in hand, CONTROL + LEFT BRACKET
+
+-Check cargo wagon top 5 contents: RIGHT BRACKET
+
+-Examine cargo wagon contents: RIGHT BRACKET. Note that they can for now be added or removed only via cursor shortcuts or inserters.
+
+## Train Driving
+
+-Enter or exit train: ENTER
+
+-Accererate forward: W
+
+-Break or accererate backward: S
+
+-Train info: L
+
+-Train heading, speed, and position info: K
+
+-Read rail entity ahead of train: J. Note: This feature cannot yet read other trains on the same rail. Implementing rail signals may be required.
+
+-Read rail entity near or behind the train: SHIFT + J
+
+-Read precise distance to a nearby train stop: J
+
+-Open train menu: LEFT BRACKET. Note that the train menu gives some basic info, allows renaming the train, and reviewing its vehicle counts.
 
 
 # [Next page: "Chapter 17: Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17%3A-Modules)
