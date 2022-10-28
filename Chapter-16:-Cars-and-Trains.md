@@ -38,25 +38,6 @@ In terms of managing rail signals and complex automatic rail networks, we are st
 
 
 
-# Railway Design Factors
-The simplest railway consists of one train traveling back and forth on one track. This is one way to define a rail segment, which is formally defined as a continuous section of rail with no branches, signals, nor train stops on it. A railway system can be considered as simple as long as it does not contain any junctions. Otherwise, there are several design decisions to make when building or extending the system. These are listed below. 
-
-* Automatic train support. If a network has only manual trains, it can have plenty of junctions and be managed without using rail signals. You just need to be careful about not parking trains in rail segments that will be needed by other trains. Meanwhile, if a network has automatic trains and no junctions, and if all intersections have signals, then the network will work without trouble as long as manual train drivers pay attention to the rail signals too. And finally, if a network has both automatic trains and junctions, then you need to be careful about deadlocks and crashes.
-
-* Station types. Train stations can either have the terminus design where a train stop is at an end rail and the train leaves from the rail it entered. The alternative is the roll-on-roll-off, or RO-RO design, where the train enters from one direction and leaves from the other by going forward. The terminus stations are more compact and simpler to build for low traffic networks but they require their automatic trains to have locomotives on both ends. RO-RO stations require the exit rails to be routed separately and circle back to the rest of the network, but they are good for high-traffic networks with lots of parts.
-
-* One-way rails or two-way rails. A rail segment by itself allows traveling on it in both directions. However, due to each rail supporting one train at a time, two-way rails are problematic for networks with multiple trains. You can solve this either by operating only one train at a time, or by using one-way rails. The simplest one-way rail system is a giant loop with RO-RO train stations. Alternatively, rails can be set as one-way using rail signals, and this may require traffic planning to prevent deadlocks. This usually results in pairs of one-way rails side-by-side forming the arteries of a train network and junctions that support pairs of rails going in and out.
-
-* Distances between one-way rail pairs. If you use one-way rails, the amount of space between needs to be considered. The practical minimum space is having at least 4 tiles of space in between, because this is the minimum amount of space required to build a diagonal connection between two parallel rails. Meanwhile, 6 tiles of space is a requirement for being able to build roundabouts and other junctions that are not overly cramped. Larger distances are also an option, although they require a lot of space for the rail system unless the space in between the rails can be used meaningfully.
-
-* A rail system that uses one-way rail pairs will also need to decide on where to go for right hand drive or left hand drive, referring to which of the two parallel rails in front of a train will be used for the forward direction. Right hand drive follows the idea that rail signals for the forward direction are always placed on the right hand side of a rail, while left hand drive has the advantage of signals ending up being placed in between the parallel one-way rails, saving a little space. Both approaches are found a lot on the community although right hand drive is favored a little more.
-
-* Maximum train length. A rail system that uses multiple automatic trains also needs to be concerned about the maximum supported train length. If trains are too long, they occupy multiple areas at once and block multiple other trains at a time, sometimes causing deadlocks. To prevent this, networks are often designed with a maximum train length in mind and junctions are spaced apart accordingly.
-
-* Bypasses and buffers. Any rail network with multiple trains can end up with a deadlock in the absence of bypasses and train buffers, which refer to the idea of having multiple paths through the network between any two points. A simple bypass along a two-way rail would be splitting it into a pair of one-way rails for a few meters and merging them back. This would allow trains coming from opposite directions to pass by each other. Similar ideas are used throughout complex networks to ensure that every train has a place to go or at least a place to wait at without blocking other trains. One popular approach based on this idea is designing the entire rail network as a grid of one-way rails, like with city blocks.
-
-
-
 # Rail types
 A rail unit consists of a pair of steel beams placed over iron or wooden slabs on top of a gravel bed. Factorio has three types of rails: Straight, diagonal, and curved. In addition, some rails are designated as end rails or junction rails.
 
@@ -69,6 +50,8 @@ Curved rail units are 4 by 8 in size, and they form a gradual curve of 45 degree
 Normally a rail unit is connected to exactly two other rail units, one at the front and other at the back. If there is only one connection, that means this rail is an end rail, marking the end of a rail track and containing a train stopper. End rails are significant as anchor points for building various railway structures. 
 
 If a rail unit has more than 2 connections, that means it is a junction rail, and at least one of the exit directions is a curved rail. A train may choose its exit direction upon reaching this real.
+
+If a straight rail is a few meters within a train stop and in the correct direction, it is a station rail, which makes it announce where vehicles would align on top of it with respect to the station.
 
 
 
@@ -95,6 +78,24 @@ The simplest train station is a simple train stop, which can be placed on any ve
 Intersections are points where independent rail segments overlap each other without merging. Their significance comes from them being a crashing hazard because trains cannot tell if the intersections are open or closed to them. Rail signals can be added to give automatic trains and manual train drivers warnings about this. This is currently done automatically to any intersection that gets built. Intersecting rails can be at any angle to each other and so the future intersection connector tool will need to take this into account.
 
 Finally, junctions are intersections where the rails also split and / or merge. There are all kinds of junctions but for now none of them are supported until the junction information tool is figured out. If a railway network has junctions and automatic trains, then rail signals are necessary to prevent crashes, and careful planning of rail signals is necessary to prevent deadlocks, where trains do not crash but end up hopelessly waiting for each other to give way.
+
+# Railway Design Factors
+The simplest railway consists of one train traveling back and forth on one track. This is one way to define a rail segment, which is formally defined as a continuous section of rail with no branches, signals, nor train stops on it. A railway system can be considered as simple as long as it does not contain any junctions. Otherwise, there are several design decisions to make when building or extending the system. These are listed below. 
+
+* Automatic train support. If a network has only manual trains, it can have plenty of junctions and be managed without using rail signals. You just need to be careful about not parking trains in rail segments that will be needed by other trains. Meanwhile, if a network has automatic trains and no junctions, and if all intersections have signals, then the network will work without trouble as long as manual train drivers pay attention to the rail signals too. And finally, if a network has both automatic trains and junctions, then you need to be careful about deadlocks and crashes.
+
+* Station types. Train stations can either have the terminus design where a train stop is at an end rail and the train leaves from the rail it entered. The alternative is the roll-on-roll-off, or RO-RO design, where the train enters from one direction and leaves from the other by going forward. The terminus stations are more compact and simpler to build for low traffic networks but they require their automatic trains to have locomotives on both ends. RO-RO stations require the exit rails to be routed separately and circle back to the rest of the network, but they are good for high-traffic networks with lots of parts.
+
+* One-way rails or two-way rails. A rail segment by itself allows traveling on it in both directions. However, due to each rail supporting one train at a time, two-way rails are problematic for networks with multiple trains. You can solve this either by operating only one train at a time, or by using one-way rails. The simplest one-way rail system is a giant loop with RO-RO train stations. Alternatively, rails can be set as one-way using rail signals, and this may require traffic planning to prevent deadlocks. This usually results in pairs of one-way rails side-by-side forming the arteries of a train network and junctions that support pairs of rails going in and out.
+
+* Distances between one-way rail pairs. If you use one-way rails, the amount of space between needs to be considered. The practical minimum space is having at least 4 tiles of space in between, because this is the minimum amount of space required to build a diagonal connection between two parallel rails. Meanwhile, 6 tiles of space is a requirement for being able to build roundabouts and other junctions that are not overly cramped. Larger distances are also an option, although they require a lot of space for the rail system unless the space in between the rails can be used meaningfully.
+
+* A rail system that uses one-way rail pairs will also need to decide on where to go for right hand drive or left hand drive, referring to which of the two parallel rails in front of a train will be used for the forward direction. Right hand drive follows the idea that rail signals for the forward direction are always placed on the right hand side of a rail, while left hand drive has the advantage of signals ending up being placed in between the parallel one-way rails, saving a little space. Both approaches are found a lot on the community although right hand drive is favored a little more.
+
+* Maximum train length. A rail system that uses multiple automatic trains also needs to be concerned about the maximum supported train length. If trains are too long, they occupy multiple areas at once and block multiple other trains at a time, sometimes causing deadlocks. To prevent this, networks are often designed with a maximum train length in mind and junctions are spaced apart accordingly.
+
+* Bypasses and buffers. Any rail network with multiple trains can end up with a deadlock in the absence of bypasses and train buffers, which refer to the idea of having multiple paths through the network between any two points. A simple bypass along a two-way rail would be splitting it into a pair of one-way rails for a few meters and merging them back. This would allow trains coming from opposite directions to pass by each other. Similar ideas are used throughout complex networks to ensure that every train has a place to go or at least a place to wait at without blocking other trains. One popular approach based on this idea is designing the entire rail network as a grid of one-way rails, like with city blocks.
+
 
 
 # Locomotives and wagons
