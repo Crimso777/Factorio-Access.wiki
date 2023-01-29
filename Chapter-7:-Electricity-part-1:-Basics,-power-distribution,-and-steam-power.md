@@ -27,37 +27,47 @@ When a steam engine has steam inside it and is connected to an electric system w
 A single steam engine can produce 900 kilowatts of power, which means one or two steam engines are enough for a basic early game electric system. However, eventually a base tends to require the power equivalent of dozens of steam engines and so other power sources may become more preferable.
 
 
-# Instructions for setting up boilers and steam engines
+# Revised Instructions for setting up offshore pumps, boilers, and steam engines
 
-1. Make sure to have a large clear area to set up the machines. Notably, choose a spot a little far from the water side so that there is space. 
+1. You will need 1 offshore pump, 1 boiler, 1 steam engine, 1 small electric pole, 1 (non-burner) inserter and 5 to 10 pipes. In total crafting and running all these machines requires around 55 iron plates, 10 copper plates, 5 stone unites, 5 coal units and 1 wood unit.
 
-2. You can determine that an area is clear by setting the scanner to read ALL entities and running it once. When sorted by distance, if the nearest entity is more than 10 tiles away, it means you have about 10 tiles of free space in a circle around you.
+2. After all the items are crafted, head to the nearest water. In Compass Valley, this is around 10 tiles West of the space ship. In these instructions, boilers and steam engines will be set up with their default rotations.
 
-3. Place the 3x2 boiler without rotating it so that you know that the steam output is facing north and the water inputs are on the west and east sides.
+3. Move away from the water side by 4 tiles and check that the area around you is clear for 10 tiles in every direction except for the water. You can determine this by setting the scanner to check for ALL entities and running it once and then sorting the entities by distance. If the nearest entity apart from the water is more than 10 tiles away, it means you have about 10 tiles of free space in a circle around you.
 
-4. Move to the south of the boiler, just next to it. 
+4. Head back to the water side and grab the offshore pump. Attempt to build it with LEFT CLICK. This building is unique in how it offers the valid waterside placement options for you. Select the first available option because it will probably be the nearest to you. 
 
-5. Grab the 3x5 steam engine from your inventory and enable cursor mode so that you hold it freely and from the top left corner. Note that the graphical preview of cursor mode is incorrect.
+5. The offshore pump will immediately start working because it requires no energy sources. Grab a pipe in hand and use Cursor Mode to search around the pump. One tile of the pump will specify the direction the water output of the pump faces. For Compass Valley, this output is likely to say that it is on the East since you are on the East shore of the lake. Next to this output tile, place the pipe in hand. If the pipe is correctly positioned by the pump output, hovering the cursor over it will say that it contains water.
+
+6. Extend the pipe to make it at least 3 tiles long. This is to make sure that you are far away from a jagged waterside and have space to build.
+
+7. Now grab the boiler. This 3x2 machine faces the North by default such that it is 3 tiles wide and 2 tiles high. It has 2 water pipe interfaces at its Southwest and Southeast corners when facing North. Its steam output interface is at its middle North tile. In Cursor Mode, the building in hand is held by its Northwest corner, regardless of rotation. Note that the graphical previews shown in cursor mode are incorrect.
+
+8. To place the boiler, find the end of the water pipe. In Compass Valley, the end of the pipe has 1 connection to the West and is therefore facing the East. In order to make this pipe align with the boiler water input, move the boiler in hand North by 1 tile and then East by 1 tile and place it down. This will result in the Southwest corner of the boiler align with the East end of the pipe. 
+
+9. If placed correctly, the boiler will now contain water. If not, look around with the cursor to identify where the boiler water interfaces are and where the water pipe is. You can add more pipe units or move the boiler to make corrections. The building nudging tool can assist here.
+
+10. Next, to prepare to place the steam engine to the North of the boiler, move to the south of the boiler.
+
+11. Grab the 3x5 steam engine from your inventory and enable Cursor Mode so that you hold it freely and from the Northwest corner. Note that the graphical previews shown in cursor mode are incorrect. The default rotation of the steam engine will have its steam input interfaces on its North and South edges, which are also its shorter edges.
 
 6. Move the cursor to the upper middle tile of the boiler. The reader should identify this tile as the steam output.
 
-7. Move the cursor 1 to the west so that the center of the steam engine preview is now aligned with the boiler steam output. Note that the graphical preview of cursor mode is incorrect.
+7. Move the cursor 1 to the west. This ensures that the center of the steam engine preview is now vertically aligned with the boiler steam output. Note that the graphical preview of cursor mode is incorrect.
 
-8. Move the cursor north 5 tiles so that the entire length of the steam engine has passed the boiler and they are now end to end.
+8. Move the cursor North by 5 tiles so that the entire length of the steam engine has passed above the boiler and they are now perfectly aligned end to end.
 
-9. Try to place the steam engine. Ideally, this should work. If not, there may be obstacles in the area north of the boiler. You can go there and check with the scanner.
+9. Try to place the steam engine. Ideally, this should work. If not, there may be obstacles in the area north of the boiler. You can go there and check with the scanner. You can verify the alignment by seeing if the boiler steam output and the steam engine steam input tiles are side by side.
 
-10. Assuming you set up the offshore pump nearby, connect water pipes to the boiler from its east or west side, from the inputs on the southern corners. 
+10. Add coal to the boiler. If the boiler has water access, you should now hear the boiler work for a few seconds until the steam storage fills up. The steam engine should also fill with steam although it will not run yet.
 
-11. Add wood or coal to the boiler. If everything is correct, you should now hear the boiler work for a few seconds until the steam storage fills up.
-
-12. To test the steam engine, add a small electric pole directly east or west of it. Then add a regular electric inserter next to the electric pole to create a tiny continuous electric demand. If everything is correct, you should now hear the steam engine running nonstop at minimum speed.
+11. To test the steam engine, add a small electric pole directly east or west of it. Then add a regular electric inserter next to the electric pole to create a tiny continuous electricity demand. If everything is correct, you should now hear the steam engine running nonstop at minimum speed.
 
 Extras:
 
-13. While you are there, why not add a second steam engine above the first one, since one boiler supports two steam engines? One again with the steam engine in hand, find the northern steam output of the first steam engine. This time the output is also an input, since steam can pass through the engine. Move one tile west and five tiles north and place the engine. Make sure it is connected to the electric grid by placing a small electric pole near it, north of the first electric pole.
+12. Later you can add a second steam engine above the first one, since one boiler supports two steam engines. One again with the steam engine in hand, find the northern steam interface of the first steam engine. This time the output is also an input, since steam can pass through the engines. Move one tile west and five tiles north and place the second engine. Make sure it is connected to the electric grid too by placing a small electric pole near it, north of the first electric pole.
 
-14. On a tile directly south of the boiler, place a burner inserter facing south. Below the inserter place a chest so that you can have a large fuel supply in it to feed the boiler. Note that the inserter will not insert more than five units of fuel at a time but will keep refueling the boiler until the chest is empty. Instead of a chest, or leading to the chest, you can also add a transport belt carrying coal from a coal patch.
+13. On a tile directly south of the boiler, place a burner inserter facing south. Below the inserter place a chest so that you can have a large fuel supply in it to feed the boiler. Note that the inserter will not insert more than five units of fuel at a time but will keep refueling the boiler until the chest is empty. Instead of a chest, or leading to the chest, you can also add a transport belt carrying coal from a coal patch.
 
 
 
