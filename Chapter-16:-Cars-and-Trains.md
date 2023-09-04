@@ -283,7 +283,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * The train should now be built. You can verify its vehicle counts or rename it from the train menu. Open the train's menu by pressing LEFT BRACKET on a locomotive and following the instructions. Notably, this menu is navigated using ARROW KEYS because W and S are used to drive. 
 
-*If the train does not have the correct locomotive and wagon count, you can connect the vehicles together by walking along the train and pressing G.
+* If the train does not have the correct locomotive and wagon count, you can connect the vehicles together by walking along the train and pressing G.
 
 * Add coal to the locomotives by grabbing a stack of coal from your inventory and dropping it into the cursor selected locomotives with CONTROL + LEFT CLICK. Each locomotive can hold up to 3 stacks of fuel.
 
@@ -313,54 +313,54 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 ## Rail Building and Examining
 
--Place a straight rail in hand: CONTROL + LEFT BRACKET with rail in hand
+- Place a straight single rail in hand: CONTROL + LEFT BRACKET with rail in hand
 
--Append rail in hand to a nearby or selected end rail: LEFT BRACKET with rail in hand. Also accepts RIGHT BRACKET.
+- Append rail in hand to a nearby or selected end rail: LEFT BRACKET with rail in hand. Also accepts RIGHT BRACKET.
 
--Open the rail structure builder menu: SHIFT + LEFT BRACKET and follow the menu. Note that end rails and straight rails have more options. Structures include turns, train stops, and some junctions.
+- Open the rail structure builder menu: SHIFT + LEFT BRACKET and follow the menu. Note that end rails and straight rails have more options. Structures include turns, train stops, and some junctions.
 
--Get the first entity ahead in direction 1: LEFT BRACKET with empty hand.
+- Get the first entity ahead in direction 1: LEFT BRACKET with empty hand.
 
--Get the first entity ahead in direction 2: RIGHT BRACKET with empty hand.
+- Get the first entity ahead in direction 2: RIGHT BRACKET with empty hand.
 
 
 ## Train Building and Examining
 
--Place rail vehicles: LEFT BRACKET on an empty rail. Locomotives snap into place at train stops. Nearby vehicles connect automatically upon placing.
+- Place rail vehicles: LEFT BRACKET on an empty rail. Locomotives snap into place at train stops. Nearby vehicles connect automatically upon placing.
 
--Manually connect rail vehicles: G
+- Manually connect rail vehicles: G
 
--Disconnect rail vehicles: SHIFT + G
+- Disconnect rail vehicles: SHIFT + G
 
--Rotate rail vehicles: SHIFT + R, but they must be disconnected first.
+- Rotate rail vehicles: SHIFT + R, but they must be disconnected first.
 
--Open train menu: LEFT BRACKET
+- Open train menu: LEFT BRACKET
 
--Add fuel to a locomotive: With fuel in hand, CONTROL + LEFT BRACKET
+- Add fuel to a locomotive: With fuel in hand, CONTROL + LEFT BRACKET
 
--Check cargo wagon top 5 contents: RIGHT BRACKET
+- Check cargo wagon top 5 contents: RIGHT BRACKET
 
--Examine cargo wagon contents: RIGHT BRACKET. Note that they can for now be added or removed only via cursor shortcuts or inserters.
+- Examine cargo wagon contents: RIGHT BRACKET. Note that they can for now be added or removed only via cursor shortcuts or inserters.
 
 ## Train Driving
 
--Enter or exit train: ENTER
+- Enter or exit train: ENTER
 
--Accererate forward: W
+- Accelerate forward: W
 
--Break or accererate backward: S
+- Break or accelerate backward: S
 
--Train info: L
+- Train info: L
 
--Train heading, speed, and position info: K
+- Train heading, speed, and position info: K
 
--Read rail entity ahead of train: J. Note: This feature cannot yet read other trains on the same rail. Implementing rail signals may be required.
+- Read rail entity ahead of train: J. Note: This feature cannot yet read other trains on the same rail. Implementing rail signals may be required.
 
--Read rail entity near or behind the train: SHIFT + J
+- Read rail entity near or behind the train: SHIFT + J
 
--Read precise distance to a nearby train stop: J
+- Read precise distance to a nearby train stop: J
 
--Open train menu: LEFT BRACKET. Note that the train menu gives some basic info, allows renaming the train, and reviewing its vehicle counts.
+- Open train menu: LEFT BRACKET. Note that the train menu gives some basic info, allows renaming the train, and reviewing its vehicle counts.
 
 
 # [Next page: "Chapter 17: Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17%3A-Modules)
