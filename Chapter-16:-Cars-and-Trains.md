@@ -16,147 +16,200 @@ The car has a machine gun on its roof that has a 50% higher rate of fire and two
  
 Colliding with objects is a common concern with cars, whether accidental or intentional. Both the car and the object collided with may take damage. The damage is dependent on the speed of the car and the health of the target; small biters and trees can be safely rammed but colliding with big biters can easily destroy the vehicle and its contents. If the car is destroyed, its inventory is destroyed with it, though the player gets ejected and not killed.
  
-# Introduction to Railways in Factorio
-The railway is an iconic transport method in Factorio that is primarily used to carry items over long distances in large quantities and with speed. A railway system consists mainly of straight rails, curved rails, and trains. A train consists of any number of locomotives, cargo wagons, and fluid wagons and it can be operated either manually or automatically.
 
-Railway systems, especially automatic ones, can also contain train stations and rail signals. One can also build railway junctions where different rails can split or merge or intersect. Rails can be laid on top of walkable surfaces and they cannot curve sharply, which makes the turns require a lot of space. Since rails and railway vehicles require steel plates to craft, setting up a rail line can be expensive but the efficiency it brings is often satisfying.
 
 
+# Introduction: What can you do with railways and trains?
 
-# Current Accessibility of Railways
-The accessibility of trains is being developed in three main phases. As of now, Phase One is (nearly) released, with a focus on basic rail building and manual train driving.
+Trains in Factorio are used for transporting passangers, items, and fluids. For example, one of the most popular use for trains is transporting oil from distant wells over to your oil processing area. Similarly, you can transport ore from distant mines, or carry intermediate products from one part of a large factory to another part. Meanwhile, rails as items need to be crafted for some science packs. Apart from that, the usage of trains is entirely optional because you can use transport belts and pipes instead.
 
-In terms of building a railway network, this normally requires the precise placement of different rail types in correct rotations. Factorio uses a rail planner tool to make this process much easier. Meanwhile, the Factorio Access mod offers own rail planner system to make railway building more accessible. The mod includes tools such as the rail appender tool and the railway structure builder menu. Note that only the defined structures can be built, which makes the mod restrictive, but in exchange this allows for the structures built to connect easily and reliably. Many of the structures are minimal in design and can be extended or connected up with other structures. The structure library will be expanded to offer more options as development continues and community feedback is received.
+# Comparing trains and transport belts
 
-In terms of driving trains, manual driving is fully supported. In addition, to make the driving experience better, information functions have been added, such as learning the heading and coordinates of a train or learning about the upcoming structures on the rail that you are driving on. While Factorio normally supports naming train stops and locomotives, in this mod you will additionally be able to name rail junctions and intersections in order to identify them with more ease.
+Both transport options are feasible at long distances but rails offer more advantages when distances get longer.
 
-In terms of automatic trains, this feature will be added in the future. Its first version will involve sub-automatic trains, which drive by themselves to a selected train stop when you are on board. Later on regular automatic trains with train scheduling and condition checking will be added. This will allow easily setting up simple automatic rail networks.
+When compared to transport belts, rails have the disadvantages of being wider, requiring extra space when building turns, and costing steel instead of iron. Furthermore, while transport belts can avoid many obstacles by going underground, rails do not have such an option and so they are not as flexible when building. As for the advatanges of rails, trains on them can go in two directions instead of one, and they can carry much larger varieties and amounts of items at much higher speeds. Furthermore, rails cost less iron ore to build per unit distance when compared to any belts, especially faster ones.
 
-In terms of rail hazard safety, we are still discussing what can be done, as this will be required when regular automatic trains become available.
+# Comparing trains and pipelines
 
-In terms of managing rail signals and complex automatic rail networks, we are still figuring out how to make this accessible and community feedback is needed. For now, rail signals will be added to all structures automatically in order to prevent automatic trains from crashing, but there are no guarantees about trains getting deadlocked, which is when trains do not crash but end up hopelessly waiting for each other to give way.
+Both transport options are feasible at long distances.
 
+Pipelines are cheaper than rails and they can go underground to avoid obstacles. They flow continuously but the flow rate drops as they get longer unless you add pumps along the pipeline. Meanwhile trains can carry multiple types of fluids at once and generally offer a higher throughput despite having to bring one load at a time.
 
+# Overview: Main Steps for Railway Building
 
-# Rail types
-A rail unit consists of a pair of steel beams placed over iron or wooden slabs on top of a gravel bed. Factorio has three types of rails: Straight, diagonal, and curved. In addition, some rails are designated as end rails or junction rails.
+When you want to build a railway system, the first thing you need to do is to unlock the relevant technology of "railway". It is available after unlocking "Logistics 2" and "Engine". To build train stops, you will also need to unlock "Automated rail transportation" which is available immediately after "railway".
 
-Straight rail units are 2 by 2 in size and can only be placed on evenly numbered coordinates. They allow horizontal or vertical travel, which means they have 2 possible rotations in total. 
+Secondly, you should think about which rail lines you want, as in where you want trains to go, such as from a mine area to a furnace area. You will need to have rails placed along the whole way and you would probably need train stations at both ends of a rail line.
 
-Diagonal rail units are technically also straight rails, and they have the same size and even coordinate requirements, but they also have different placement rules: A diagonal is either "rising", which means a train would go North on it when traveling from West to East, or it is "falling", which means a train would go South on it when traveling from West to East. Furthermore, a diagonal rail can either be the "left type" or the "right type" and these types have to be placed one-after-the-other to build a full diagonal rail. Hence diagonal rails have a total of 4 possible rotations.
+Thirdly, you will need to consider obstacles along the way. Perhaps you will need to cut down or go around some trees or move some transport belt segments underground.
 
-Curved rail units are 4 by 8 in size, and they form a gradual curve of 45 degrees without filling up the entire 4 by 8 rectangle. Because of this nature, placing a curved rail unit costs 4 rail items from your inventory. Curved rails have 8 possible rotations, with each rotation having a straight end and a diagonal end.
+The fourth step is crafting your parts. For every rail line, you will need two locomotives, at least one cargo wagon, two train stops, and probably lots of rails.
 
-Normally a rail unit is connected to exactly two other rail units, one at the front and other at the back. If there is only one connection, that means this rail is an end rail, marking the end of a rail track and containing a train stopper. End rails are significant as anchor points for building various railway structures. 
+Next, you begin placing rails. First a single rail is placed down, and then you can use the rail appending tool and structure building tool to extend out the rails until you reach the destination.
 
-If a rail unit has more than 2 connections, that means it is a junction rail, and at least one of the exit directions is a curved rail. A train may choose its exit direction upon reaching this real.
+Later, to build train stations, begin by placing down and naming your train stops. Use the station rail information to determine where you want to place inserters for loading or unloading.
 
-If a straight rail is a few meters within a train stop and in the correct direction, it is a station rail, which makes it announce where vehicles would align on top of it with respect to the station.
+Afterward, you can place down your locomotives and wagons and review their rotations and connections. Add some fuel to the locomotives and you are ready to drive around manually.
 
+Finally, when automating trains, you will need to refer to train stop names and build a train schedule.
 
+# Definitions List: What is included in a railway system?
 
-# Rail Building
-The Factorio Access Rail Planner offers 3 ways to build rails or rail structures. They are meant to be used together.
+- Train: A group of connected rail vehicles such as locomotives and/or wagons.
+- Rolling stock: Another name for rail vehicles.
+- Locomotives: Burner fuel powered rail vehicles that pull wagons. They can be driven manually or automated.
+- Cargo wagons: Essentially they are chests on rails.
+- Fluid wagons: Essentially they are fluid tanks on rails.
+- Train stop: A tower where trains can stop. It can be named and it interfaces with locomotives.
+- Train station: An area with a train stop and any other infrastructure for servicing and using trains, such as inserters and chests.
+- Rail signals: Rail mounted devices used to organize rail systems and train traffic.
+- Rails: The steel beam paths that trains travel on. Notably, rails are at least 2 by 2 tiles in size and they snap to a 2 by 2 grid on the map unlike other structures. Certain rails have specific properties:
+  - Single rail: A rail piece that is not connected to any others.
+  - End rail: A rail piece that is at the end of a segment and has stoppers. Used for structure building.
+  - Mid rail: A rail piece that is connected to one more rail at both ends.
+  - Anchor rail: The rail piece used as the reference point when building a railway structure. Usually it was formerly an end rail.
+  - Straight rail: A rail piece with no turns. Usually vertical or horizontal.
+  - Diagonal rail: A rail piece with no turns, but moving in a diagonal direction. Sometimes diagonal rails also count as straight rails.
+  - Curved rail: A long and curved rail piece that causes a direction change of 45 degrees. It is 4 by 8 tiles in size.
+  - Station rail: A straight rail that is behind a train stop such that a parked locomotive or wagon would sit on it. It is a reference point for building.
+- Rail segment: A connected group of straight or curved rails that has no forks or signals or train stops on it.
+- Rail line: A connected group of straight or curved rails that leads from one train stop to another train stop. It can pass through forks and intersections along the way.
+- Rail fork: A rail piece that is connected to more than one rail at one or both sides such that trains can pick a direction to take. It allows different rail lines to share some rail segments via splitting and merging.
+- Rail junction: A group of rails that includes one or more forks.
+- Rail intersection: An area where rails cross over each other without any forks and so trains cannot switch rails but might still collide.
+- Rail turn: A group of rails, including curved rails, where there are no forks but a train changes direction.
+- Rail crossing: An area that is designed for players or road vehicles to cross over a rail segment.
+- Railway structure: A general name for something you can build along a railway, including train stops, rail turns, intersections, junctions, and signals.
 
-The first available option is placing straight rails directly, like with other structures. With the rail in hand you can place it by pressing CONTROL + LEFT BRACKET. This is required for starting a new rail segment in an area. This feature supports only straight rails.
+# Accessability of Railways: Vanilla Factorio Versus Factorio Access
 
-The second option is the rail appender tool, which is the default building option. Pressing LEFT BRACKET with a rail in hand will look for a nearby end rail and place down the rail in hand to extend it. This tool is great for extending straight or diagonal rails but it does not place down or extend curved rails.
+## Accessability of rail placement
 
-The third option is the railway structure building menu, for building structures such as turns, stations, intersections, and junctions. The menu is opened by pressing SHIFT + LEFT BRACKET on a rail in front of you. Then you can go down the menu to select the structure of your choice and have it built with the selected rail as its anchor point. End rails offer far more options, and building a structure requires you to have enough of the required items in your inventory.
+Building a rail system start by placing down a single rail. Then, vanilla Factorio uses a rail planner tool that uses the computer mouse to draw valid rail segments. Factorio Access instead has newly developed tools:
 
-In later versions of the mod, a new available tool will be the rail corner connector tool, which will allow automatically connecting two end rails with a curved rail if they are 45 degrees apart from each other. Similarly there will be an automatic intersection connector tool for any end rail that ends next to another rail.
+- Rail appending tool - Adds one more rail unit to a nearby end rail. Compatible with build lock.
+- Rail structure buildig menu - For a selected end rail, adds a correctly oriented rail structure to the open end.
 
+## Accessability of train station building
 
+After placing a train stop, vanilla Factorio offers visual cues about the spaces where a stopped train's wagons would be located along the station. Factorio Access has implemented a similar system for straight rails where "station spaces" are read out. These spaces are used to decide where to place inserters or pumps to load or unload a stopped train.
 
-# Railway Structures
-Railway structures are built using the rail builder menu. Structure types include turns, stations, intersections, and junctions. 
+## Accessability of manual train driving
 
-The simplest rail structures are turns of 45 or 90 degrees, created by identifying and placing the correct curved rails. Unlike other structures, turns simply become part of an ongoing rail segment, meaning that they require no special features like rail signals or a name. After the curved rails are placed, the first straight or diagonal rail to continue the segment is also placed automatically, as it is required for appending more rails or building further structures.
+Train driving in Factorio Access has the same keyboard controls as vanilla Factorio. An additional tool provided is the rail analyzer, activated with the J key. The analyzer reads out the structures ahead along the rails, as well as the distance to them.
 
-The simplest train station is a simple train stop, which can be placed on any vertical or horizontal rail. In the future more train station presets may become available, with machines such as inserters and electric poles being placed automatically.
+As for avoiding other trains as you drive, Vanilla Factorio relies of visual observation of your surroundings, while Factorio Access will offer new railway safety features in the future. Meanwhile, the safest train system is a system where the rail lines have only one train each and do not overlap at all. If trains never occupy the same spot, they can never collide. A planned tool is a tool that forces the train you drive to stop at closed rail signals (while vanilla Factorio allows drivers to ignore rail signals).
 
-Intersections are points where independent rail segments overlap each other without merging. Their significance comes from them being a crashing hazard because trains cannot tell if the intersections are open or closed to them. Rail signals can be added to give automatic trains and manual train drivers warnings about this. This is currently done automatically to any intersection that gets built. Intersecting rails can be at any angle to each other and so the future intersection connector tool will need to take this into account.
+## Future content: Accessability of subautomatic trains
 
-Finally, junctions are intersections where the rails also split and / or merge. There are all kinds of junctions but for now none of them are supported until the junction information tool is figured out. If a railway network has junctions and automatic trains, then rail signals are necessary to prevent crashes, and careful planning of rail signals is necessary to prevent deadlocks, where trains do not crash but end up hopelessly waiting for each other to give way.
+This feature is still being developed. Subautomatic travel is when a player points to a spot for a train to go and it goes there by itself and stops. Factorio Access will support subautomatic travel for a train you have boarded and to a train stop that you select.
 
-# Railway Design Factors
-The simplest railway consists of one train traveling back and forth on one track. This is one way to define a rail segment, which is formally defined as a continuous section of rail with no branches, signals, nor train stops on it. A railway system can be considered as simple as long as it does not contain any junctions. Otherwise, there are several design decisions to make when building or extending the system. These are listed below. 
+## Future content: Accessability of automatic trains
 
-* Automatic train support. If a network has only manual trains, it can have plenty of junctions and be managed without using rail signals. You just need to be careful about not parking trains in rail segments that will be needed by other trains. Meanwhile, if a network has automatic trains and no junctions, and if all intersections have signals, then the network will work without trouble as long as manual train drivers pay attention to the rail signals too. And finally, if a network has both automatic trains and junctions, then you need to be careful about deadlocks and crashes.
+This feature is still being developed. Vanilla Factorio offers visual menus for designing the schedule for an automatic train. The schedule dictates which stops to go to and what to wait for before leaving each stop.
 
-* Station types. Train stations can either have the terminus design where a train stop is at an end rail and the train leaves from the rail it entered. The alternative is the roll-on-roll-off, or RO-RO design, where the train enters from one direction and leaves from the other by going forward. The terminus stations are more compact and simpler to build for low traffic networks but they require their automatic trains to have locomotives on both ends. RO-RO stations require the exit rails to be routed separately and circle back to the rest of the network, but they are good for high-traffic networks with lots of parts.
+Factorio access does not yet support automatic trains but the plan is to design a train scheduling menu.
 
-* One-way rails or two-way rails. A rail segment by itself allows traveling on it in both directions. However, due to each rail supporting one train at a time, two-way rails are problematic for networks with multiple trains. You can solve this either by operating only one train at a time, or by using one-way rails. The simplest one-way rail system is a giant loop with RO-RO train stations. Alternatively, rails can be set as one-way using rail signals, and this may require traffic planning to prevent deadlocks. This usually results in pairs of one-way rails side-by-side forming the arteries of a train network and junctions that support pairs of rails going in and out.
+## Future content: Accessability of rail signals
 
-* Distances between one-way rail pairs. If you use one-way rails, the amount of space between needs to be considered. The practical minimum space is having at least 4 tiles of space in between, because this is the minimum amount of space required to build a diagonal connection between two parallel rails. Meanwhile, 6 tiles of space is a requirement for being able to build roundabouts and other junctions that are not overly cramped. Larger distances are also an option, although they require a lot of space for the rail system unless the space in between the rails can be used meaningfully.
+This feature is still being developed. Vanilla Factorio allows placing rail signals or rail chain signals using the mouse and visual cues. You can place the signals anywhere in order to define one way rails or design complex junctions but you have to visually analyze the rail systems carefully in order to avoid deadlocks or crashes.
 
-* A rail system that uses one-way rail pairs will also need to decide on where to go for right hand drive or left hand drive, referring to which of the two parallel rails in front of a train will be used for the forward direction. Right hand drive follows the idea that rail signals for the forward direction are always placed on the right hand side of a rail, while left hand drive has the advantage of signals ending up being placed in between the parallel one-way rails, saving a little space. Both approaches are found a lot on the community although right hand drive is favored a little more.
+Factorio Access will instead have an automatic signaling tool, which automatically places rail chain signals all around every intersection and fork. This tool does not allow having one-way rails or efficient rail block usage, but in exchange it allows one to have multi-train systems with no deadlocks or crashes.
 
-* Maximum train length. A rail system that uses multiple automatic trains also needs to be concerned about the maximum supported train length. If trains are too long, they occupy multiple areas at once and block multiple other trains at a time, sometimes causing deadlocks. To prevent this, networks are often designed with a maximum train length in mind and junctions are spaced apart accordingly.
+## Future content: Accessability of railway crossing safety
 
-* Bypasses and buffers. Any rail network with multiple trains can end up with a deadlock in the absence of bypasses and train buffers, which refer to the idea of having multiple paths through the network between any two points. A simple bypass along a two-way rail would be splitting it into a pair of one-way rails for a few meters and merging them back. This would allow trains coming from opposite directions to pass by each other. Similar ideas are used throughout complex networks to ensure that every train has a place to go or at least a place to wait at without blocking other trains. One popular approach based on this idea is designing the entire rail network as a grid of one-way rails, like with city blocks.
+This feature is still being developed. Crossing over rails is notorious in Factorio because if you are not careful, you can get squashed by an automatic train, and this happens a lot. Usually you have to rely on visual observations, or you can use circuit systems or mods to design safe rail crossings.
 
+In Factorio Access, before we introduce fully automatic trains, we want to make sure we offer some rail crossing safety tools. Tools being developed include:
 
+- Crossing bells tool - You hear alarm bells if you are near or crossing a rail segment with moving trains.
+- Crossing signaling tool - If you are standing on or near a rail, nearby rail signals register the rail's signal block as full. This stops trains from entering the block but not trains that are already inside.
 
-# Locomotives and wagons
-Locomotives and wagons in Factorio are collectively also known as rolling stock or rail vehicles. Each vehicle can be boarded and unboarded by pressing ENTER. Each vehicle has the same size: A length of 6 tiles or 3 rails, and a width of 2 tiles, or 1 rail. In addition, a single tile of space is maintained between each vehicle when they get connected up. Each vehicle also has a front side and a back side, but this is significant only for locomotives.
+# Building rail systems
 
-A locomotive is a rail vehicle with engines that can push or pull other rail vehicles. It uses burner fuels to operate and it can hold up to 3 stacks of fuel at once. The fuel can be inserted by holding a stack of burner fuel in hand and dropping it into a cursor selected locomotive by pressing CONTROL + LEFT BRACKET. 
+## Basic controls
 
-A locomotive can be manually driven both forwards and backwards using the keyboard. When driving, pressing W accelerates in the forward direction and pressing S brakes or accelerates backwards. Other than that, the A and D keys can be held down when approaching a junction to select the exit direction to take. In automatic mode, locomotives can only drive in the forward direction. Therefore many trains have locomotives at both ends, facing opposite directions. A single locomotive can pull a large number of wagons by itself but it gets slower. Therefore sometimes trains have multiple locomotives facing the same direction.
+Factorio Access offers 3 ways to build rails or rail structures. They are meant to be used together.
 
-A cargo wagon is a rail vehicle with no engine and with a large inventory of 40 slots. It is essentially a large long steel container with wheels under it and doors on top of it. It can be loaded and unloaded using inserters when the doors are open, which is usually the case when a train has parked, such as in manual mode or at a station in automatic mode. 
+The first available option is placing straight single rails directly, like when placing transport belts. With the rail item in hand you can place it by pressing CONTROL + LEFT BRACKET. This is required for starting a new rail segment in an area.
 
-A fluid wagon is a rail vehicle with no engine that has three large cylindrical fluid tanks on it. The three tanks are connected to each other and their combined capacity is twenty-five thousand units of fluid, which is the same as the capacity of a single fluid tank building. Fluid wagons can be loaded using pumps that are facing them and unloaded using pumps that are facing away from them. This only happens when a train has parked, such as in manual mode or at a station in automatic mode. 
+The second option is the rail appender tool, which is used most often. You can use it by pressing LEFT BRACKET with a rail in hand. The tool will look for a nearby end rail and place down the rail in hand to extend the rail by one unit. This tool is great for extending straight or diagonal rails and it is compatible with Build Lock mode, but it does not place down or extend curved rails.
 
+The third option is the railway structure building menu, which is for building rail turns, train stops, and rail forks. The menu is opened by pressing SHIFT + LEFT BRACKET on an end rail in front of you. Then you can go down the menu to select the structure of your choice. The tool then places all the objects in the correct orientation for you, with the originally selected rail as its anchor rail. Note that you cannot build a structure unless you have enough items for it in your inventory.
 
+## Connecting two independent rail segments
 
-# Train Building
-A train in Factorio is defined by any number of rolling stock, also known as locomotives and wagons, that are connected to each other. Each train has a unique ID number that is changed when the train is modified, and each train has its own name, which also changes when a train is modified but can be set by the player too. 
+If you build two independent rail segments and you want to connect them end-to-end, the easiest way to do so is to connect them when they are both vertical or both horizontal and along the same co-ordinate axes. You can then append rails to either segment until the last appended rail connects them.
 
-A train can be built by placing locomotives and wagons side by side upon a rail. Every rolling stock vehicle is 6 tiles or 3 rails long and 2 tiles or 1 rail wide and so the player will need to walk along a rail track to keep building the train. Vehicles placed near each other will connect automatically, but otherwise you can connect a cursor selected vehicle by pressing G. Locomotives can be placed at either end of a train and also in the middle, although the mod has limited information support for locomotives that are not at the ends of a train. Locomotives can face both the forward and backward direction with respect to the rest of the train. A locomotive that is placed can be flipped by pressing SHIFT + R when facing the locomotive. If this does not work immediately, you may need to disconnect the locomotive before flipping it by pressing  SHIFT + G. After flipping it with SHIFT + R, be sure to reconnect it by pressing G.
+For both rails to find the same co-ordinate axes, you may need to delete and relocate some rail segments to make the turns align correctly.
 
-Trains are often described in the community using number triplets such as 1-2-1 or 2-8-2, which refers to the number of front facing locomotives, the number of wagons, and the number of back facing locomotives respectively. Small trains such as 1-2-1 trains are popular and versatile, although train networks designs have been made ranging from tiny 1-1-0 trains, up to trains with over 100 vehicles.
+## Building Intersections
 
-A train can be renamed by opening the menu of any of its locomotives via LEFT BRACKET. Note that you have to name a train again if you modify it. The train menu also contains other information about the train, such as how many of each vehicle it has. 
+A rail intersection forms when two independent rail segments cross over each other. This can happen while using the rail appending tool and so it does not require placing a structure. You can have many intersections in the same area but be aware that only one train can safely pass through an intersection at a time. In the future, Factorio Access will automatically add signals around intersections so that automatic trains can use them without crashing.
 
+## Future content: Building forks and junctions
 
+In the future, you will be able to build rail forks and junctions as structures. Factorio Access will automatically add signals around them so that automatic trains can use them without crashing.
 
-# Train driving
-Trains can be controlled manually using the keyboard from any locomotive or wagon, although we would recommend driving only from the locomotives at the ends of the train so that the mod’s information features work optimally. As with a single locomotive, the train as a whole is driven using W A S D, and you can enter or exit the train by pressing ENTER.
+## Future content: Building multi-train systems
 
-Pressing L gives additional information about the train such as its ID and its operating state, while opening the train menu has further info.
+When you have more than one train in a rail system, you introduce the possiblity for crashing trains or trains becoming deadlocked at junctions. The easiest way to prevent such issues is to have only one train for each rail line in the system, while different lines having intersections is not a problem. However, sometimes you want two rail lines to share a rail segment because they both go the same way for a while, or maybe sometimes you even want two rail lines to share the same train stop. This would mean you need to construct rail forks with the structure builder. The automatically placed rail chain signals of Factorio Access will ensure that one train waits for another to leave the shared rail segments before it tries to enter. This allows train traffic to flow. The automatic design is not the most efficient, but it guarantees having no deadlocks.
 
-Pressing K reveals the current heading and coordinates of the train. 
+#
 
-Pressing J announces the rail structure ahead of the currently boarded locomotive, while pressing SHIFT + J does the same for the structure behind this locomotive. If there is a train stop nearby, the J key will assist in aligning with the stop by reporting the precise distance between it and the front vehicle of the train.
+# Building train stations
 
-In the future the mod will also support sub-automatic and automatic train control, using the game’s train scheduling feature.
+To start building a train station, you need a train stop item and a vertical or horizontal end rail on the ground. You place down the train stop from the end rail structure building menu. The train stop is a one-way building, but the structure builder automatically rotates it correctly for you. The train stop can be renamed by opening its menu with LEFT BRACKET and this is recommended because otherwise a random name is used.
 
+Upon placement, the rails before a train stop are automatically identified as station rails. Moving the cursor on a station rail will read the station space for it. This refers to which part of which wagon would align with the rail in question when a train is aligned with the train stop. This information can be used to determine where to place machines such as inserters for loading cargo wagons.
 
+Inserters need to placed directly next to the station rails. An inserter facing the rail would be used to unload a wagon and an inserter with its back to the rail would be used for loading. The opposite is needed for pumps and fluid wagons: A pump facing the wagon fills it and a pump facing away from it drains it.
 
-# Train Stations
-A train station consists of a train stop, the rails before it, and any other machines around for loading or unloading trains. 
+Typically, the station space right next to the train stop is where a locomotive would be. It is recommended to place an inserter here that takes coal from a chest and fills the locomotive automatically.
 
-Train stops are necessary for setting up automatic trains. They work in only one direction and so must be rotated correctly when placed. Furthermore, they can only be placed on vertical or horizontal rails.  A train stop can be renamed by opening its menu with LEFT BRACKET.
+When considering how trains enter and exit a train station, Factorio Access currently has support only for the terminus design where a train stop is at an end rail and the train leaves by reversing out from the direction it had it entered. While you can manually drive a train backward, subautomatic and automatic trains in the terminus design need to have a locomotive at both ends in order to work. This design is necessary for the automatic signalling system to work correctly, but it also has the benefit of being compact.
 
-Rails before a train stop are automatically identified as station rails. Moving the cursor on one will read the station space for the rail. This refers to which part of which wagon would align with the rail in question when a train is aligned with the train stop. This information can be used to determine where to place machines such as inserters for loading cargo wagons.
+The alternative design is the roll-on-roll-off, or RO-RO design, where the train enters from one direction and leaves from the other by going forward. Therefore one locomotive per train is enough for automation. However, RO-RO stations take up more space because the exit rail has to continue going and reconnect with the rest of the rail system. Furthermore, RO-RO design requires careful manual placement of rail signals in order to not block a rail system.
 
-To load cargo wagons, place inserters that face away from the rail, next to the assigned station space, without any gaps. To unload cargo wagons, do the same with inserters facing into the rail.
+# Building Trains
 
-To load a fluid wagon, a pumps need to be placed facing towards the rail, again without any gaps. Similarly, a pump facing away can unload.
+Any group of connected rail vehicles counts as a train, but a functional train requires at least one locomotive. Every rail vehicle is 6 tiles long and when they form a train, there is always 1 tile of space between neighboring vehicles.
 
+The easiest way to build a train is to do it at a station, where you can also plan what you want to do with each wagon. It is best to start by placing the first locomotive near the train stop. You need to take the locomotive in hand and look at the station space without standing on the rail. Press LEFT BRACKET to put down the locomotive. For the train to function correctly, check that the locomotive and the train stop are facing the same direction. If not, you can flip the locomotive by selecting it with the cursor and pressing SHIFT + R.
 
+After the first locomotive is placed, the train is defined and you can give it a name. You can open the train menu by selecting a locomotive and pressing LEFT BRACKET.
 
+Now, you can walk along the rails to keep building the train by adding wagons. Rail vehicles placed near each other will connect automatically, but otherwise you can connect a cursor selected vehicle by pressing G. After adding as many wagons as you want, add the second locomotive on the other end. Note that while locomotives can also be placed in the middle of a train, the mod is unable to correctly obtain information from them when in the middle. Also note that adding a locomotive at both ends is necessary, again for having correct information while driving. Furthermore, the locomotive at the back needs to be facing the opposite direction as the first locomotive. If this is not the case, press SHIFT + G on the back locomotive to detach it from the cargo wagon. Then you can rotate it by pressing SHIFT + R on it. Finally you can reattach it by pressing G.
 
-# Rail Signals and Chain signals
+# Fueling trains
 
-Rail signals are electronic devices that divide rail networks into blocks in order to manage traffic. One block can span multiple rail segments and junctions, or be just a few meters long, depending on how the signals are placed. A regular rail signal is able to detect trains within the block in front of it and relay this information to automatic trains and manual drivers. The main idea is that a block with a train in it is considered as full and no other trains should be allowed to enter it. Therefore a train signal looking into a full block will tell incoming trains to stop and wait next to the signal until the block is free again. Based on this principle, if rail signals are placed appropriately across a rail network, trains will not run into each other or permanently block each others' way.
+A locomotive uses burner fuels such as coal to operate. It can hold up to 3 stacks of fuel at once. The fuel can be inserted by holding a stack of burner fuel in hand and dropping it into a cursor selected locomotive by pressing CONTROL + LEFT BRACKET. Locomotives can also be fueled by inserters, which is very practical to do while a train is waiting at a train stop.
 
-Rail chain signals are upgraded rail signals that look not only at the block next to them but also the blocks one step beyond that. They are extremely useful to add at the entrances and insides of junctions, because they stop a train from entering the junction and waiting inside it and blocking it up, unless the exit the train wanted to take is free already.
+When a train runs out of fuel, it gradually stops and raises an alert. Depending on community feedback, tools to assist with finding and refueling any depleted trains can be added later.
 
-Rail signals can normally be manually placed and they report their information using to players colored lamps. In Factorio Access, rail signals are added to structures automatically and they can be read from a distance using the J key when driving a train. A sophisticated multi-train rail network requires a good understanding of signals and perhaps more junction options than the mod currently supports, and improving the accessibility of this feature is possible via community feedback and discussion.
+# Manually driving trains
 
+You can ride any vehicle on a train as a passanger by pressing ENTER to board it while it is stopped. However, driving the train requires you to enter a locomotive at either end. Getting out similarly is done by pressing ENTER.
+
+Locomotives can be driven manually such that you can move them forward on a rail by pressing "W" or backward by pressing "S". Be aware that it takes some time for a train to speed up or slow down and a train that is not stopped will continue to roll along while it gradually loses speed. When accelerating you can hear a locomotive rumbling and when breaking you can hear the brakes scraping.
+
+If there is a rail fork ahead, you can hold "A" or "D" to choose the left or right exit respectively, or press neither to keep going straight.
+
+You do not need to worry about going off the rails because trains can turn at curved rails by themselves at any speed and at the end of ever rail line they hit the stoppers and stop instantly without taking damage. However, if there is another train or an unfortunate player on the rails in front of you, you can crash and everything involved will take damage. For this reason, it is risky to manually drive in a system with automatic trains.
+
+While driving, pressing L gives additional information about the train such as its name and its operating state, while opening the train menu with LEFT BRACKET offers further info.
+
+Pressing K reveals the current heading and coordinates of the train.
+
+Pressing J allows scanning ahead to announce the rail structure ahead of the currently boarded locomotive as well as the distance from it. Pressing SHIFT + J does the same for the structures behind this locomotive. If there is a train stop nearby, the J key will assist in aligning with the stop by reporting the precise distance between it and the front vehicle of the train.
+
+# Future content: Setting up automatic trains
+
+Automatic trains are not yet supported in Factorio Access but we plan to have them eventually.
+
+In vanilla Factorio trains can be automated using train stops and train schedules. However, automatic trains are not aware of each other or anything else along their paths and so trains may crash into each other or into a player standing on a rail.
+
+To prevent crashes, you can either have rails lines that never overlap with each other, or you can unlock and build train signals. Rail signals divide rail systems into blocks. A block can contain a simple rail segment or a bunch of overlapping segments that form intersections or junctions. If there is a train within a rail block, the signals around that block will notice and stop automatic trains from entering the block. Using these principles, you can make automatic trains share the train blocks in an orderly way. However, incorrect signal design can lead to deadlocks where trains end up waiting for each other at a junction without any available solutions.
 
 
 # Tutorial: Building a Basic Railway
@@ -250,7 +303,7 @@ The aim in this tutorial is to build a basic railway from a smelting area in the
 
 * Once the train is aligned, you have parked it successfully, and the train is ready to load from the chests. If you have power set up, you can test loading the cargo wagon by putting a test item into one of the chests.
 
-*You can verify the contents of the cargo wagon by checking it with the cursor or pressing RIGHT BRACKET on it.
+* You can verify the contents of the cargo wagon by checking it with the cursor or pressing RIGHT BRACKET on it.
 
 * You can similarly drive back to the other station by entering the other locomotive.
 
