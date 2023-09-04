@@ -1,33 +1,32 @@
 # [Previous page: "Chapter 15: Electricity part 2: Larger electric poles, solar power, and accumulators"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15%3A-Electricity-part-2%3A-Larger-electric-poles%2C-solar-power%2C-and-accumulators)
 
 
-# Vehicles
+# Vehicles in general
 In Factorio you can build and ride a variety of vehicles including cars and trains. They are powered by burner fuels, like coal, that are consumed to make vehicles accelerate. More processed fuels offer bonuses to the acceleration and top speed of burner vehicles. Picking up the vehicles deletes partially consumed fuels.
 
-# Vehicle Controls
 Most vehicles are driven in the same way. Place the crafted vehicle with LEFT BRACKET and insert fuel using the shortcut of taking the fuel into your hand and inserting it into the selected vehicle with CONTROL + LEFT BRACKET. 
-Enter or exit the vehicle using the ENTER key. Accelerate using W and brake or accelerate in reverse using S. Steer to the left and right using A and D.
+Enter or exit the vehicle using the ENTER key. Accelerate using the W key and brake or accelerate in reverse using the S key. Steer to the left and right using A and D.
 In addition, you can learn the vehicle's current heading, speed, and co-ordinates by pressing K, and you can get info about the vehicle using L.
  
-# Car
+# Cars
 A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer and is very easy to crash because of all the obstacles across the world. It is driven with W A S D.
 
-The car has a machine gun on its roof that has a 50% higher rate of fire and two tiles longer range when compared to a handheld submachine gun. You can add ammo to the car the same way you add fuel. The car's trunk has 80 inventory slots of storage and inserters can interact with a car as with a chest. It can also be moved on top of transport belts.
+The car has a machine gun on its roof that fires faster and farther compared to a handheld submachine gun. You can add ammo to the car the same way you add fuel. The car's trunk has 80 inventory slots of storage and inserters can interact with a car as with a chest. It can also be moved on top of transport belts.
  
-Colliding with objects is a common concern with cars, whether accidental or intentional. Both the car and the object collided with may take damage. The damage is dependent on the speed of the car and the health of the target; small biters and trees can be safely rammed but colliding with big biters can easily destroy the vehicle and its contents. If the car is destroyed, its inventory is destroyed with it, though the player gets ejected and not killed.
+Colliding with objects is a common concern when driving cars, whether accidental or intentional. Both the car and the object collided with may take damage. The damage is dependent on the speed of the car and the health of the target; small biters and trees can be safely rammed but colliding with big biters can easily destroy the vehicle and its contents. If the car is destroyed, its inventory is destroyed with it, though the player gets ejected and not killed.
  
 
 
 
-# Introduction: What can you do with railways and trains?
+# Trains Introduction: What can you do with railways and trains?
 
-Trains in Factorio are used for transporting passangers, items, and fluids. For example, one of the most popular use for trains is transporting oil from distant wells over to your oil processing area. Similarly, you can transport ore from distant mines, or carry intermediate products from one part of a large factory to another part. Meanwhile, rails as items need to be crafted for some science packs. Apart from that, the usage of trains is entirely optional because you can use transport belts and pipes instead.
+Trains in Factorio are used for transporting passengers, items, and fluids. For example, one of the most popular use for trains is transporting oil from distant wells over to your oil processing area. Similarly, you can transport ore from distant mines, or carry intermediate products from one part of a large factory to another part. Meanwhile, rails as items need to be crafted for some science packs. Apart from that, the usage of trains is entirely optional because you can use transport belts and pipes instead.
 
 # Comparing trains and transport belts
 
 Both transport options are feasible at long distances but rails offer more advantages when distances get longer.
 
-When compared to transport belts, rails have the disadvantages of being wider, requiring extra space when building turns, and costing steel instead of iron. Furthermore, while transport belts can avoid many obstacles by going underground, rails do not have such an option and so they are not as flexible when building. As for the advatanges of rails, trains on them can go in two directions instead of one, and they can carry much larger varieties and amounts of items at much higher speeds. Furthermore, rails cost less iron ore to build per unit distance when compared to any belts, especially faster ones.
+When compared to transport belts, rails have the disadvantages of being wider, requiring extra space when building turns, and costing steel instead of iron. Furthermore, while transport belts can avoid many obstacles by going underground, rails do not have such an option and so they are not as flexible when building. As for the advantages of rails, trains on them can go in two directions instead of one, and they can carry much larger varieties and amounts of items at much higher speeds. Furthermore, rails cost less iron ore to build per unit distance when compared to any belts, especially faster ones.
 
 # Comparing trains and pipelines
 
@@ -35,7 +34,7 @@ Both transport options are feasible at long distances.
 
 Pipelines are cheaper than rails and they can go underground to avoid obstacles. They flow continuously but the flow rate drops as they get longer unless you add pumps along the pipeline. Meanwhile trains can carry multiple types of fluids at once and generally offer a higher throughput despite having to bring one load at a time.
 
-# Overview: Main Steps for Railway Building
+# Trains Overview: Main Steps for Railway Building
 
 When you want to build a railway system, the first thing you need to do is to unlock the relevant technology of "railway". It is available after unlocking "Logistics 2" and "Engine". To build train stops, you will also need to unlock "Automated rail transportation" which is available immediately after "railway".
 
@@ -53,7 +52,7 @@ Afterward, you can place down your locomotives and wagons and review their rotat
 
 Finally, when automating trains, you will need to refer to train stop names and build a train schedule.
 
-# Definitions List: What is included in a railway system?
+# Trains Definitions List: What is included in a railway system?
 
 - Train: A group of connected rail vehicles such as locomotives and/or wagons.
 - Rolling stock: Another name for rail vehicles.
@@ -81,42 +80,42 @@ Finally, when automating trains, you will need to refer to train stop names and 
 - Rail crossing: An area that is designed for players or road vehicles to cross over a rail segment.
 - Railway structure: A general name for something you can build along a railway, including train stops, rail turns, intersections, junctions, and signals.
 
-# Accessability of Railways: Vanilla Factorio Versus Factorio Access
+# Accessibility of Railways: Vanilla Factorio Versus Factorio Access
 
-## Accessability of rail placement
+## Accessibility of rail placement
 
 Building a rail system start by placing down a single rail. Then, vanilla Factorio uses a rail planner tool that uses the computer mouse to draw valid rail segments. Factorio Access instead has newly developed tools:
 
 - Rail appending tool - Adds one more rail unit to a nearby end rail. Compatible with build lock.
 - Rail structure buildig menu - For a selected end rail, adds a correctly oriented rail structure to the open end.
 
-## Accessability of train station building
+## Accessibility of train station building
 
 After placing a train stop, vanilla Factorio offers visual cues about the spaces where a stopped train's wagons would be located along the station. Factorio Access has implemented a similar system for straight rails where "station spaces" are read out. These spaces are used to decide where to place inserters or pumps to load or unload a stopped train.
 
-## Accessability of manual train driving
+## Accessibility of manual train driving
 
 Train driving in Factorio Access has the same keyboard controls as vanilla Factorio. An additional tool provided is the rail analyzer, activated with the J key. The analyzer reads out the structures ahead along the rails, as well as the distance to them.
 
 As for avoiding other trains as you drive, Vanilla Factorio relies of visual observation of your surroundings, while Factorio Access will offer new railway safety features in the future. Meanwhile, the safest train system is a system where the rail lines have only one train each and do not overlap at all. If trains never occupy the same spot, they can never collide. A planned tool is a tool that forces the train you drive to stop at closed rail signals (while vanilla Factorio allows drivers to ignore rail signals).
 
-## Future content: Accessability of subautomatic trains
+## Future content: Accessibility of subautomatic trains
 
 This feature is still being developed. Subautomatic travel is when a player points to a spot for a train to go and it goes there by itself and stops. Factorio Access will support subautomatic travel for a train you have boarded and to a train stop that you select.
 
-## Future content: Accessability of automatic trains
+## Future content: Accessibility of automatic trains
 
 This feature is still being developed. Vanilla Factorio offers visual menus for designing the schedule for an automatic train. The schedule dictates which stops to go to and what to wait for before leaving each stop.
 
 Factorio access does not yet support automatic trains but the plan is to design a train scheduling menu.
 
-## Future content: Accessability of rail signals
+## Future content: Accessibility of rail signals
 
 This feature is still being developed. Vanilla Factorio allows placing rail signals or rail chain signals using the mouse and visual cues. You can place the signals anywhere in order to define one way rails or design complex junctions but you have to visually analyze the rail systems carefully in order to avoid deadlocks or crashes.
 
 Factorio Access will instead have an automatic signaling tool, which automatically places rail chain signals all around every intersection and fork. This tool does not allow having one-way rails or efficient rail block usage, but in exchange it allows one to have multi-train systems with no deadlocks or crashes.
 
-## Future content: Accessability of railway crossing safety
+## Future content: Accessibility of railway crossing safety
 
 This feature is still being developed. Crossing over rails is notorious in Factorio because if you are not careful, you can get squashed by an automatic train, and this happens a lot. Usually you have to rely on visual observations, or you can use circuit systems or mods to design safe rail crossings.
 
@@ -153,7 +152,7 @@ In the future, you will be able to build rail forks and junctions as structures.
 
 ## Future content: Building multi-train systems
 
-When you have more than one train in a rail system, you introduce the possiblity for crashing trains or trains becoming deadlocked at junctions. The easiest way to prevent such issues is to have only one train for each rail line in the system, while different lines having intersections is not a problem. However, sometimes you want two rail lines to share a rail segment because they both go the same way for a while, or maybe sometimes you even want two rail lines to share the same train stop. This would mean you need to construct rail forks with the structure builder. The automatically placed rail chain signals of Factorio Access will ensure that one train waits for another to leave the shared rail segments before it tries to enter. This allows train traffic to flow. The automatic design is not the most efficient, but it guarantees having no deadlocks.
+When you have more than one train in a rail system, you introduce the possibility for crashing trains or trains becoming deadlocked at junctions. The easiest way to prevent such issues is to have only one train for each rail line in the system, while different lines having intersections is not a problem. However, sometimes you want two rail lines to share a rail segment because they both go the same way for a while, or maybe sometimes you even want two rail lines to share the same train stop. This would mean you need to construct rail forks with the structure builder. The automatically placed rail chain signals of Factorio Access will ensure that one train waits for another to leave the shared rail segments before it tries to enter. This allows train traffic to flow. The automatic design is not the most efficient, but it guarantees having no deadlocks.
 
 #
 
@@ -189,7 +188,7 @@ When a train runs out of fuel, it gradually stops and raises an alert. Depending
 
 # Manually driving trains
 
-You can ride any vehicle on a train as a passanger by pressing ENTER to board it while it is stopped. However, driving the train requires you to enter a locomotive at either end. Getting out similarly is done by pressing ENTER.
+You can ride any vehicle on a train as a passenger by pressing ENTER to board it while it is stopped. However, driving the train requires you to enter a locomotive at either end. Getting out similarly is done by pressing ENTER.
 
 Locomotives can be driven manually such that you can move them forward on a rail by pressing "W" or backward by pressing "S". Be aware that it takes some time for a train to speed up or slow down and a train that is not stopped will continue to roll along while it gradually loses speed. When accelerating you can hear a locomotive rumbling and when breaking you can hear the brakes scraping.
 
@@ -213,7 +212,7 @@ To prevent crashes, you can either have rails lines that never overlap with each
 
 
 # Tutorial: Building a Basic Railway
-The aim in this tutorial is to build a basic railway from a smelting area in the main base to a mine area near a distant ore patch. This design uses a single rail line with a one-sided terminus train station at each end, and no junctions, and a single train with one locomotive on each end and one cargo wagon in the middle.
+The aim in this tutorial is to build a single rail line from a smelting area in the main base to a mine area near a distant ore patch. This design uses terminus style train stations and a single train with one locomotive on each end and one cargo wagon in the middle.
 
 ## Step 1. Build the train unloading station
 * Find an empty space for the station. The space needs to be about 10 tiles wide and 20 tiles long. You will need about 12 rails, 1 train stop, 6 chests, 6 inserters, and some electric poles.
@@ -236,7 +235,42 @@ The aim in this tutorial is to build a basic railway from a smelting area in the
 
 * The station is now ready.
 
-## Step 2. Build the train
+
+## Step 2. Lay down the rails from the unloading station to the ore patch.
+
+* Make sure you craft plenty of rails. One rail is 2 tiles long and so an ore patch that is 1000 tiles away will need at least 500 rails placed. You might also want to craft some cliff explosives. Note that you will also need electric power at the ore patch, so you can maybe bring some big electric poles with you or solar panels.
+
+* Walk over to the rail at the end of the station. Use the scanner tool to locate the ore patch you want to reach. Depending on the direction of the ore patch, build a rail turn at this end rail, or simply extend it using the appender tool.
+
+* Keep extending the rail towards the ore patch. Enabling the build lock with CONTROL + B is extra useful here. It may also be useful to scan for nearby obstacles such as lakes so that you can build around them.
+
+* If you need to backtrack, rails and signals can be mined with X to pick them up. If you need to remove a structure, it needs to be mined piece by piece.
+
+* An alternative to building around obstacles is to clear them. Trees and rocks can be mined or chopped away, cliffs can be removed with cliff explosives, and water can be covered with landfill although it costs huge amounts of stone. If you encounter enemy bases, non-peaceful enemies might attack rails and trains near their bases. 
+
+* When you are 15 to 20 tiles away from the edge of the destination ore patch, you are close enough to build a station.
+
+
+## Step 3. Build the loading station by the ore patch.
+
+* The loading station requires the same materials as the unloading station and it has the same design except that the inserters face away from the rails instead of towards them. An additional thing you need at the ore patch is a power supply.
+
+* Make sure that the final part of the rail is either vertical or horizontal so that a train stop can be placed.
+
+* Extend the last part of the rail by 10 to 12 straight rail units using the rail appender.
+
+* On the end rail, open the rail builder menu with SHIFT + LEFT BRACKET and then build the ore patch train stop. Open the train stop's menu with LEFT BRACKET and use it to rename the stop.
+
+* Find the station rail marking the middle of station space one, and place the inserters that face away from the rail, along this space.
+
+* Place a chest in front of each inserter and electric poles as before, although they might not connect to any power sources.
+
+* If you have any solar panels, now is a good time to place them down in a nearby clear area.
+
+* If you have electric poles, you can follow the rail back to the base without walking directly on it and place electric poles along the way. Build lock for small electric poles spaces them apart automatically.
+
+
+## Step 4. Build the train
 * Craft 2 locomotives and 1 cargo wagon.
 
 * With the locomotive in hand, approach the train stop Find and face the station locomotive space middle part. Press LEFT BRACKET without standing on the rail to place the locomotive.
@@ -254,39 +288,6 @@ The aim in this tutorial is to build a basic railway from a smelting area in the
 * Add coal to the locomotives by grabbing a stack of coal from your inventory and dropping it into the cursor selected locomotives with CONTROL + LEFT CLICK. Each locomotive can hold up to 3 stacks of fuel.
 
 * The train has been built!
-
-## Step 3. Lay down the rails from the unloading station to the ore patch.
-
-* Make sure you craft plenty of rails. One rail is 2 tiles long and so an ore patch that is 1000 tiles away will need at least 500 rails placed. You might also want to craft some cliff explosives. Note that you will also need electric power at the ore patch, so you can maybe bring some big electric poles with you or solar panels.
-
-* Walk over to the rail at the end of the station. Use the scanner tool to locate the ore patch you want to reach. Depending on the direction of the ore patch, build a rail turn at this end rail, or simply extend it using the appender tool.
-
-* Keep extending the rail towards the ore patch. Enabling the build lock with CONTROL + B is extra useful here. It may also be useful to scan for nearby obstacles such as lakes so that you can build around them.
-
-* If you need to backtrack, rails and signals can be mined with X to pick them up. If you need to remove a structure, it needs to be mined piece by piece.
-
-* An alternative to building around obstacles is to clear them. Trees and rocks can be mined or chopped away, cliffs can be removed with cliff explosives, and water can be covered with landfill although it costs huge amounts of stone. If you encounter enemy bases, non-peaceful enemies might attack rails and trains near their bases. 
-
-* When you are 15 to 20 tiles away from the edge of the destination ore patch, you are close enough to build a station.
-
-
-## Step 4. Build the loading station by the ore patch.
-
-* The loading station requires the same materials as the unloading station and it has the same design except that the inserters face away from the rails instead of towards them. An additional thing you need at the ore patch is a power supply.
-
-* Make sure that the final part of the rail is either vertical or horizontal so that a train stop can be placed.
-
-* Extend the last part of the rail by 10 to 12 straight rail units using the rail appender.
-
-* On the end rail, open the rail builder menu with SHIFT + LEFT BRACKET and then build the ore patch train stop. Open the train stop's menu with LEFT BRACKET and use it to rename the stop.
-
-* Find the station rail marking the middle of station space one, and place the inserters that face away from the rail, along this space.
-
-* Place a chest in front of each inserter and electric poles as before, although they might not connect to any power sources.
-
-* If you have any solar panels, now is a good time to place them down in a nearby clear area.
-
-* If you have electric poles, you can follow the rail back to the base without walking directly on it and place electric poles along the way. Build lock for small electric poles spaces them apart automatically.
 
 
 ## Step 5. Test drive the train.
@@ -307,7 +308,8 @@ The aim in this tutorial is to build a basic railway from a smelting area in the
 
 * You can similarly drive back to the other station by entering the other locomotive.
 
-# Quick reference for Controls for Rails and Trains
+
+# Controls for Rails and Trains: Quick Reference
 
 ## Rail Building and Examining
 
