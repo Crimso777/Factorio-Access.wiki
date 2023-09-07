@@ -319,10 +319,9 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 - Rail structure building menu: Press SHIFT + LEFT BRACKET on any rail, but end rails have the most options. Structures include turns, train stops, etc.
 
-- Rail analyzer UP: Press LEFT BRACKET with empty hand on any rail to check which structure is UP along the selected rail.
+- Rail structure analyzer UP: Press LEFT BRACKET with empty hand on any rail to check which structure is UP along the selected rail. Note: Cannot read trains!
 
-- Rail analyzer DOWN: Press RIGHT BRACKET with empty hand on any rail to check which structure is DOWN along the selected rail.
-
+- Rail structure analyzer DOWN: Press RIGHT BRACKET with empty hand on any rail to check which structure is DOWN along the selected rail. Note: Cannot read trains!
 
 ## Train Building and Examining
 
