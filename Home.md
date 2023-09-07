@@ -15,10 +15,21 @@ The good news is that you are a very skilled engineer who can craft a lot of thi
 
 The first thing you will need to do is to mine some metals and start smelting them. You have some fuel burning machines available to you at the start, and a steady coal supply would be useful. You will need to gather some resources and do some crafting by hand. This way you can build your first electric power system, which will support your first research labs. As you do research, you will unlock new technologies that will help you automate the production of further research, and other technologies that will unlock new mechanics.
 
-# Mod accessibility overview
-Factorio has a large variety of features, many of which are optional. As of early October 2022, Factorio Access supports most of the core gameplay features such as navigation, crafting, building, and research. Furthermore, support is added for analyzing power grids, pipes, and transport belts. Several unique features have been added to the mod to work as alternatives to vision-based features, and they are listed in the page linked below. Key information about items and buildings in the game can be found summarized in game, or in detail on this wiki. As for assistance with factory design, this wiki and other information sources are available.
+# Mod accessibility overview - August 2023
 
-Meanwhile, the mod is in its early development and so some more quality of life work needs to be done. Feedback is being received from the community about how to improve the core gameplay features. Meanwhile, accessibility is not yet added for various optional features, some of which are pretty central to the gameplay experience. Features to be made accessible include trains, combat, multiplayer, and flying robots.
+* Factorio has a large variety of features, many of which are optional for completing the game. Most core features are supported such that you can get many hours of gameplay but more mod development is needed for it to reliably support later parts of the game (after advanced oil processing).
+* All basic gameplay features are supported. Examples: navigation, crafting, building, and research. 
+* Most features work the same way they do in Vanilla Factorio while the mod simply provides information.
+* Some features are well-supported via tools unique to the mod that are alternatives to vision-based interfaces. Examples: Scanner tool, transport belt analyzer. See the Wiki page for [Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features) for more information.
+* Some features are technically playable but they are cumbersome, and we are working on ways to make them easier to work with. Examples: Advanced oil processing and power grid management.
+* Some features are not yet playable but we are planning/working to add support for them. Examples: Trains, multiplayer mode.
+* Some features are not playable and we are still discussing whether/how to support them. Examples: Combat, flying robots, nuclear power, armor equipment.
+* This wiki offers information about available and upcoming features.
+
+
+# Mod Development overview
+
+Development of the mod is slow overall because the team is only a handful of part-time volunteers. We work in parallel on improving the core gameplay, adding support for new features, and fixing bugs. Player feedback is highly appreciated so that we can steer the development accordingly. You can discuss the game with us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP).
 
 
 # Information sources overview
