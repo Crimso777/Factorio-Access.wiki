@@ -311,56 +311,56 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 # Controls for Rails and Trains: Quick Reference
 
-## Rail Building and Examining
+## Rail Building and Analyzing
 
-- Place a straight single rail in hand: CONTROL + LEFT BRACKET with rail in hand
+- Rail placement: Press CONTROL + LEFT BRACKET with rails in hand to place down a single straight rail.
 
-- Append rail in hand to a nearby or selected end rail: LEFT BRACKET with rail in hand. Also accepts RIGHT BRACKET.
+- Rail appending: Press LEFT BRACKET with rails in hand to automatically extend the nearest end rail by one unit. Also accepts RIGHT BRACKET.
 
-- Open the rail structure builder menu: SHIFT + LEFT BRACKET and follow the menu. Note that end rails and straight rails have more options. Structures include turns, train stops, and some junctions.
+- Rail structure building menu: Press SHIFT + LEFT BRACKET on any rail, but end rails have the most options. Structures include turns, train stops, etc.
 
-- Get the first entity ahead in direction 1: LEFT BRACKET with empty hand.
+- Rail analyzer UP: Press LEFT BRACKET with empty hand on any rail to check which structure is UP along the selected rail.
 
-- Get the first entity ahead in direction 2: RIGHT BRACKET with empty hand.
+- Rail analyzer DOWN: Press RIGHT BRACKET with empty hand on any rail to check which structure is DOWN along the selected rail.
 
 
 ## Train Building and Examining
 
-- Place rail vehicles: LEFT BRACKET on an empty rail. Locomotives snap into place at train stops. Nearby vehicles connect automatically upon placing.
+- Place rail vehicles: LEFT BRACKET on an empty rail with the vehicle in hand. Locomotives snap into place at train stops. Nearby vehicles connect automatically to each other upon placing.
 
-- Manually connect rail vehicles: G
+- Manually connect rail vehicles: G near vehicles
 
-- Disconnect rail vehicles: SHIFT + G
+- Manually disconnect rail vehicles: SHIFT + G near vehicles
 
-- Rotate rail vehicles: SHIFT + R, but they must be disconnected first.
+- Flip direction of a rail vehicle: SHIFT + R on the vehicle, but it must be fully disconnected first.
 
-- Open train menu: LEFT BRACKET
+- Open train menu: LEFT BRACKET on the train
 
-- Add fuel to a locomotive: With fuel in hand, CONTROL + LEFT BRACKET
-
-- Check cargo wagon top 5 contents: RIGHT BRACKET
+- Train quick info: L on the train
 
 - Examine cargo wagon contents: RIGHT BRACKET. Note that they can for now be added or removed only via cursor shortcuts or inserters.
+
+- Add fuel to a locomotive: With fuel items in hand, CONTROL + LEFT BRACKET on the locomotive
 
 ## Train Driving
 
 - Enter or exit train: ENTER
 
-- Accelerate forward: W
+- Break or accelerate forward: W
 
 - Break or accelerate backward: S
 
-- Train info: L
+- Get basic train info: L
 
-- Train heading, speed, and position info: K
+- Get info for Train heading, speed, and position: K
 
-- Read rail entity ahead of train: J. Note: This feature cannot yet read other trains on the same rail. Implementing rail signals may be required.
+- Rail structure analyzer ahead of train: J. Note: Does not notice other trains!
 
-- Read rail entity near or behind the train: SHIFT + J
+- Rail structure analyzer near or behind the train: SHIFT + J. Note: Does not notice other trains!
 
-- Read precise distance to a nearby train stop: J
+- When near a train stop, read precise distance: J
 
-- Open train menu: LEFT BRACKET. Note that the train menu gives some basic info, allows renaming the train, and reviewing its vehicle counts.
+- Open train menu: LEFT BRACKET. Note that the train menu gives some basic info, allows renaming the train, and reviewing its vehicle counts. More options will be added later.
 
 
 # [Next page: "Chapter 17: Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17%3A-Modules)
