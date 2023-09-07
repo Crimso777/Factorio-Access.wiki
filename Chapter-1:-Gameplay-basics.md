@@ -18,7 +18,7 @@ The surface of the planet is covered in entities. Most of them are natural entit
 # Items
 Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, place them, process them, or use them. Entities with inventories, such as chests or machines, can hold items. 
 
-Thanks to video game logic or perhaps space age technology, all items can exist in the convenient form of item entities, despite normally weighing up to a few tons. Item entities are always small enough to fit into the engineer's hand and can be dropped on the floor by pressing Z when holding them and be picked up by pressing F when standing near them if they are in this form. Individual item entities can also be moved by transport belts and inserters.
+Examples of items include pieces of wood or ore, but also deployable buildings such as drills or inserters. Thanks to video game logic or perhaps space age technology, even huge buildings can exist in the convenient form of hand-sized item entities that can be held in a fairly large player inventory. Item entities can be dropped on the floor by pressing Z when holding them and they can be picked up by pressing F when standing near them. Individual item entities can also be moved by transport belts and held by inserters.
 
 Inside inventories, most item types can "stack", meaning that several of them can be put into a single item slot before the slot is full. 
 
@@ -55,7 +55,7 @@ It is useful to set up fast travel to areas you want to revisit frequently, such
 
 
 # Interacting with entities
-Manually interacting with an entity almost always requires first selecting it with the cursor, which represents the engineer's attention and is by default selecting the tile the engineer faces. When the cursor identifies an entity, it is announced and the entity is considered as selected. 
+Manually interacting with an entity almost always requires first selecting it with the cursor, which is normally held in front of the engineer's face and represents their attention. When the cursor identifies an entity, it is considered to be selected. The name of the entity is read out immediately, and you can also get more information such its status by pressing RIGHT BRACKET.
 
 For a selected entity, number of interactions may be possible such as reading its coordinates, opening its inventory, mining / collecting it, or moving items quickly into or out of it with cursor shortcuts. Most interactions require the engineer to be either next to the entity, or within reach, which is about 8 tiles.
 
