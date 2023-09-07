@@ -17,11 +17,11 @@ The first thing you will need to do is to mine some metals and start smelting th
 
 # Mod accessibility overview - August 2023
 
-* Factorio has a large variety of features, many of which are optional for completing the game. Most core features are supported such that you can get many hours of gameplay but more mod development is needed for it to reliably support later parts of the game (after advanced oil processing).
+* Factorio has a large variety of features, many of which are optional for completing the game. Most core features are supported such that you can get many hours of gameplay. You technically can finish the game but more mod development is needed for it to reliably support late game content (such as flying robots) and increase quality of life.
 * All basic gameplay features are supported. Examples: navigation, crafting, building, and research. 
 * Most features work the same way they do in Vanilla Factorio while the mod simply provides information.
 * Some features are well-supported via tools unique to the mod that are alternatives to vision-based interfaces. Examples: Scanner tool, transport belt analyzer. See the Wiki page for [Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features) for more information.
-* Some features are technically playable but they are cumbersome, and we are working on ways to make them easier to work with. Examples: Advanced oil processing and power grid management.
+* Some features are technically playable but they are cumbersome, and we are working on ways to make them easier to work with. Examples: Power grid management
 * Some features are not yet playable but we are planning/working to add support for them. Examples: Trains, multiplayer mode.
 * Some features are not playable and we are still discussing whether/how to support them. Examples: Combat, flying robots, nuclear power, armor equipment.
 * This wiki offers information about available and upcoming features.
