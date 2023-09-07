@@ -337,7 +337,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 - Open train menu: LEFT BRACKET on the train
 
-- Train quick info: L on the train
+- Train vehicle quick info: L
 
 - Examine cargo wagon contents: RIGHT BRACKET. Note that they can for now be added or removed only via cursor shortcuts or inserters.
 
