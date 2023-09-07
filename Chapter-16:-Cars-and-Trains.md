@@ -323,6 +323,8 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 - Rail structure analyzer DOWN: Press RIGHT BRACKET with empty hand on any rail to check which structure is DOWN along the selected rail. Note: Cannot read trains!
 
+- Station rail analyzer: Select a rail behind a train stop to hear corresponding the station space. Note: Every rail vehicle is 6 tiles long and there is one tile of extra space between each vehicle on a train.
+
 ## Train Building and Examining
 
 - Place rail vehicles: LEFT BRACKET on an empty rail with the vehicle in hand. Locomotives snap into place at train stops. Nearby vehicles connect automatically to each other upon placing.
