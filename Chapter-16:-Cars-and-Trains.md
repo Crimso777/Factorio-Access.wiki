@@ -188,7 +188,7 @@ When a train runs out of fuel, it gradually stops and raises an alert. Depending
 
 # Manually driving trains
 
-You can ride any vehicle on a train as a passenger by pressing ENTER to board it while it is stopped. However, driving the train requires you to enter a locomotive at either end. Getting out similarly is done by pressing ENTER.
+You can ride any vehicle on a train as a passenger by pressing ENTER. However, driving the train requires you to enter a locomotive at either end. Getting out similarly is done by pressing ENTER.
 
 Locomotives can be driven manually such that you can move them forward on a rail by pressing "W" or backward by pressing "S". Be aware that it takes some time for a train to speed up or slow down and a train that is not stopped will continue to roll along while it gradually loses speed. When accelerating you can hear a locomotive rumbling and when breaking you can hear the brakes scraping.
 
