@@ -9,7 +9,7 @@ Enter or exit the vehicle using the ENTER key. Accelerate using the W key and br
 In addition, you can learn the vehicle's current heading, speed, and co-ordinates by pressing K, and you can get info about the vehicle using L.
  
 # Cars
-A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer and is very easy to crash because of all the obstacles across the world. It is driven with W A S D.
+A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer and is very easy to crash because of all the obstacles across the world. It is driven with W and S for forward and backward acceleration and braking. A and D are used to steer.
 
 The car has a machine gun on its roof that fires faster and farther compared to a handheld submachine gun. You can add ammo to the car the same way you add fuel. The car's trunk has 80 inventory slots of storage and inserters can interact with a car as with a chest. It can also be moved on top of transport belts.
  
@@ -82,6 +82,8 @@ Finally, when automating trains, you will need to refer to train stop names and 
 
 # Accessibility of Railways: Vanilla Factorio Versus Factorio Access
 
+Accessibility for trains is being developed in phases. The current phase, starting with Factorio Access Version 0.4.0, focuses on rail placement, train station and train building, and manual driving on single-line and single-train rail systems. Future phases involve subautomatic and fully automatic driving, automatic railway safety tools, and multi-train systems.
+
 ## Accessibility of rail placement
 
 Building a rail system start by placing down a single rail. Then, vanilla Factorio uses a rail planner tool that uses the computer mouse to draw valid rail segments. Factorio Access instead has newly developed tools:
@@ -150,11 +152,14 @@ A rail intersection forms when two independent rail segments cross over each oth
 
 In the future, you will be able to build rail forks and junctions as structures. Factorio Access will automatically add signals around them so that automatic trains can use them without crashing.
 
+## Recommended Practices
+* When building parallel rail segments, it is recommended to have at least 4 tiles of space between them in order to leave space for infrastructure such as rail signals, connecting rails, or crossing buildings. Any less than 2 tiles of space between parallel rail segments will cause issues with structure building.
+* In case of bugs, be sure to save regularly. There is a known bug related to extending rails after building a train stop on an end rail.
+
 ## Future content: Building multi-train systems
 
 When you have more than one train in a rail system, you introduce the possibility for crashing trains or trains becoming deadlocked at junctions. The easiest way to prevent such issues is to have only one train for each rail line in the system, while different lines having intersections is not a problem. However, sometimes you want two rail lines to share a rail segment because they both go the same way for a while, or maybe sometimes you even want two rail lines to share the same train stop. This would mean you need to construct rail forks with the structure builder. The automatically placed rail chain signals of Factorio Access will ensure that one train waits for another to leave the shared rail segments before it tries to enter. This allows train traffic to flow. The automatic design is not the most efficient, but it guarantees having no deadlocks.
 
-#
 
 # Building train stations
 
@@ -183,6 +188,8 @@ Now, you can walk along the rails to keep building the train by adding wagons. R
 # Fueling trains
 
 A locomotive uses burner fuels such as coal to operate. It can hold up to 3 stacks of fuel at once. The fuel can be inserted by holding a stack of burner fuel in hand and dropping it into a cursor selected locomotive by pressing CONTROL + LEFT BRACKET. Locomotives can also be fueled by inserters, which is very practical to do while a train is waiting at a train stop.
+
+You can check how much fuel a locomotive has by opening the train menu with it and finding the relevant menu line. Note that different locomotives cannot share the same fuel supplies, meaning that each locomotive must be separately refueled.
 
 When a train runs out of fuel, it gradually stops and raises an alert. Depending on community feedback, tools to assist with finding and refueling any depleted trains can be added later.
 
@@ -319,11 +326,15 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 - Rail structure building menu: Press SHIFT + LEFT BRACKET on any rail, but end rails have the most options. Structures include turns, train stops, etc.
 
-- Rail structure analyzer UP: Press LEFT BRACKET with empty hand on any rail to check which structure is UP along the selected rail. Note: Cannot read trains!
+- Rail analyzer UP: Press J with empty hand on any rail to check which rail structure is UP along the selected rail. Note: This cannot detect trains!
 
-- Rail structure analyzer DOWN: Press RIGHT BRACKET with empty hand on any rail to check which structure is DOWN along the selected rail. Note: Cannot read trains!
+- Rail analyzer DOWN: Press SHIFT + J with empty hand on any rail to check which rail structure is DOWN along the selected rail. Note: This cannot detect trains!
 
 - Station rail analyzer: Select a rail behind a train stop to hear corresponding the station space. Note: Every rail vehicle is 6 tiles long and there is one tile of extra space between each vehicle on a train.
+
+- Note 1: When building parallel rail segments, it is recommended to have at least 4 tiles of space between them in order to leave space for infrastructure such as rail signals, connecting rails, or crossing buildings.
+
+- Note 2: In case of bugs, be sure to save regularly. There is a known bug related to extending rails after building a train stop on an end rail.
 
 ## Train Building and Examining
 
@@ -343,6 +354,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 - Add fuel to a locomotive: With fuel items in hand, CONTROL + LEFT BRACKET on the locomotive
 
+
 ## Train Driving
 
 - Enter or exit train: ENTER
@@ -355,9 +367,9 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 - Get info for Train heading, speed, and position: K
 
-- Rail structure analyzer ahead of train: J. Note: Does not notice other trains!
+- Rail analyzer ahead of train: J. Note: Does not detect other trains!
 
-- Rail structure analyzer near or behind the train: SHIFT + J. Note: Does not notice other trains!
+- Rail analyzer near or behind the train: SHIFT + J. Note: Does not detect other trains!
 
 - When near a train stop, read precise distance: J
 
