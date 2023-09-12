@@ -235,7 +235,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * Now to add the train unloading machinery, walk over to the middle rail of station space 1, where the cargo wagon is meant to park.
 
-* Place inserters along the side of the rail. They need to face the rail in order to unload from a wagon there. The wagon has access to a total of 6 tiles distributed across the 3 or 4 rail units that define its station space in terms of parts such as the front, middle, and back. Some of the rails also include gap spaces that represent the single tile gaps between vehicles of a train. 
+* Place inserters along the side of the rail. They need to face the rail in order to unload from a wagon there. The wagon has access to a total of 6 tiles distributed across the 3 or 4 rail units that define its station space in terms of parts such as the front, middle, and back. Some of the rails also include gap spaces that represent the single tile gaps between vehicles of a train.
 
 * Behind each inserter place a chest. The cargo wagon will unload into these chests which can altogether hold more items than the wagon can, forming a buffer. From these chests you can move the arriving ore into the factory using inserters and belts.
 
@@ -246,7 +246,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 ## Step 2. Lay down the rails from the unloading station to the ore patch.
 
-* Make sure you craft plenty of rails. One rail is 2 tiles long and so an ore patch that is 1000 tiles away will need at least 500 rails placed. You might also want to craft some cliff explosives. Note that you will also need electric power at the ore patch, so you can maybe bring some big electric poles with you or solar panels.
+* Make sure you craft plenty of rails. One rail is 2 tiles long and so an ore patch that is 1000 tiles away will need at least 500 rails placed. Note that you will also need electric power at the ore patch, so you can maybe bring some big electric poles with you or solar panels.
 
 * Walk over to the rail at the end of the station. Use the scanner tool to locate the ore patch you want to reach. Depending on the direction of the ore patch, build a rail turn at this end rail, or simply extend it using the appender tool.
 
@@ -254,7 +254,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * If you need to backtrack, rails and signals can be mined with X to pick them up. If you need to remove a structure, it needs to be mined piece by piece.
 
-* An alternative to building around obstacles is to clear them. Trees and rocks can be mined or chopped away, cliffs can be removed with cliff explosives, and water can be covered with landfill although it costs huge amounts of stone. If you encounter enemy bases, non-peaceful enemies might attack rails and trains near their bases. 
+* An alternative to building around obstacles is to clear them. Trees and rocks can be mined or chopped away. If you encounter enemy bases, non-peaceful enemies might attack rails and trains near their bases. 
 
 * When you are 15 to 20 tiles away from the edge of the destination ore patch, you are close enough to build a station.
 
@@ -275,7 +275,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * If you have any solar panels, now is a good time to place them down in a nearby clear area.
 
-* If you have electric poles, you can follow the rail back to the base without walking directly on it and place electric poles along the way. Build lock for small electric poles spaces them apart automatically.
+* If you have electric poles, you can follow the rail back to the base without walking directly on it and place electric poles along the way. Build lock for small electric poles, spaces them apart automatically.
 
 
 ## Step 4. Build the train
