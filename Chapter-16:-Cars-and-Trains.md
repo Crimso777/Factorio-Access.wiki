@@ -6,7 +6,7 @@ In Factorio you can build and ride a variety of vehicles including cars and trai
 
 Most vehicles are driven in the same way. Place the crafted vehicle with LEFT BRACKET and insert fuel using the shortcut of taking the fuel into your hand and inserting it into the selected vehicle with CONTROL + LEFT BRACKET. 
 Enter or exit the vehicle using the ENTER key. Accelerate using the W key and brake or accelerate in reverse using the S key. Steer to the left and right using A and D.
-In addition, you can learn the vehicle's current heading, speed, and co-ordinates by pressing K, and you can get info about the vehicle using L.
+In addition, you can learn the vehicle's current heading, speed, and co-ordinates by pressing K, and you can get info about the vehicle using L, such as the fuel contents.
  
 # Cars
 A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer and is very easy to crash because of all the obstacles across the world. It is driven with W and S for forward and backward acceleration and braking. A and D are used to steer.
@@ -136,7 +136,8 @@ The first available option is placing straight single rails directly, like when 
 
 The second option is the rail appender tool, which is used most often. You can use it by pressing LEFT BRACKET with a rail in hand. The tool will look for a nearby end rail and place down the rail in hand to extend the rail by one unit. This tool is great for extending straight or diagonal rails and it is compatible with Build Lock mode, but it does not place down or extend curved rails.
 
-The third option is the railway structure building menu, which is for building rail turns, train stops, and rail forks. The menu is opened by pressing SHIFT + LEFT BRACKET on an end rail in front of you. Then you can go down the menu to select the structure of your choice. The tool then places all the objects in the correct orientation for you, with the originally selected rail as its anchor rail. Note that you cannot build a structure unless you have enough items for it in your inventory.
+The third option is the railway structure building menu, which is for building rail turns, train stops, and rail forks. The menu is opened by pressing SHIFT + LEFT BRACKET on an end rail in front of you. Then you can go down the menu to select the structure of your choice. The tool then places all the objects in the correct orientation for you, with the originally selected rail as its anchor rail. Note that you cannot build a structure unless you have enough items for it in your inventory. The tool also mines for you the trees and rocks in the build area.
+
 
 ## Connecting two independent rail segments
 
@@ -152,7 +153,7 @@ A rail intersection forms when two independent rail segments cross over each oth
 
 In the future, you will be able to build rail forks and junctions as structures. Factorio Access will automatically add signals around them so that automatic trains can use them without crashing.
 
-## Recommended Practices
+## Rail Building Recommended Practices
 * When building parallel rail segments, it is recommended to have at least 4 tiles of space between them in order to leave space for infrastructure such as rail signals, connecting rails, or crossing buildings. Any less than 2 tiles of space between parallel rail segments will cause issues with structure building.
 * In case of bugs, be sure to save regularly. There is a known bug related to extending rails after building a train stop on an end rail.
 
@@ -189,7 +190,7 @@ Now, you can walk along the rails to keep building the train by adding wagons. R
 
 A locomotive uses burner fuels such as coal to operate. It can hold up to 3 stacks of fuel at once. The fuel can be inserted by holding a stack of burner fuel in hand and dropping it into a cursor selected locomotive by pressing CONTROL + LEFT BRACKET. Locomotives can also be fueled by inserters, which is very practical to do while a train is waiting at a train stop.
 
-You can check how much fuel a locomotive has by opening the train menu with it and finding the relevant menu line. Note that different locomotives cannot share the same fuel supplies, meaning that each locomotive must be separately refueled.
+You can check how much fuel a locomotive has by checking its status via RIGHT BRACKET. Note that different locomotives cannot share the same fuel supplies, meaning that each locomotive must be separately refueled.
 
 When a train runs out of fuel, it gradually stops and raises an alert. Depending on community feedback, tools to assist with finding and refueling any depleted trains can be added later.
 
@@ -336,6 +337,10 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 - Note 2: In case of bugs, be sure to save regularly. There is a known bug related to extending rails after building a train stop on an end rail.
 
+- Shortcut for building right turn 45 degrees: CONTROL + RIGHT ARROW on an end rail.
+
+- Shortcut for building left turn 45 degrees: CONTROL + LEFT ARROW on an end rail.
+
 ## Train Building and Examining
 
 - Place rail vehicles: LEFT BRACKET on an empty rail with the vehicle in hand. Locomotives snap into place at train stops. Nearby vehicles connect automatically to each other upon placing.
@@ -373,7 +378,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 - When near a train stop, read precise distance: J
 
-- Open train menu: LEFT BRACKET. Note that the train menu gives some basic info, allows renaming the train, and reviewing its vehicle counts. More options will be added later.
+- Open train menu: LEFT BRACKET. The menu provides key information about the train, and allows renaming the train. In the future it will allow setting destinations and schedules.
 
 
 # [Next page: "Chapter 17: Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17%3A-Modules)
