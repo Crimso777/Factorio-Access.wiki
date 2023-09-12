@@ -355,7 +355,9 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 - Train vehicle quick info: L
 
-- Examine cargo wagon contents: RIGHT BRACKET. Note that they can for now be added or removed only via cursor shortcuts or inserters.
+- Examine locomotive fuel tank contents: RIGHT BRACKET. 
+
+- Examine cargo wagon contents: RIGHT BRACKET. Note that items can for now be added or removed only via cursor shortcuts or inserters.
 
 - Add fuel to a locomotive: With fuel items in hand, CONTROL + LEFT BRACKET on the locomotive
 
