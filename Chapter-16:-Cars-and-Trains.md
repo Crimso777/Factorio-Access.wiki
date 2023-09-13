@@ -166,7 +166,7 @@ When you have more than one train in a rail system, you introduce the possibilit
 
 To start building a train station, you need a train stop item and a vertical or horizontal end rail on the ground. You place down the train stop from the end rail structure building menu. The train stop is a one-way building, but the structure builder automatically rotates it correctly for you. The train stop can be renamed by opening its menu with LEFT BRACKET and this is recommended because otherwise a random name is used.
 
-Upon placement, the rails before a train stop are automatically identified as station rails. Moving the cursor on a station rail will read the station space for it. This refers to which part of which wagon would align with the rail in question when a train is aligned with the train stop. This information can be used to determine where to place machines such as inserters for loading cargo wagons.
+Upon placement, the rails before a train stop are automatically identified as station rails. Moving the cursor on a station rail will read the station space for it. This refers to which part of which wagon would align with the rail in question when a train is aligned with the train stop. This information can be used to determine where to place machines such as inserters for loading cargo wagons. Because of rails being two tiles wide, the information is given for two tiles at a time, which includes the one-tile gaps at both ends of the even numbered spaces.
 
 Inserters need to placed directly next to the station rails. An inserter facing the rail would be used to unload a wagon and an inserter with its back to the rail would be used for loading. The opposite is needed for pumps and fluid wagons: A pump facing the wagon fills it and a pump facing away from it drains it.
 
@@ -222,24 +222,25 @@ To prevent crashes, you can either have rails lines that never overlap with each
 # Tutorial: Building a Basic Railway
 The aim in this tutorial is to build a single rail line from a smelting area in the main base to a mine area near a distant ore patch. This design uses terminus style train stations and a single train with one locomotive on each end and one cargo wagon in the middle.
 
-## Step 1. Build the train unloading station
-* Find an empty space for the station. The space needs to be about 10 tiles wide and 20 tiles long. You will need about 12 rails, 1 train stop, 6 chests, 6 inserters, and some electric poles.
+## Step 1. Build the train unloading station at the smelting area
+* Find an empty space for the station. The space needs to be about 12 tiles wide and 25 tiles long. You will need at least 12 rails, 1 train stop, some chests, some inserters, and some electric poles. You should also craft 2 locomotives and 1 cargo wagon.
 
-* For a train that is 3 vehicles long, you will need about 12 straight rails. Place the first rail by holding rails in hand and pressing CONTROL + LEFT BRACKET. This marks the base side corner of the train station.
+* The shortest possible train has one locomotive at both ends and a cargo wagon in the middle. For this train that is 3 vehicles long, you will need about 12 straight rails. Place the first rail by holding rails in hand and pressing CONTROL + LEFT BRACKET. This marks the base side corner of the train station and is the starting point of the rail line. 
 
-* Walk over to the none-base side of the placed rail and use CONTROL + LEFT BRACKET to place the a second rail and repeat this for a third rail. This will allow the first rail’s end direction to be identified correctly.
+* Walk over to the none-base side of the placed rail and use CONTROL + LEFT BRACKET to place the a second rail and repeat this for a third rail. This will allow the first rail’s end direction to be identified correctly. Note that the rotation of the rails being placed needs to fit their arrangement. Vertical rails go between North and South while horizontal rails go between East and West.
 
-* With a train stop item ready in your inventory, approach the first rail, and open the rail builder from it by pressing SHIFT + LEFT BRACKET. Navigate down the menu to select the “Train stop” and get it built by pressing LEFT BRACKET. Now the rails will be identified as station rails. You can press LEFT BRACKET on the train stop to open its menu and rename it.
+* With a train stop item ready in your inventory, approach the first rail, and open the rail builder from it by pressing SHIFT + LEFT BRACKET. Navigate down the menu to select the “Train stop” and get it built by pressing LEFT BRACKET. Now the rails will be identified as station rails. The train stop will be assigned a random name. You can press LEFT BRACKET on the train stop to open its menu and rename it.
 
-* Walk to the other end of the rail and grab rails in hand. Use the appending tool to keep placing rails as you walk by pressing only LEFT BRACKET. Alternatively, you can enable build lock with rails in hand by pressing CONTROL + B. Your station rail will be long enough when the last placed rail is identified as the front part of station space 3, meaning that station spaces 0, 1, and 2, have been added for the three vehicles of the train. 
+* Walk to the other end of the rail and grab rails in hand. Use the appending tool to keep placing rails as you walk by pressing only LEFT BRACKET. Alternatively, you can enable build lock with rails in hand by pressing CONTROL + B. Your station rail will be long enough for this example when the last placed rail is identified as the middle part of station space 3, meaning that station spaces 0, 1, and 2, have been added for the three vehicles of the train. 
 
-* Now to add the train unloading machinery, walk over to the middle rail of station space 1, where the cargo wagon is meant to park.
+* Now to add the train unloading machinery, walk over to the front part rail of station space 1, where the cargo wagon is meant to park.
 
-* Place inserters along the side of the rail. They need to face the rail in order to unload from a wagon there. The wagon has access to a total of 6 tiles distributed across the 3 or 4 rail units that define its station space in terms of parts such as the front, middle, and back. Some of the rails also include gap spaces that represent the single tile gaps between vehicles of a train.
+* Place inserters along the side of the rail. They need to face the rail in order to unload from a wagon there. One inserter can be enough for unloading a cargo wagon, but since the wagon is 6 tiles wide, you can fit up to 12 inserters around it if you use every available space on both sides. For this example, it is enough to have 4 inserters along the middle parts of the wagon.
 
-* Behind each inserter place a chest. The cargo wagon will unload into these chests which can altogether hold more items than the wagon can, forming a buffer. From these chests you can move the arriving ore into the factory using inserters and belts.
+* Place electric poles on the sides of the inserters. For our example of 4 inserters, a pair of small electric poles are enough. For 6 inserters per cargo wagon, you need a medium electric pole placed down to align with every station space gap.
 
-* Place electric poles around the inserters. Typically, you can fit 6 inserters in between a pair of medium electric poles that are aligned with the rail space gaps. Alternatively, you can remove one of the middle inserters and replace it with a small electric pole.
+* Behind each inserter place a chest. The cargo wagon will unload into these chests which can altogether hold more items than the wagon can, forming an item buffer. If you place inserters behind the chests and have them all output onto the same transport belt, you now have your ore belt ready to go.
+
 
 * The station is now ready.
 
@@ -252,7 +253,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * Keep extending the rail towards the ore patch. Enabling the build lock with CONTROL + B is extra useful here. It may also be useful to scan for nearby obstacles such as lakes so that you can build around them.
 
-* If you need to backtrack, rails and signals can be mined with X to pick them up. If you need to remove a structure, it needs to be mined piece by piece.
+* If you need to backtrack, rails can be mined with X to pick them up. If you need to remove a structure, it needs to be mined piece by piece.
 
 * An alternative to building around obstacles is to clear them. Trees and rocks can be mined or chopped away. If you encounter enemy bases, non-peaceful enemies might attack rails and trains near their bases. 
 
@@ -263,25 +264,21 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * The loading station requires the same materials as the unloading station and it has the same design except that the inserters face away from the rails instead of towards them. An additional thing you need at the ore patch is a power supply.
 
-* Make sure that the final part of the rail is either vertical or horizontal so that a train stop can be placed.
+* Make sure that the final part of the rail is either vertical or horizontal so that a train stop can be placed and make sure it is at least 12 rails long so that you can build the loading station.
 
-* Extend the last part of the rail by 10 to 12 straight rail units using the rail appender.
+* On the end rail, open the rail builder menu with SHIFT + LEFT BRACKET and then build the train stop for the ore patch. Open the train stop's menu with LEFT BRACKET in order to rename the stop.
 
-* On the end rail, open the rail builder menu with SHIFT + LEFT BRACKET and then build the ore patch train stop. Open the train stop's menu with LEFT BRACKET and use it to rename the stop.
+* Find the station rail marking the middle of station space one, and place the inserters, this time facing away from the rail, along this space.
 
-* Find the station rail marking the middle of station space one, and place the inserters that face away from the rail, along this space.
-
-* Place a chest in front of each inserter and electric poles as before, although they might not connect to any power sources.
+* Place a chest in front of each inserter and electric poles to the sides as before, although they will not connect to any power sources.
 
 * If you have any solar panels, now is a good time to place them down in a nearby clear area.
 
-* If you have electric poles, you can follow the rail back to the base without walking directly on it and place electric poles along the way. Build lock for small electric poles, spaces them apart automatically.
+* If you have several electric poles, you can follow the rail back to the base without walking directly on it and place electric poles along the way. Build lock for small electric poles, spaces them apart automatically.
 
 
 ## Step 4. Build the train
-* Craft 2 locomotives and 1 cargo wagon.
-
-* With the locomotive in hand, approach the train stop Find and face the station locomotive space middle part. Press LEFT BRACKET without standing on the rail to place the locomotive.
+* Take a locomotive in hand, and approach the train stop. Find and face the station locomotive space middle part. Press LEFT BRACKET without standing on the rail to place the locomotive.
 
 * Check that the locomotive and the train stop are facing the same direction. If not, rotate the locomotive by selecting it with the cursor and pressing SHIFT + R.
 
@@ -291,7 +288,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * The train should now be built. You can verify its vehicle counts or rename it from the train menu. Open the train's menu by pressing LEFT BRACKET on a locomotive and following the instructions. Notably, this menu is navigated using ARROW KEYS because W and S are used to drive. 
 
-* If the train does not have the correct locomotive and wagon count, you can connect the vehicles together by walking along the train and pressing G.
+* If the train does not have the correct locomotive and wagon count, you can connect the vehicles together by walking along the train and pressing G, or you can mine them with X.
 
 * Add coal to the locomotives by grabbing a stack of coal from your inventory and dropping it into the cursor selected locomotives with CONTROL + LEFT CLICK. Each locomotive can hold up to 3 stacks of fuel.
 
