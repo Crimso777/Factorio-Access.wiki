@@ -223,7 +223,7 @@ To prevent crashes, you can either have rails lines that never overlap with each
 The aim in this tutorial is to build a single rail line from a smelting area in the main base to a mine area near a distant ore patch. This design uses terminus style train stations and a single train with one locomotive on each end and one cargo wagon in the middle.
 
 ## Step 1. Build the train unloading station at the smelting area
-* Find an empty space for the station. The space needs to be about 12 tiles wide and 25 tiles long. You will need at least 12 rails, 1 train stop, some chests, some inserters, and some electric poles. You should also craft 2 locomotives and 1 cargo wagon.
+* Find an empty space for the station. The space needs to be about 12 tiles wide and 25 tiles long. You will need at least 12 rails, 1 train stop, some chests, some inserters, and some electric poles. You should also craft 2 locomotives and 1 cargo wagon and a few stacks of coal.
 
 * The shortest possible train has one locomotive at both ends and a cargo wagon in the middle. For this train that is 3 vehicles long, you will need about 12 straight rails. Place the first rail by holding rails in hand and pressing CONTROL + LEFT BRACKET. This marks the base side corner of the train station and is the starting point of the rail line. 
 
@@ -303,7 +303,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * Accelerate forward for a few more seconds. Press K to check your heading and speed. Keep the speed below 100 kilometers per hour unless the train stop is several hundred tiles away. When the train stop is less than 100 meters away, press S to slow down.
 
-* When the train stop is within 25 meters, the J key will announce the distance left more precisely. Use the W and S keys to move the train until the J key announces that you are aligned with the train stop.
+* When the train stop is within 25 meters, the J key will report the distance left more precisely. Use the W and S keys to move the train until the J key announces that you are aligned with the train stop.
 
 * Note that if the train is moving fast when it reaches an end rail it will stop suddenly but without damaging anything. This is an alternative way to park the train at a terminus station, and then you can pull it back by a few meters to align it.
 
@@ -311,7 +311,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * You can verify the contents of the cargo wagon by checking it with the cursor or pressing RIGHT BRACKET on it.
 
-* You can similarly drive back to the other station by entering the other locomotive.
+* You can similarly drive back to the other station by entering the other locomotive. Driving the first locomotive backwards is also possible, but only for manual control.
 
 
 # Controls for Rails and Trains: Quick Reference
