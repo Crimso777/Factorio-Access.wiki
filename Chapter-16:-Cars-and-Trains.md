@@ -101,6 +101,12 @@ Train driving in Factorio Access has the same keyboard controls as vanilla Facto
 
 As for avoiding other trains as you drive, Vanilla Factorio relies of visual observation of your surroundings, while Factorio Access will offer new railway safety features in the future. Meanwhile, the safest train system is a system where the rail lines have only one train each and do not overlap at all. If trains never occupy the same spot, they can never collide. A planned tool is a tool that forces the train you drive to stop at closed rail signals (while vanilla Factorio allows drivers to ignore rail signals).
 
+## Accessibility of rail signals
+
+Vanilla Factorio allows placing rail signals or rail chain signals using the mouse and visual cues. You can place the signals anywhere in order to define one way rails or design complex junctions but you have to visually analyze the rail systems carefully in order to avoid deadlocks or crashes. Factorio Access provides a simplified and restricted form of signal placement that makes deadlocks much less likely but does not allow one-way rails.
+
+Factorio Access will instead have an automatic signaling tool, which automatically places rail chain signals all around every intersection and fork. This tool does not allow having one-way rails or efficient rail block usage, but in exchange it allows one to have multi-train systems with no deadlocks or crashes.
+
 ## Future content: Accessibility of subautomatic trains
 
 This feature is still being developed. Subautomatic travel is when a player points to a spot for a train to go and it goes there by itself and stops. Factorio Access will support subautomatic travel for a train you have boarded and to a train stop that you select.
@@ -110,12 +116,6 @@ This feature is still being developed. Subautomatic travel is when a player poin
 This feature is still being developed. Vanilla Factorio offers visual menus for designing the schedule for an automatic train. The schedule dictates which stops to go to and what to wait for before leaving each stop.
 
 Factorio access does not yet support automatic trains but the plan is to design a train scheduling menu.
-
-## Future content: Accessibility of rail signals
-
-This feature is still being developed. Vanilla Factorio allows placing rail signals or rail chain signals using the mouse and visual cues. You can place the signals anywhere in order to define one way rails or design complex junctions but you have to visually analyze the rail systems carefully in order to avoid deadlocks or crashes.
-
-Factorio Access will instead have an automatic signaling tool, which automatically places rail chain signals all around every intersection and fork. This tool does not allow having one-way rails or efficient rail block usage, but in exchange it allows one to have multi-train systems with no deadlocks or crashes.
 
 ## Future content: Accessibility of railway crossing safety
 
@@ -147,14 +147,15 @@ For both rails to find the same co-ordinate axes, you may need to delete and rel
 
 ## Building Intersections
 
-A rail intersection forms when two independent rail segments cross over each other. This can happen while using the rail appending tool and so it does not require placing a structure. You can have many intersections in the same area but be aware that only one train can safely pass through an intersection at a time. In the future, Factorio Access will automatically add signals around intersections so that automatic trains can use them without crashing.
+A rail intersection forms when two independent rail segments cross over each other. This can happen while using the rail appending tool and so it does not require placing a structure. You can have many intersections in the same area but be aware that only one train can safely pass through an intersection at a time. You need to add signals around intersections so that automatic trains can use them without crashing.
 
 ## Future content: Building forks and junctions
 
-In the future, you will be able to build rail forks and junctions as structures. Factorio Access will automatically add signals around them so that automatic trains can use them without crashing.
+In the future, you will be able to build rail forks and junctions as structures. You need to add signals around junctions so that automatic trains can use them without crashing.
 
 ## Rail Building Recommended Practices
-* When building parallel rail segments, it is recommended to have at least 4 tiles of space between them in order to leave space for infrastructure such as rail signals, connecting rails, or crossing buildings. Any less than 2 tiles of space between parallel rail segments will cause issues with structure building.
+* Signals need to be placed before and after every fork and intersection.
+* When building parallel rail segments, it is recommended to have at least 4 tiles of space between them in order to leave space for infrastructure such as rail signals, connecting rails, or crossing buildings. This is automatically enforced for the rail appending tool.
 * In case of bugs, be sure to save regularly. There is a known bug related to extending rails after building a train stop on an end rail.
 
 ## Future content: Building multi-train systems
