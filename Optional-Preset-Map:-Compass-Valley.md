@@ -5,7 +5,7 @@ To start a new game in Compass Valley, you can select it from among the preset m
 
 Compass Valley is a good area to crashland because it has resources scattered in a fairly practical way. The rare and most valuable feature of the map seed is the small oil deposit that is within 150 tiles of the spaceship, while typically oil is located several hundred tiles away and in much larger amounts. The name of the valley comes from its circular shape and its layout providing something useful in roughly every direction of the compass. 
 
-The crash site is at co-ordinates zero, zero, which is just east of the 50-tile-wide lake that is at the heart of the valley. Around this lake there is plenty of open space in every direction except for the north. Beyond the open spaces there are forest areas, and around them is a loose ring made of cliffs that mark the edges of the valley. Most of the useful resources are located in the eastern half of the valley.
+The crash site is at co-ordinates zero, zero, which is just east of the 50-tile-wide lake that is at the heart of the valley. Around this lake there is plenty of open space in every direction except for the north. Beyond the open spaces there are forest areas, and around them is a loose ring made of cliffs that mark the edges of the valley. Most of the useful resources are located in the eastern half of the valley and most of the south and west areas are clear enough for building.
 
 # Locations
 If we take zero zero as our reference point, to the north we have the spaceship wreck and a forest beyond it.
