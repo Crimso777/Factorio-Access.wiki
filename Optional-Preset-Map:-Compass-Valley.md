@@ -68,9 +68,9 @@ If you prefer to use the same map seed but define your own set of game settings,
 * From the South edge of the lake until the thick part of the South Forest, there are 75 tiles.
 * From the North edge of the lake until the thick part of the North Forest, there are 20 tiles. 
 * The oil well is also about 20 tiles North from the North edge of the lake, and it is 25 tiles West from the West edge.
-* West Clearing: After the oil pool, there is a large clearing in the West of the valley about 100 tiles wide and several hundred tiles high before meeting any large obstacles both in the North and the South. It overlaps with the South Clearing.
+* West Clearing: After the oil pool, there is a large clearing in the West of the valley about 100 tiles wide and over one hundred tiles high before meeting any large obstacles both in the North and the South directions. It overlaps with the South Clearing.
 * South Clearing: The South part of the valley is a clearing that is about 75 tiles high and 240 tiles wide, marked at the edges by the lake to the North, the ore patches to the East, and the Southern Forest, and the Western Forest boundaries. It overlaps with the West Clearing.
-* Northeast Clearing: This large clearing begins at the Northeast corner of the main spaceship wreckage. It is about 100 tiles wide until reaching a forest in the East and similarly 120 tiles high up to the North.
+* Northeast Clearing: This large clearing begins at the Northeast corner of the main spaceship wreckage. It is about 100 tiles wide until reaching a forest in the East and similarly 120 tiles high up to the North. It extends out of the boundaries of the valley that are normally marked by the four edge forests.
 
 
 
