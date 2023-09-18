@@ -4,26 +4,24 @@
 
 # Future chapters
 
-Chapter 19: Circuit networks
+* Landscaping and path building
 
-Chapter 20: Pollution and enemies
+* Rocket Construction
 
-Chapter 21: Combat basics, weapons, and capsules
+* Flying Robots
 
-Chapter 22: Armor and equipment
+* Pollution and enemies
 
-Chapter 23: Base defense 
+* Armor and personal equipment
 
-Chapter 24: Combat with vehicles
+* Combat
 
-Chapter 25: Construction robots
+* Base defense 
 
-Chapter 26: Logistic robots 
+* Circuit networks
 
-Chapter 27: Nuclear energy
+* Combinators
 
-Chapter 28: Beacons
+* Nuclear energy
 
-Chapter 29: Rocket construction
-
-Chapter 30: Late Game Features
+* Late Game Features
