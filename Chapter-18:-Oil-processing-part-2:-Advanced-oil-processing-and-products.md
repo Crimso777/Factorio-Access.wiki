@@ -13,9 +13,15 @@ Advanced oil processing produces three different fluids at the same time. If you
 
 The easy way to remove excess an excess oil fluid is make solid fuel out of it. Another option is to convert it into another type using cracking. 
 
-# Cracking
-Cracking is an industrial process where heat and water is used to break heavier crude oil molecules into lighter ones. In Factorio, you can use cracking to convert heavy oil into light oil and also light oil into petroleum gas. This gives you an alternative way to make use of excess heavy oil or light oil. However, because of all the different fluid pipes involved, an oil processing area with cracking can end up with a big confusion of pipes.
 
+# Cracking
+Cracking is an industrial process where heat and water is used to break heavier crude oil molecules into lighter ones. In Factorio, you can use cracking to convert heavy oil into light oil and also light oil into petroleum gas. This is a way to make use of excess heavy oil or light oil. However, since it requires water, you need additional pipes around the chemical plants.
+
+
+# Solid fuel production for "voiding"
+When you have excess amounts of heavy oil, light oil, or petroleum gas; you can get it out of your fluid system by making solid fuel out of it. This is a fairly simple solution because the solid fuel recipes do not require any additional ingredients, and filling up chests with solid fuel is more space-efficient than filling up fluid tanks. In addition, solid fuel is an ingredient for rocket fuel, which you need plenty of for building a rocket.
+
+The main downside to this approach is that it is an inefficient use of your oil resources. You need to ensure that chemical plants for producing solid fuel are the farthest from your oil refineries and cracking plants so that any other building that needs the oils can consume them first. Otherwise you may end up with growing piles of solid fuel but a shortage of other oil products.
 
 # The easy design for of advanced oil processing
 If you are worried or troubled with all the pipes involved, an easy way to do advanced oil processing is to aim for producing only three products: lubricant, rocket fuel, and petroleum gas. None of these recipes need water and so you do not need to weave pipes. In fact, you can make design where all 3 output pipes from your oil refinery are kept straight. 
