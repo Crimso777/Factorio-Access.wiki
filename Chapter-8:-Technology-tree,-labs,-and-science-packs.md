@@ -66,7 +66,7 @@ Next on the main path is Electronics. While this technology unlocks no recipes o
 
 Similarly important is Steel Processing. Steel is not really needed until halfway through the logistics science phase, but you need to unlock it anyway and it may be nice to dedicate one furnace or two to it early on. Meanwhile, researching steel lets you research the Steel Axe technology, which upgrades your hand-mining speed significantly without having to craft the axe itself.
 
-An optional technology is Pptics, which unlocks lamps, but more importantly is needed to research solar power later on, which is also optional but quite useful.
+An optional technology is Optics, which unlocks lamps, but more importantly is needed to research solar power later on, which is also optional but quite useful.
 
 The remaining technologies are about combat. Turrets and Stone Walls are defensive structures, and the technology named “Military” allows unlocking new weapons and weapon upgrades. These technologies are optional, and mostly useless if you are playing without any enemies. They may be worthwhile in peaceful mode, however, in case you intend to expand into enemy territories.
 
