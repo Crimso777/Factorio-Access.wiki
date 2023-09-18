@@ -45,5 +45,5 @@ In addition, we have added info about an optional preset map named Compass Valle
 
 # [Start main pages: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
 # [See also 1: Optional preset map: Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map:-Compass-Valley)
-# [See also 2: Early Game Achievements](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Achievements)
+# [See also 2: Early Game Milestones](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
 # [See also 3: Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
