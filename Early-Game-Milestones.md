@@ -1,6 +1,6 @@
-# Early Game Achievements
+# Early Game Milestones
 
-Since there is a lot you can do at the start of the game, one can often wonder what they should do. As some high-level guidance and an overview of what the game has in stock, we offer this unofficial list of 15 early game achievements.
+Since there is a lot you can do at the start of the game, one can often wonder what they should do. As some high-level guidance and an overview of what the game has in stock, we offer this unofficial list of 15 early game milestones.
 
 1. No more hand mining: Have at least one mining drill for producing iron ore, copper ore, stone, and coal.
 Reference chapters: 2 and 3.
