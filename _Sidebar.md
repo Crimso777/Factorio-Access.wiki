@@ -4,7 +4,7 @@
 
 [[Optional preset map: Compass Valley]]
 
-[[Early Game Achievements]]
+[[Early Game Milestones]]
 
 [[Factorio Access Unique Features]]
 
