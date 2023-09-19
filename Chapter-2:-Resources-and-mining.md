@@ -9,6 +9,9 @@ There are desert regions and grassy forest regions as well as dirt areas in betw
 
 You are able to significantly modify the landscape across the planet by mining the ores, cutting the trees, and removing or covering the other features when you have the tools and resources to do so. Be aware that the creatures may not particularly appreciate this.
 
+# Terrain tiles
+Individual terrain tiles might be areas of grass, areas of sand/desert, or areas of dirt. Grass and sand are almost never adjacent to each other, and they instead have gradients of various dirt types in between. The most sandy dirt is Dirt 1 and the most grassy dirt is Dirt 7 and values in between are in between. Meanwhile, the most sparse grass is Grass 4 and the most lush grass is Grass 1. This knowledge can help with navigation. For example, if you know you have mostly sand to the east and mostly grass to the west, the current dirt or grass number under you can give you a sense of where you are in between the two regions. You can also pave over the terrain with tiles of stone bricks or various kinds of concrete.
+
 # Resources on Nauvis
 Resources that you can collect include wood from trees, water from lakes, stone and coal and various metal ores from appropriate ore patches, and oil from pools. Also, sunlight can be used to generate power.
 
@@ -62,7 +65,5 @@ Apart from natural resources, the surface of the planet also contains cliffs, sm
 # Cliffs
 Cliffs can be found around the world, sometime making long ridges. Cliffs have no use apart from being natural barriers that cannot be mined or fallen from. This can be helpful when building defenses but they can get in the way of construction. Cliffs in an area can be removed using cliff explosives, which are unlocked sometime after oil processing.
 
-# Terrain tiles
-The terrain in Factorio has areas of grass, areas of sand/desert, and areas of dirt. Grass and sand are almost never adjacent to each other, and they instead have gradients of various dirt types in between. The most sandy dirt is Dirt 1 and the most grassy dirt is Dirt 7 and values in between are in between. Meanwhile, the most sparse grass is Grass 4 and the most lush grass is Grass 1. This knowledge can help with navigation. For example, if you know you have mostly sand to the east and mostly grass to the west, the current dirt or grass number under you can give you a sense of where you are.
 
 # [Next page: "Chapter 3: Burner devices and some starting items"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Burner-devices-and-some-starting-items)
