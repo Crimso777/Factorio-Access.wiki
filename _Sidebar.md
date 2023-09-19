@@ -44,4 +44,6 @@
 
 [[Chapter 18: Oil processing part 2: Advanced oil processing and products]]
 
+[[Chapter 19: Landscaping and Paving Tiles]]
+
 [[Chapter X: Future topics]]
