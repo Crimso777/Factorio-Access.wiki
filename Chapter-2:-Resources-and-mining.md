@@ -2,8 +2,15 @@
 
 
 
-# Resources
-You can find several resources around you on Nauvis. First of all, you can salvage parts of your shipwreck. Then you have trees and rocks that you can chop or mine, and lakes with fish in them. Finally, there are patches of various ores.
+# Geography of Nauvis
+Nauvis is a planet vaguely similar to Earth, but with more land than sea. Days on Nauvis are 7 minutes long, with about 4 minutes of strong sunshine at mid day and around 1 minute of complete darkness at mid night. There are sparse clouds in the sky but it never rains heavily. There are large lakes across the land and some elevation changes involving cliffs, but no mountains or rivers. The land is covered in cliffs, rocks, trees, open areas of all sizes, and some areas with exposed ores or oil pools.
+
+There are desert regions and grassy forest regions as well as dirt areas in between them. The plant life includes grass and various kinds of shrubs and trees. Animals include fish swimming in the lakes, and also enemy creatures, which resemble giant insects and worms. The creatures build groups of circular hives across the land. They busy around their hives and sometimes they remove trees to build more hives, but they usually keep to themselves unless you disturb them. If the planet happens to be peaceful, the creatures will not harm you at all unless you attack them first.
+
+You are able to significantly modify the landscape across the planet by mining the ores, cutting the trees, and removing or covering the other features when you have the tools and resources to do so. Be aware that the creatures may not particularly appreciate this.
+
+# Resources on Nauvis
+Resources that you can collect include wood from trees, water from lakes, stone and coal and various metal ores from appropriate ore patches, and oil from pools. Also, sunlight can be used to generate power.
 
 # Ores
 Ores can be found in large patches on the ground. Ore can be mined by hand or using a mining drill, and sometimes these patches are covered by trees. Ore patches can be directly next to one other, but their ore tiles will never mix. Some ores can be smelted in furnaces.
