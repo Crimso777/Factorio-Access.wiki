@@ -1,4 +1,4 @@
-# [Previous Page: Oil Processing Part 2](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-18%3A-Oil-processing-part-2%3A-Advanced-oil-processing-and-products)
+# [Previous Page: Chapter 18: Oil Processing Part 2](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-18%3A-Oil-processing-part-2%3A-Advanced-oil-processing-and-products)
 
 # Landscaping
 Landscaping involves removing geographic obstacles so that you can create flat spaces for building. 
@@ -26,4 +26,4 @@ Landfill can be used to fill up water tiles just as concrete can pave over land,
 When you have researched cliff explosives, you can craft them as items. If you take some cliff explosives in hand and walk up to a cliff, you can remove the cliff by using the explosives with LEFT BRACKET. The explosives do not damage anything other than the cliff. After the cliff is destroyed, the terrain automatically levels out such that it is essentially flat.
 
 # [See also: "Resources and mining"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2%3A-Resources-and-mining)
-# Next page: 
+# Next page: None yet.
