@@ -4,11 +4,9 @@
 
 # Future chapters
 
-* Landscaping and path building
-
-* Rocket Construction
-
 * Flying Robots
+
+* Nuclear power
 
 * Pollution and enemies
 
@@ -21,7 +19,3 @@
 * Circuit networks
 
 * Combinators
-
-* Nuclear energy
-
-* Late Game Features
