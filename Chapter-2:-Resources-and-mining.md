@@ -65,5 +65,5 @@ Apart from natural resources, the surface of the planet also contains cliffs, sm
 # Cliffs
 Cliffs can be found around the world, sometime making long ridges. Cliffs have no use apart from being natural barriers that cannot be mined or fallen from. This can be helpful when building defenses but they can get in the way of construction. Cliffs in an area can be removed using cliff explosives, which are unlocked sometime after oil processing.
 
-# [See also: "Landscaping and Paving Tiles"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19%3A-Landscaping-and-Paving-Tiles)
+# [See also: Chapter 19: "Landscaping and Paving Tiles"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19%3A-Landscaping-and-Paving-Tiles)
 # [Next page: "Chapter 3: Burner devices and some starting items"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Burner-devices-and-some-starting-items)
