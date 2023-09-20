@@ -50,7 +50,7 @@ Later, to build train stations, begin by placing down and naming your train stop
 
 Afterward, you can place down your locomotives and wagons and review their rotations and connections. Add some fuel to the locomotives and you are ready to drive around manually.
 
-Finally, when automating trains, you will need to refer to train stop names and build a train schedule.
+When preparing to automate trains, you will need to unlock and place rail signals around any intersections or forks in your train system. Later, to fully automate trains, you will need to refer to train stop names and build a train schedule.
 
 # Trains Definitions List: What is included in a railway system?
 
@@ -103,15 +103,13 @@ As for avoiding other trains as you drive, Vanilla Factorio relies of visual obs
 
 ## Accessibility of rail signals
 
-Vanilla Factorio allows placing rail signals or rail chain signals using the mouse and visual cues. You can place the signals anywhere in order to define one way rails or design complex junctions but you have to visually analyze the rail systems carefully in order to avoid deadlocks or crashes. Factorio Access provides a simplified and restricted form of signal placement that makes deadlocks much less likely but does not allow one-way rails.
+Vanilla Factorio allows placing rail signals or rail chain signals freely and individually, using the mouse and visual cues. It allows you to define one way rails or design complex junctions but you have to visually analyze the rail systems carefully in order to avoid deadlocks or crashes. Factorio Access provides a simplified and restricted form of signal placement where you can place pairs of chain signals on any straight mid rail. This restriction makes deadlocks much less likely but it does not allow having one-way rails. However, there are plans to later allow building one-way bypass areas.
 
-Factorio Access will instead have an automatic signaling tool, which automatically places rail chain signals all around every intersection and fork. This tool does not allow having one-way rails or efficient rail block usage, but in exchange it allows one to have multi-train systems with no deadlocks or crashes.
+## Accessibility of subautomatic trains
 
-## Future content: Accessibility of subautomatic trains
+Factorio Access supports subautomatic travel, where a train that you are riding can travel by itself between the two ends of a two-station rail line.
 
-This feature is still being developed. Subautomatic travel is when a player points to a spot for a train to go and it goes there by itself and stops. Factorio Access will support subautomatic travel for a train you have boarded and to a train stop that you select.
-
-## Future content: Accessibility of automatic trains
+## Future content: Accessibility of fully automatic trains
 
 This feature is still being developed. Vanilla Factorio offers visual menus for designing the schedule for an automatic train. The schedule dictates which stops to go to and what to wait for before leaving each stop.
 
@@ -219,9 +217,22 @@ In vanilla Factorio trains can be automated using train stops and train schedule
 
 To prevent crashes, you can either have rails lines that never overlap with each other, or you can unlock and build train signals. Rail signals divide rail systems into blocks. A block can contain a simple rail segment or a bunch of overlapping segments that form intersections or junctions. If there is a train within a rail block, the signals around that block will notice and stop automatic trains from entering the block. Using these principles, you can make automatic trains share the train blocks in an orderly way. However, incorrect signal design can lead to deadlocks where trains end up waiting for each other at a junction without any available solutions.
 
+# Rail signal logic
+Rail signals (and rail chain signals) work by splitting rail systems into signal blocks. Every time you place a rail signal or a pair of them, all the rails in front become one signal block and all the rails behind become the other block. The other ends of the newly divided blocks are defined by either end rails or by other rail signals.
+
+Every signal block can be filled by only one train at a time, while a long train can fill multiple blocks at once if it is touching them all. The key behavior is that when the block in front of a rail signal is full, the rail signal will automatically become closed. Every automatic train checks the rail signals at the edge of a block before trying to enter it. This allows for trains to wait for blocks to be empty before trying to go in, and that in turn means that trains can share rail blocks by going one at a time without crashing into each other.
+
+Rail chain signals work just like rail signals as described above, but they have the additional feature of checking the signals ahead of them in addition to their own blocks. These kinds of checks make sure that trains do not enter an area with multiple blocks unless it is sure that it will be able to get out. This massively helps with preventing deadlocks, which occur when trains get stuck waiting for each other in a loop that cannot solve itself.
+
+# The rule of thumb for Factorio Access rail signals
+A train system will have no deadlocks or crashes if you add pairs of rail chain signals to every entrance and exit of every rail intersection and every rail fork. It sounds like a lot but in practice it simply means that whenever you build an intersection or fork, just make sure to add signals to every rail going in or out and you are set. This works because the extra checks of rail signals ensure that trains do not leave their station areas unless they have a clear path through the whole rail system.
+
+# Future content: When your rail system has too much traffic
+If your trains are often late because they are constantly waiting for the system to be empty, you can introduce some bypass areas along the most shared rail segments of the system.
+
 
 # Tutorial: Building a Basic Railway
-The aim in this tutorial is to build a single rail line from a smelting area in the main base to a mine area near a distant ore patch. This design uses terminus style train stations and a single train with one locomotive on each end and one cargo wagon in the middle.
+The aim in this tutorial is to build a single rail line from a smelting area in the main base to a mine area near a distant ore patch. This design uses terminus style train stations and a single train with one locomotive on each end and one cargo wagon in the middle. Since the rail line has no forks or intersections, there is no need to build rail signals.
 
 ## Step 1. Build the train unloading station at the smelting area
 * Find an empty space for the station. The space needs to be about 12 tiles wide and 25 tiles long. You will need at least 12 rails, 1 train stop, some chests, some inserters, and some electric poles. You should also craft 2 locomotives and 1 cargo wagon and a few stacks of coal.
