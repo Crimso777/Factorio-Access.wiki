@@ -46,4 +46,6 @@
 
 [[Chapter 19: Landscaping and Paving Tiles]]
 
+[[Chapter 20: Electricity Part 3: Nuclear Power]]
+
 [[Chapter X: Future topics]]
