@@ -4,7 +4,7 @@ Nuclear power is a relatively complex but highly effective way to generate elect
 
 All these processing steps are worth the effort because a single nuclear reactor produces enough heat to produce 40 megawatts of electricity by itself, while putting multiple reactors side by side multiplies their effectiveness. For example, four reactors arranged in a 2 by 2 square produce a total of 480 megawatts of heat instead of the 160 megawatts they would have produced individually. 
 
-Nuclear material in vanilla Factorio does not damage players. 
+Nuclear material in vanilla Factorio does not damage players. Nuclear power is doable in Factorio Access but more work needs to be done to bring access to information such as temperatures.
 
 
 # Mining and processing uranium
