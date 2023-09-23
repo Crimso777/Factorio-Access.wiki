@@ -158,7 +158,7 @@ In the future, you will be able to build rail forks and junctions as structures.
 
 ## Future content: Building multi-train systems
 
-When you have more than one train in a rail system, you introduce the possibility for crashing trains or trains becoming deadlocked at junctions. The easiest way to prevent such issues is to have only one train for each rail line in the system, while different lines having intersections is not a problem. However, sometimes you want two rail lines to share a rail segment because they both go the same way for a while, or maybe sometimes you even want two rail lines to share the same train stop. This would mean you need to construct rail forks with the structure builder. The automatically placed rail chain signals of Factorio Access will ensure that one train waits for another to leave the shared rail segments before it tries to enter. This allows train traffic to flow. The automatic design is not the most efficient, but it guarantees having no deadlocks.
+When you have more than one train in a rail system, you introduce the possibility for crashing trains or trains becoming deadlocked at junctions. The easiest way to prevent such issues is to have only one train for each rail line in the system, while different lines having intersections is not a problem. However, sometimes you want two rail lines to share a rail segment because they both go the same way for a while, or maybe sometimes you even want two rail lines to share the same train stop. This would mean you need to construct rail forks with the structure builder. Rail chain signals that follow the guidelines of Factorio Access will ensure that one train waits for another to leave the shared rail segments before it tries to enter. This allows train traffic to flow.
 
 
 # Building train stations
@@ -171,9 +171,9 @@ Inserters need to placed directly next to the station rails. An inserter facing 
 
 Typically, the station space right next to the train stop is where a locomotive would be. It is recommended to place an inserter here that takes coal from a chest and fills the locomotive automatically.
 
-When considering how trains enter and exit a train station, Factorio Access currently has support only for the terminus design where a train stop is at an end rail and the train leaves by reversing out from the direction it had it entered. While you can manually drive a train backward, subautomatic and automatic trains in the terminus design need to have a locomotive at both ends in order to work. This design is necessary for the automatic signalling system to work correctly, but it also has the benefit of being compact.
+When considering how trains enter and exit a train station, Factorio Access currently has support only for the terminus design where a train stop is at an end rail and the train leaves by reversing out from the direction it had it entered. While you can manually drive a train backward, subautomatic and automatic trains in the terminus design need to have a locomotive at both ends in order to work. This design is necessary for the currently supported signalling system to work correctly, but it also has the benefit of being compact.
 
-The alternative design is the roll-on-roll-off, or RO-RO design, where the train enters from one direction and leaves from the other by going forward. Therefore one locomotive per train is enough for automation. However, RO-RO stations take up more space because the exit rail has to continue going and reconnect with the rest of the rail system. Furthermore, RO-RO design requires careful manual placement of rail signals in order to not block a rail system.
+The alternative design is the roll-on-roll-off, or RO-RO design, where the train enters from one direction and leaves from the other by going forward. Therefore one locomotive per train is enough for automation. However, RO-RO stations take up more space because the exit rail has to continue going and reconnect with the rest of the rail system. Furthermore, RO-RO design requires careful manual placement of one-way rail signals in order to not block a rail system.
 
 # Building Trains
 
