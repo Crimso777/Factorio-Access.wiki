@@ -1,3 +1,5 @@
+# [Previous Page: Rocket Construction and the Late Game](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-20%3A-Rocket-Construction-and-the-Late-Game)
+
 # Nuclear Power Intro
 
 Nuclear power is a relatively complex but highly effective way to generate electricity. In a nutshell, nuclear power requires you to mine and process uranium to create fuel cells, which are consumed by nuclear reactors. The reactors put out heat, which is transferred to heat exchanger units via special solid heat pipes. The heat exchangers, similar to boilers, take heat and water to create steam, but at high temperature. The high temperature steam is consumed to generate power at steam turbines, which are essentially high temperature steam engines.
@@ -22,3 +24,5 @@ The heat pipe connections of the nuclear reactor are at the corner and middle ti
 # Heat pipes
 Heat pipes connect like regular pipes although they are more like solid metal rods. They are used to collect heat from reactor connections and deliver heat to exchanger connections. Heat itself does not behave like a fluid. Instead, it moves incrementally and gradually across every heat connection, depending on the temperature difference. Heat pipes also end up storing heat, and can go up to 1000 degrees centigrade without taking damage. However, as heat is being produced and consumed across a pipe, there is a limit to how much heat can flow through. The limit is decreased by the distance from the reactors and the number of heat exchangers consuming heat along the way. On the other hand, making heat pipes thicker, by running multiple pipes side by side, provides more heat throughput and pushes up the limit.
 
+
+# [Next Page: None yet]()
