@@ -314,6 +314,8 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * You can similarly drive back to the other station by entering the other locomotive. Driving the first locomotive backwards is also possible, but only for manual control.
 
+* When you verified that you can manually reach both stations, you can open the train menu with LEFT BRACKET and go down it with ARROW KEYS. You will find there the option to create an instant schedule for automating this train, if you wish.
+
 
 # Controls for Rails and Trains: Quick Reference
 
@@ -378,7 +380,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 - When near a train stop, read precise distance: J
 
-- Open train menu: LEFT BRACKET. The menu provides key information about the train, and allows renaming the train. In the future it will allow setting destinations and schedules.
+- Open train menu: LEFT BRACKET. The menu provides key information about the train, and allows renaming the train, or setting a schedule.
 
 
 # [Next page: "Chapter 17: Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17%3A-Modules)
