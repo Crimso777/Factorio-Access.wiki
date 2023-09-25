@@ -27,7 +27,7 @@ Scaling up comes with new inherent challenges. Mega factories usually take dozen
 
 When you aim to go larger than a couple thousand SPM, as some mad lads do, your new limiting factor becomes the performance of your actual computer, because the game starts to slow down while trying to run thousands of machines at once. At this scale, the new term to talk about is UPS, or "Updates Per Second", referring to the running speed of the game, which is 60 by default and it ticks down as you scale up. 
 
-Megabase building strategies may require features such as automatic multi-train systems or flying robots. Many of these features are currently not supported by Factorio Access.
+Megabase building strategies may require features such as automatic multi-train systems or flying robots. Some of these features are currently not supported by Factorio Access, but megabasing with existing tools would be possible.
 
 
 # [Next Page: Electricity Part 3: Nuclear Power](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-21%3A-Electricity-Part-3%3A-Nuclear-Power)
