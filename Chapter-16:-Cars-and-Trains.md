@@ -82,7 +82,7 @@ When preparing to automate trains, you will need to unlock and place rail signal
 
 # Accessibility of Railways: Vanilla Factorio Versus Factorio Access
 
-Accessibility for trains is being developed in phases. The current phase, starting with Factorio Access Version 0.4.0, focuses on rail placement, train station and train building, and manual driving on single-line and single-train rail systems. Future phases involve subautomatic and fully automatic driving, automatic railway safety tools, and multi-train systems.
+Accessibility for trains is being developed in phases. The current phase, starting with Factorio Access Version 0.4.0, focuses on rail placement, train station and train building, and manual driving on single-line and single-train rail systems. We have also recently added subautomatic and fully automatic trains via the instant scheduler. Future additions will include more safety features and support for rail forks, one-way rails, and multi-train systems.
 
 ## Accessibility of rail placement
 
@@ -104,25 +104,6 @@ As for avoiding other trains as you drive, Vanilla Factorio relies of visual obs
 ## Accessibility of rail signals
 
 Vanilla Factorio allows placing rail signals or rail chain signals freely and individually, using the mouse and visual cues. It allows you to define one way rails or design complex junctions but you have to visually analyze the rail systems carefully in order to avoid deadlocks or crashes. Factorio Access provides a simplified and restricted form of signal placement where you can place pairs of chain signals on any straight mid rail. This restriction makes deadlocks much less likely but it does not allow having one-way rails. However, there are plans to later allow building one-way bypass areas.
-
-## Accessibility of subautomatic trains
-
-Factorio Access supports subautomatic travel, where a train that you are riding can travel by itself between the two ends of a two-station rail line.
-
-## Future content: Accessibility of fully automatic trains
-
-This feature is still being developed. Vanilla Factorio offers visual menus for designing the schedule for an automatic train. The schedule dictates which stops to go to and what to wait for before leaving each stop.
-
-Factorio access does not yet support automatic trains but the plan is to design a train scheduling menu.
-
-## Future content: Accessibility of railway crossing safety
-
-This feature is still being developed. Crossing over rails is notorious in Factorio because if you are not careful, you can get squashed by an automatic train, and this happens a lot. Usually you have to rely on visual observations, or you can use circuit systems or mods to design safe rail crossings.
-
-In Factorio Access, before we introduce fully automatic trains, we want to make sure we offer some rail crossing safety tools. Tools being developed include:
-
-- Crossing bells tool - You hear alarm bells if you are near or crossing a rail segment with moving trains.
-- Crossing signaling tool - If you are standing on or near a rail, nearby rail signals register the rail's signal block as full. This stops trains from entering the block but not trains that are already inside.
 
 # Building rail systems
 
@@ -209,13 +190,21 @@ Pressing K reveals the current heading and coordinates of the train.
 
 Pressing J allows scanning ahead to announce the rail structure ahead of the currently boarded locomotive as well as the distance from it. Pressing SHIFT + J does the same for the structures behind this locomotive. If there is a train stop nearby, the J key will assist in aligning with the stop by reporting the precise distance between it and the front vehicle of the train.
 
-# Future content: Setting up automatic trains
+# Subautomatic trains
 
-Automatic trains are not yet supported in Factorio Access but we plan to have them eventually.
+Factorio Access supports subautomatic travel, where a train that you are riding can travel to a faraway station by itself and wait for all passengers to get off, before resuming its normal schedule if any. This is selected from the last line of the train menu.
 
-In vanilla Factorio trains can be automated using train stops and train schedules. However, automatic trains are not aware of each other or anything else along their paths and so trains may crash into each other or into a player standing on a rail.
+# Fully automatic travel with instant scheduling
 
-To prevent crashes, you can either have rails lines that never overlap with each other, or you can unlock and build train signals. Rail signals divide rail systems into blocks. A block can contain a simple rail segment or a bunch of overlapping segments that form intersections or junctions. If there is a train within a rail block, the signals around that block will notice and stop automatic trains from entering the block. Using these principles, you can make automatic trains share the train blocks in an orderly way. However, incorrect signal design can lead to deadlocks where trains end up waiting for each other at a junction without any available solutions.
+Vanilla Factorio offers visual menus for designing the schedule for an automatic train. The schedule dictates which stops to go to and what to wait for before leaving each stop. Factorio Access for now offers only instant train schedules, which are created automatically via the train menu. In an instant schedule the train travels repeatedly between every reachable train stop and waits for five minutes at each.
+
+Automatic trains are not aware of each other or anything else along their paths and so trains may crash into each other or into a player standing on a rail. To prevent crashes, you can either have rails lines that never overlap with each other, or you can unlock and build train signals. You also need to be careful around rail systems with automatic trains.
+
+# Rail crossing safety
+
+This feature has been partially developed. Crossing over rails is notorious in Factorio because if you are not careful, you can get squashed by an automatic train, and this happens a lot. Usually you have to rely on visual observations, or you can use circuit systems or mods to design safe rail crossings.
+
+In Factorio Access, there is the rail crossing alarm tool with 3 alert levels. The slow beep means a train moving somewhere within 200 tiles. The fast beep means an automatic train within 100 tiles is heading towards your general direction. Finally, the frantic fast alarm bells mean that you need to get off that rail ASAP!
 
 # Rail signal logic
 Rail signals (and rail chain signals) work by splitting rail systems into signal blocks. Every time you place a rail signal or a pair of them, all the rails in front become one signal block and all the rails behind become the other block. The other ends of the newly divided blocks are defined by either end rails or by other rail signals.
