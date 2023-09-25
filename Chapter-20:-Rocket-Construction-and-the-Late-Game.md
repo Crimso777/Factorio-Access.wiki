@@ -30,5 +30,5 @@ When you aim to go larger than a couple thousand SPM, as some mad lads do, your 
 Megabase building strategies may require features such as automatic multi-train systems or flying robots. Many of these features are currently not supported by Factorio Access.
 
 
-# Next Page: None yet.
+# [Next Page: Electricity Part 3: Nuclear Power](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-21%3A-Electricity-Part-3%3A-Nuclear-Power)
 
