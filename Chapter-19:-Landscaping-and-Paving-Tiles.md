@@ -9,9 +9,10 @@ These resources can be individually mined by hand in order to remove them. They 
 
 
 # Paving bricks or concrete tiles over terrain
-When you obtain stone bricks or some kind of concrete, you can pave the land with it in order to build paths or mark out factory areas. Players and vehicles move slightly faster than usual on paved surfaces, with stone bricks making a slight difference and refined concrete making the biggest difference.
+When you obtain stone bricks or some kind of concrete, you can pave the land with it in order to build paths or mark out factory areas. Players and vehicles move slightly faster than usual on paved surfaces, with stone bricks making a slight difference and refined concrete making the biggest difference. Stone bricks are available immediately from the start of the game by smelting stone, while concrete and refined concrete are unlocked later, with logistics science.
 
 To place a paving tile, grab the relevant tile item in hand and press LEFT BRACKET. For every press, the default placement is to cover a 3 by 3 area with you in the center. This will take 9 tiles from your inventory. If any of the tiles around you are already the same type, it will not cost any items to repave them. If the tiles previously had another paving over them, the other paving items are collected without penalty.
+
 
 
 # Removing a paving
