@@ -2,7 +2,7 @@
 
 # Nuclear Power Intro
 
-Nuclear power is a relatively complex but highly effective way to generate electricity. In a nutshell, nuclear power requires you to mine and process uranium to create fuel cells, which are consumed by nuclear reactors. The reactors put out heat, which is transferred to heat exchanger units via special solid heat pipes. The heat exchangers, similar to boilers, take heat and water to create steam, but at high temperature. The high temperature steam is consumed to generate power at steam turbines, which are essentially high temperature steam engines.
+Nuclear power is a relatively complex but highly effective way to generate large quantities of electricity. It is unlocked during the midgame with chemical science. In a nutshell, nuclear power requires you to mine and process uranium to create fuel cells, which are consumed by nuclear reactors. The reactors put out heat, which is transferred to heat exchanger units via special solid heat pipes. The heat exchangers, similar to boilers, take heat and water to create steam, but at high temperature. The high temperature steam is consumed to generate power at steam turbines, which are essentially high temperature steam engines.
 
 All these processing steps are worth the effort because a single nuclear reactor produces enough heat to produce 40 megawatts of electricity by itself. In addition, putting multiple reactors side by side multiplies their effectiveness via a neighbor bonus. For example, four reactors arranged in a 2 by 2 square produce a total of 480 megawatts of heat instead of the 160 megawatts they would have produced individually. 
 
