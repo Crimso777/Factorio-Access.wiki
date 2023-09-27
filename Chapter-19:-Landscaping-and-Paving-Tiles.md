@@ -1,7 +1,7 @@
 # [Previous Page: Chapter 18: Oil Processing Part 2](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-18%3A-Oil-processing-part-2%3A-Advanced-oil-processing-and-products)
 
 # What is landscaping?
-Landscaping involves removing geographic obstacles so that you can create flat spaces for building. In addition, you can cover the land with paving tiles such as stone bricks or concrete variants.
+Landscaping involves removing geographic obstacles so that you can create flat spaces for building. In addition, you can cover the land with paving tiles such as stone bricks or concrete variants. Landscaping technologies are unlocked in the early game and mid game, but support for these features have been added to the mod with version 0.4.
 
 
 # Removing trees and rocks
