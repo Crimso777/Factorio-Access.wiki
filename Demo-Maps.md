@@ -9,13 +9,12 @@ Unlike other demo maps, Map 0 is just a fresh version of Compass Valley freeplay
 
 # Demo Map 1: Early Systems
 In terms of geography, this map features all ore types arranged in a row of square patches. There are also some trees and rocks, and oil pools on the west side and a square-ish lake on the east side. Built structures include the following:
-* Stone brick path. ... See Chapter 19.
-* Self-refueling coal mining setup. ...
-* Steam power setup. ...
-* Electric pole network ...
-* Smelting setups for iron, copper, and stone. ...
-* Assembling machines arranged to produce automation science packs and logistic science packs, and basic items along the way.
-* Basic oil processing setup. ...
+* Stone brick paths. A rectangular stone brick path defines the main streets of the base. These main streets have small electric poles lining both sides to form the backbone of the electric grid. Other stone brick inner paths branch from the main rectangle. See Chapter 19 for more about paths.
+* Self-refueling coal mining setup. At the coal patch is a couple columns of burner mining drills that output coal onto a collection belt, but from branches so that the belt can also be lined with burner inserters that feed the drills back with coal.
+* Steam power setup. South of the coal patch and west of the lake is the steam power area with boilers and steam engines set up at the optimal ratio of 1 to 2. There is also 1 tile of space between each to make it easier to walk around and add electric poles. See Chapter 7 for more about this.
+* Smelting setups for iron, copper, and stone. Furances are arranged in rows, as described as "high capacity rows" in Chapter 12. Ore and coal are not mixed and so long handed inserters are used to reach the further belts.
+* Assembling machines arranged to produce automation science packs and logistic science packs, and basic items along the way. These machines include examples of directly inserting from one machine to another, or using output chests, or placing different items on different lanes of a belt. Small electric poles are placed on both sides of every machine while gaps for easy walking have been left in between machines.
+* Basic oil processing setup. At the west side there are oil pools. The oil is collected via pumpjacks and piped over to a pair of basic oil processing refineries. Petroleum gas comes out the other end and is used.**
 * A simple train system for transporting sulfuric acid and uranium ore between two stations. ...
 
 # Demo Map 2: Main Bus and Nifty Base
