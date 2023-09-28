@@ -1,0 +1,23 @@
+# About Demo Maps
+The demo maps are savegame files made to demonstrate concepts of the game, such as a steam power system or a main bus design. On these maps, the world size is limited and resource patches were added by hand. Building groups are made in fairly typical ways that are also described across this wiki. You can download and then walk around on the maps to see the systems in action, especially if a research is ongoing. Autosaving and manual saving are available on the maps and you can modify them if you want to try out stuff. The original map saves can then be downloaded again.
+
+# Downloading and Playing on a Map
+You can download a demo map savegame zip file from the Google Drive folder shared below. To add it to your savegame list, add the downloaded "zip" file to the "saves" folder under the main folder called "Factorio_1.X" where X is the version number. This will make the demo map appear in the launcher, among the games that you can continue playing. Note that the savegame file should be kept as a "zip" file, and also note that there is a different "saves" folder inside the "bin" folder, which is not accessible via the mod.
+
+# Demo Map 0: Compass Valley Fresh
+Unlike other demo maps, Map 0 is just a fresh version of Compass Valley freeplay map that makes it easy to share. If you want to play on Compass Valley, you can also just select it from the map creation options when starting a new game at the launcher.
+
+# Demo Map 1: Early Systems
+In terms of geography, this map features all ore types arranged in a row of square patches. There are also some trees and rocks, and oil pools on the west side and a square-ish lake on the east side. Built structures include the following:
+* Stone brick path. ... See Chapter 19.
+* Self-refueling coal mining setup. ...
+* Steam power setup. ...
+* Electric pole network ...
+* Smelting setups for iron, copper, and stone. ...
+* Assembling machines arranged to produce automation science packs and logistic science packs, and basic items along the way.
+* Basic oil processing setup. ...
+* A simple train system for transporting sulfuric acid and uranium ore between two stations. ...
+
+# Demo Map 2: Main Bus and Nifty Base
+
+# Demo Map 3: More Systems
