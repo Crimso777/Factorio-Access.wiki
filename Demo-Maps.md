@@ -1,5 +1,5 @@
 # About Demo Maps
-The demo maps are savegame files made to demonstrate concepts of the game, such as a steam power system or a main bus design. On these maps, the world size is limited and resource patches were added by hand. Building groups are made in fairly typical ways that are also described across this wiki. You can download and then walk around on the maps to see the systems in action, especially if a research is ongoing. Autosaving and manual saving are available on the maps and you can modify them if you want to try out stuff. The original map saves can then be downloaded again.
+The demo maps are savegame files made to demonstrate concepts of the game, such as a steam power system or a main bus design. On these maps, the world size is limited to 200 by 200 tiles, and square resource patches were added by hand. The building groups are made in fairly typical ways that are also described across this wiki. You can download and then walk around on the maps to see the systems in action, especially if a research is ongoing. Autosaving and manual saving are available on the maps and you can modify them if you want to try out stuff. The original map saves can then be downloaded again.
 
 # Downloading and Playing on a Map
 You can download a demo map savegame zip file from the Google Drive folder shared below. To add it to your savegame list, add the downloaded "zip" file to the "saves" folder under the main folder called "Factorio_1.X" where X is the version number. This will make the demo map appear in the launcher, among the games that you can continue playing. Note that the savegame file should be kept as a "zip" file, and also note that there is a different "saves" folder inside the "bin" folder, which is not accessible via the mod.
@@ -20,9 +20,13 @@ In terms of geography, this map features all ore types arranged in a row of squa
 Note that this base is a little compact and would be difficult (but not impossible) to expand in later stages of the game. Normally it is recommended to leave more space between mines and furnace areas and individual production areas just in case you want to run some new belts through some areas. Meanwhile, the base presents a good example of setting down some main walking paths so that you can align the rest of the base accordingly.
 
 # Demo Map 2: Main Bus 
-* Work in progress! Version 1 is available.
+This map uses the same geography as Map 1 but a Main Bus base has been built instead. The idea includes huge centralized smelting arrays, the bus itself of groups of belts running in parallel, and belts coming out in branches to feed rows of perpendicular assembling machines. 
+
+This description will be extended.
 
 # Demo Map 3: More Systems
 * Work in progress!
 
 # [Map download page link (Click here)](https://drive.google.com/drive/folders/1g3ILlCV3rBsMPf767YXrRRk25iXP8WVA?usp=sharing)
+
+# [Return to Homepage](https://github.com/Crimso777/Factorio-Access/wiki)
