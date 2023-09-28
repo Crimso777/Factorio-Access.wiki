@@ -25,4 +25,4 @@ Note that this base is a little compact and would be difficult (but not impossib
 # Demo Map 3: More Systems
 * Work in progress!
 
-# [Map download page link](https://drive.google.com/drive/folders/1g3ILlCV3rBsMPf767YXrRRk25iXP8WVA?usp=sharing)
+# [Map download page link (Click here)](https://drive.google.com/drive/folders/1g3ILlCV3rBsMPf767YXrRRk25iXP8WVA?usp=sharing)
