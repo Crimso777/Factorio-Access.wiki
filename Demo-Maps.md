@@ -19,8 +19,8 @@ In terms of geography, this map features all ore types arranged in a row of squa
 
 Note that this base is a little compact and would be difficult (but not impossible) to expand in later stages of the game. Normally it is recommended to leave more space between mines and furnace areas and individual production areas just in case you want to run some new belts through some areas. Meanwhile, the base presents a good example of setting down some main walking paths so that you can align the rest of the base accordingly.
 
-# Demo Map 2: Main Bus and Nifty Base
-* Work in progress!
+# Demo Map 2: Main Bus 
+* Work in progress! Version 1 is available.
 
 # Demo Map 3: More Systems
 * Work in progress!
