@@ -17,7 +17,7 @@ In terms of geography, this map features all ore types arranged in a row of squa
 * Basic oil processing setup. At the west side there are oil pools. The oil is collected via pumpjacks and piped over to a pair of basic oil processing refineries. Petroleum gas comes out the refineries and is used to make basic oil products like plastic and sulfur and solid fuel.
 * A simple train system for transporting sulfuric acid and uranium ore between two stations. The train, which can be manually driven or set for automation, brings the acid from the refinery area to the mine area using its fluid wagon and it brings uranium ore back to the refinery area using its cargo wagon.
 
-Note that this base is very compact and would be difficult (but not impossible) to expand in later stages of the game. Normally it is recommended to leave more space between mines and furnace areas and individual production areas just in case you want to run some new belts through some areas. Meanwhile, the base presents a good example of setting down some main walking paths so that you can align the rest of the base accordingly.
+Note that this base is a little compact and would be difficult (but not impossible) to expand in later stages of the game. Normally it is recommended to leave more space between mines and furnace areas and individual production areas just in case you want to run some new belts through some areas. Meanwhile, the base presents a good example of setting down some main walking paths so that you can align the rest of the base accordingly.
 
 # Demo Map 2: Main Bus and Nifty Base
 
