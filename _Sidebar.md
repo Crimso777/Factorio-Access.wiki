@@ -52,4 +52,6 @@
 
 [[Chapter 21: Electricity Part 3: Nuclear Power]]
 
+[[Chapter 22: Armor Equipment and Guns]]
+
 [[Chapter X: Future topics]]
