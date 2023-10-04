@@ -1,11 +1,13 @@
 
 # Future chapters
 
-* Flying Robots
+* Logistics robots
+
+* Construction robots
+
+* Blueprints?
 
 * Pollution and enemies
-
-* Armor and personal equipment
 
 * Combat
 
