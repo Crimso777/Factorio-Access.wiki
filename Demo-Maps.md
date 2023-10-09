@@ -2,7 +2,9 @@
 The demo maps are savegame files made to demonstrate concepts of the game, such as a steam power system or a main bus design. On these maps, the world size is limited to 200 by 200 tiles, and square resource patches were added by hand. The building groups are made in fairly typical ways that are also described across this wiki. You can download and then walk around on the maps to see the systems in action, especially if a research is ongoing. Autosaving and manual saving are available on the maps and you can modify them if you want to try out stuff. The original map saves can then be downloaded again.
 
 # Downloading and Playing on a Map
-You can download a demo map savegame zip file from the Google Drive folder shared below. To add it to your savegame list, add the downloaded "zip" file to the "saves" folder under the main folder called "Factorio_1.X" where X is the version number. This will make the demo map appear in the launcher, among the games that you can continue playing. Note that the savegame file should be kept as a "zip" file, and also note that there is a different "saves" folder inside the "bin" folder, which is not accessible via the mod.
+Demo map saves are now included inside Beta releases. You can open them by choosing to continue an existing game from the launcher.
+
+Alternatively, you can download a demo map savegame zip file from the Google Drive folder shared below. To add it to your savegame list, add the downloaded "zip" file to the "saves" folder under the main folder called "Factorio_1.X" where X is the version number. This will make the demo map appear in the launcher, among the games that you can continue playing. Note that the savegame file should be kept as a "zip" file, and also note that there is a different "saves" folder inside the "bin" folder, which is not accessible via the mod.
 
 # Demo Map 0: Compass Valley Fresh
 Unlike other demo maps, Map 0 is just a fresh version of Compass Valley freeplay map that makes it easy to share. If you want to play on Compass Valley, you can also just select it from the map creation options when starting a new game at the launcher.
@@ -20,7 +22,7 @@ In terms of geography, this map features all ore types arranged in a row of squa
 Note that this base is a little compact and would be difficult (but not impossible) to expand in later stages of the game. Normally it is recommended to leave more space between mines and furnace areas and individual production areas just in case you want to run some new belts through some areas. Meanwhile, the base presents a good example of setting down some main walking paths so that you can align the rest of the base accordingly.
 
 # Demo Map 2: Main Bus 
-This map uses the same geography as Map 1 but a Main Bus base has been built instead. The idea includes huge centralized smelting arrays, the bus itself of groups of belts running in parallel, and belts coming out in branches to feed rows of perpendicular assembling machines. 
+This map uses the same geography as Map 1 but a Main Bus base has been built instead. The idea includes large centralized smelting arrays, the bus itself made of groups of belts running in parallel, and belts coming out in branches to feed rows of perpendicular assembling machines. 
 
 This description will be extended.
 
