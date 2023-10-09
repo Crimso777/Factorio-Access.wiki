@@ -1,40 +1,37 @@
 # Factorio Access Unique Features
-
-Some features of the Factorio Access mod are unique to it because they work as alternatives to vision-based features. Therefore, vanilla Factorio players may have trouble following Factorio Access players as they use these features. These features are listed and explained briefly on this page.
-
-The mod design is geared toward keeping the experience as vanilla as possible and so the unique features are meant to be only alternatives to the vanilla features that depend on vision.
+Some features of the Factorio Access mod are unique to it. In general, the mod design aims to keep the experience as vanilla as possible and so these unique features are meant to be alternatives to the vanilla features that depend on vision. Vanilla Factorio players may have trouble following Factorio Access players as they use these features because they are not accompanied by visual interfaces. All such unique features are or will be listed and explained on this page. 
 
 
 # Navigation coordinates
-While Factorio has a tile grid by default, Factorio Access uses coordinates. The origin point of the coordinate grid is the spot by the spaceship crash site where you begin the game. Whenever a player queries coordinates, it is that of the cursor and not the character.
+The coordinate grid in Factorio is usually not explained to the player, who instead has visual a map of the world. Factorio Access uses the coordinates extensively. You are able to check the current coordinates of the cursor or the vehicle you are riding by pressing K. The origin point of the coordinate grid is the spot by the spaceship crash site where you begin the game.
 
 
 # Navigation with the scanner tool
-The scanner tool is a unique device that scans entities around the player and reads them out in a navigable audio list, sorted by default in terms of proximity to the character. Note that selected entities are not centered on the camera view.
+The scanner tool is a unique device that scans entities around the player and reads them out in a navigable audio list. The scanner list can be sorted by entity category and it normally lists entities according to their proximity to the player character. 
 
-The feature is an alternative to viewing surrounding areas by zooming out or using the map view.
+The scanner feature is an alternative to viewing surrounding areas by zooming out or using the visual map. Note that selecting an entity with the scanner does not center the camera view onto it but the entity is visually highlighted.
 
 
 # Navigation with the B stride tool
-The B stride tool, like the scanner tool, identifies and lists nearby entities. However, it specifically identifies machines and can change focus between them spatially using arrow keys instead of going through a list. Note that selected entities are not centered on the camera view.
+The B stride tool, like the scanner tool, identifies and lists nearby entities. However, it specifically identifies buildings and not resources. You can change focus between buildings spatially, using the arrow keys corresponding to directions, instead of going through a list. 
 
-The feature is an alternative to viewing surrounding areas by zooming out or using the map view.
+This feature too is an alternative to viewing surrounding areas by zooming out or using the visual map. Note that selecting an entity with the scanner does not center the camera view onto it.
 
 
-# Teleportation for fast travel
-The player is able to teleport to the cursor location or to a fast travel location that they had been to and set up before.
+# Teleportation and fast travel
+The player is able to teleport to the cursor location. The cursor is able to go to faraway entities via the scanner list. In addition, the player has access to a fast travel menu where they can save their current location as somewhere to teleport back to later.
 
-This feature is an alternative to running to a specific location, which is far easier to do when all the obstacles in the way are visible and graphical maps can be consulted. 
+Teleporting is the alternative to visually checking your path or map in order to get between locations. This is especially important in a crowded factory, when you are unable to squeeze between machines when playing in Telestep walking mode. Telporting also has some game-changing advantages such as jumping over barriers and lakes. A player who does not want to overly rely on teleporting can place their own restrictions. They can for example choose to use only the fast travel feature, and only for places they have previously walked to. As for navigation assistance, players can pave roads to mark out areas and for easy running.
 
 
 # The character menu
-The inventory screen is the same, but in the mod it is navigated using arrow keys instead of the mouse. The same applies for interacting with building inventories: The keyboard is used instead of the mouse.
+The inventory screen is structured the same in both Vanilla and Access, but in the mod it is navigated using arrow keys instead of the mouse. The same applies for interacting with building inventories.
 
-The crafting menu is also the same but players can cycle through the crafting tabs using the arrow keys and the audio menu, without the graphical menu changing recipe tabs in sync with it. The crafting queue is accessed from the character menu as well and it works the same way as the graphical crafting queue.
+The crafting menu is also the same but players of the mod can cycle through the crafting tabs using the arrow keys and the audio menu. Therefore the tabs of the visual interface are not changed. The same applies to the crafting queue.
 
 
 # The technology tree
-The technology tree is also accessed from the character menu, although the graphical interface is not shown. Therefore a player may be browsing technologies while the screen shows only the character inventory.
+The technology tree is also accessed from the character menu, although the graphical interface is not shown. Therefore a player may be browsing technologies while the screen shows only the character inventory. The current technology tree in the mod has prerequisite listing available but it does not present what technology can be unlocked after completing a selected one.
 
 
 # Building previews
