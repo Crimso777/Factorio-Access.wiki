@@ -96,15 +96,19 @@ For some entities, this command lets you mine all matching entities nearby. It w
 This feature reads the next entity ahead along a rail. It is a simple alternative to visually observing what is ahead on the rail. The tool also gives precise distance information so that trains can be manually aligned with stations.
 
 ## Rail building tools
+The vanilla rail planner tool is mouse-based and not accessible via scripts. Therefore the mod has its own rail building tools. You can place vertical or horizontal rail pieces freely, and then there are building menus to add curved rails, rail signals, train stops, and the like. There is also the rail appender tool to simply extend forward an end rail.
 
 ## Rail signal placement
+In the mod, pairs of rail chain signals can be placed on straight rails. Signal blocks can be designed accordingly. This means that one-way rails are currently not supported but at the same time the systems designed in the mod would have a minimal number of deadlocks. This is desirable because sorting through deadlocks requires visual problem solving and we do not yet have tools that would be alternatives to this.
 
 ## Instant train scheduler
+The mod currently allows you to build a train schedule in one click. It makes the train add all reachable train stations to its schedule with a 5 minute waiting condition. This is a simplified alternative to building complex train schedules with the vanilla graphical menu. We are planning to improve the mod's scheduling tools in the future.
 
 ## Train naming
+The mod allows you to name every train so that you can easily tell them apart. This is the alternative to changing the color of a train in vanilla gameplay.
 
 ## Rail crossing alerts
-
+When you stand on or by a rail tile, this feature gives audio cues when trains are moving around you, towards you, or towards the rail near you. The audio alerts let you know that you should get off the rails. They work as an alternative to checking the map or observing the surroundings in order to see if a rail is safe for crossing.
 
 
 
