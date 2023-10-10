@@ -6,18 +6,16 @@ Some features of the Factorio Access mod are unique to it. In general, the mod d
 Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports map creation, savegame loading, and multiplayer setup. It is smoother to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher also facilitates the in-game vocalizer.
 
 ## Extra item info
-Pressing the L key when examining an item in the character menu reads a short description of it. This feature is thanks to the team writing and integrating the short descriptions for every item.
-
-This feature is an alternative to visually observing the geometry, properties, and behavior of a deployable item.
+Pressing the L key when examining an item in the character menu reads a short description of it. This feature is thanks to the team writing and integrating the short descriptions for every item. The feature is meant to provide the kind of information that is normally obtained through visual observation.
 
 ## Universal belt immunity
+This feature make players not get moved by belts by default. The mod relies on the player location being fixed for some of its features. Also, this change prevents the unnecessary confusion related to being moved by a belt that you did not notice.
 
-## Walk through pipes and one-tile electric poles.
+## Walking over pipes and under single-tile electric poles.
+Walking on pipes is already a feature in some popular Factorio mods, and it saves the player from a lot of trouble when building pipe systems. We believe that this mod would greatly benefit from it too. Meanwhile, walking past one-tile electric poles is already possible in smooth walking mode and so we wanted to make it easy to do in every walking mode.
 
 ## Electric network info tools
-
-## Fast ammo/equipment loading and unloading
-
+The mod includes tools that point to the nearest electric pole or the nearest electric pole with power flowing through it. These features work as the alternative to visually searching for nearby electric poles. 
 
 # Navigation
 ## Map coordinates
@@ -71,6 +69,7 @@ This feature is an alternative to to the visual overlay that shows which pump pl
 
 
 ## Train menu
+The train menu of the mod gives information about the structure and contents and schedule of a train. In vanilla, this information can be obtained from visual observation and sidebar menus and the graphical train menu.
 
 
 # Building
@@ -84,14 +83,21 @@ These building features are effectively the same as building using a mouse-contr
 
 ## Build lock mode
 
+In this mode, items are placed down behind the player as they walk or as they move the cursor. This is the alternative to building by dragging the cursor using the mouse.
+
 ## Mine lock mode
+In this mode, items are mined as they are touched by the cursor. This is the alternative to mining by dragging the cursor using the mouse.
 
 ## Group mine
+For some entities, this command lets you mine all matching entities nearby. It works for tasks such as cutting trees quickly, which is easier to do precisely when you have visual assistance.
 
 # Rail systems
 ## Rail analyzer
+This feature reads the next entity ahead along a rail. It is a simple alternative to visually observing what is ahead on the rail. The tool also gives precise distance information so that trains can be manually aligned with stations.
 
 ## Rail building tools
+
+## Rail signal placement
 
 ## Instant train scheduler
 
@@ -99,7 +105,7 @@ These building features are effectively the same as building using a mouse-contr
 
 ## Rail crossing alerts
 
-## Rail signal placement
+
 
 
 # [Return Home](https://github.com/Crimso777/Factorio-Access/wiki)
