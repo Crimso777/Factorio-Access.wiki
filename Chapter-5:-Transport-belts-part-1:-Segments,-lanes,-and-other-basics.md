@@ -18,7 +18,7 @@ The basic option is to have one type of item per belt, such as a belt dedicated 
 
 A popular second option is to have two item types per belt, specifically by having one item type per lane. This is practical because you can use one belt to do the job of two belts. This means that you can craft fewer belts overall and you also use space more efficiently. The disadvantage of this option is having to be careful about lane usage. While straight belts and corners do not mix their lanes, any sideloading junction causes lane mixing. Furthermore, the restriction of inserters only being able to place on the further lane means that belt and inserter layouts need to be planned carefully.
 
-When the lanes of a belt mix, you have the same situation as a belt that carries more than two types of items: You create the risk of blocking the belt. This happens when the used items are removed from the belt but unused items stay and fill up the lanes so that all other items eventually get blocked. You can use careful belt system planning so that every item ends up at least somewhere else and the belt is not blocked, but this is hard to maintain indefinitely.
+Carrying more than two types of items on a belt is possible but not popular. When you have more than two item types on a lane, due to lane mixing or otherwise, you create the risk of blocking the belt. This happens when the picked up items are removed from the belt but unused items stay and fill up the lanes so that all other items eventually get blocked. You can use careful belt system planning so that every item ends up at least somewhere else and the belt is not blocked, but this is hard to maintain indefinitely.
 
 
 # Belt corners
@@ -27,19 +27,19 @@ A corner is formed automatically when you place a belt unit such that you have t
 # Belt sideloading junctions
 As mentioned previously, items never fall off the end of a belt segment. The exception is when a belt ends at the side of another belt's middle section. This makes the ending belt pour onto the ongoing belt from one side, hence the name sideloading. For the belt that ends, items on both lanes are emptied. For the receiving belt, all the items fill onto only the belt lane that is closer to the pouring belt. Since the contents of both pouring lanes are poured onto the same receiving lane, the lanes end up mixing. When the belt system is crowded, the items being poured wait for the items that were already on the belt before dropping. Due to this behavior, half of a belt being poured waits for its other half as two lanes get forced onto one, which effectively halves the overall carrying speed of the belt being sideloaded.
 
-If a belt unit is being sideloaded from both sides, it is said to be double sideloaded. If, on top of this, the belt unit is at the start of its segment, this is a special kind of junction that is said to merge safely, because you have two belts sideloading onto different lanes and no other belts to contaminate the lanes.
+If a belt unit is being sideloaded from both sides, it is said to be double sideloaded. If, additionally, the belt unit is at the start of its segment, this is a special kind of junction that is said to merge safely, because you have two belts sideloading onto different lanes and no other belts from the back add to the lanes, meaning that they are certain to not mix.
 
 
 # Transport line analyzer tool
-This tools provides overviews of all the items currently on a transport belt, including individual lanes and parts of the belt that are upstream or downstream from the unit being analyzed. The analyzer also announces which lane is on which side of the belt, which helps with determining how you can build your sideloading junctions.
+This mod menu tool provides overviews for all the items currently on a transport belt, including individual lanes and parts of the belt that are upstream or downstream from the unit being analyzed. The analyzer also announces which lane is on which side of the belt, which helps with determining how you can build your sideloading junctions.
 
-Press LEFT BRACKET to open the interface of a selected transport belt unit. This will read the ID number assigned to the entire belt that this unit is a part of. Press TAB to switch between different information tabs. Use W A S D to navigate between the two lane options within the same tab.
+Select a belt unit and press LEFT BRACKET to open the interface. This will read the ID number assigned to the entire belt that this unit is a part of. Press TAB to switch between different information tabs. Use W A S D to navigate between the two lane options within the same tab.
 
 
 # Building tips for transport belts
-If you need a long and straight transport belt, you can stand on the belt start, rotate the belt item in hand to face the direction you want, and then enable build lock mode with CONTROL + B. The belt will be placed on every tile you step off from. If you decide to decide direction, make sure to also rotate the item in hand to face the same direction.
+If you need a long and straight transport belt, you can stand on the belt start, rotate the belt item in hand to face the direction you want, and then enable build lock mode with CONTROL + B. The belt will be placed on every tile you step off from. While doing this, if you decide to decide direction, make sure to also rotate the item in hand to face the same direction.
 
-If you want to build a belt corner or sideloading junction, building in cursor mode makes it much easier to keep track of which unit is where on the ground.
+If you want to build a belt corner or sideloading junction, building in cursor mode makes it much easier to keep track of which unit is where on the ground. In version 0.4, we added belt junction information to the belt building preview as well.
 
 
 # [Next page: "Chapter 6: Fluid handling part 1: Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6%3A-Fluid-handling-part-1%3A-Fluid-behavior-and-pipes)
