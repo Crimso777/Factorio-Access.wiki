@@ -126,7 +126,7 @@ Since you cannot place entities on the tile you stand on, you may need to move o
 
 In walking mode, if you are facing south or east, the cursor in front of you will hold the top left corner of the entity preview. If you are facing west, it will hold the top right corner. If you are facing north, it will hold the bottom left corner. 
 
-It is much easier to precisely place entities when in cursor mode, because you can walk out of the way and just let the cursor drop the item. In cursor mode, the cursor always holds the top left corner of the entity preview (despite visual bugs). You can also use the cursor co-ordinates (by pressing K) for assistance.
+It is much easier to precisely place entities when in cursor mode, because you can walk out of the way and just let the cursor drop the item. Pressing K in cursor mode is helpful because it reads out the relative part of the entity that the cursor is over, or reads the coordinates of the cursor, and states the dimensions of the preview object in hand.
 
 If you want to deploy a new entity exactly next to the output of an already-placed entity, cursor mode is again helpful because you can use it to locate the output tile of the already-placed entity and count tiles to place the second entity.
 
