@@ -11,22 +11,22 @@ Fluids are not supposed to mix with each other and so many actions that would le
 
 
 # Pipe
-Regular pipe units are 1x1 and are placed on the surface. They automatically connect with adjacent pipe units or pipe interfaces in up to four directions at the same time. There is no way to make adjacent regular pipes **not** connect up, which often leads to the requirement of spacing apart pipelines that contain different fluids. 
+Regular pipe units are 1 by 1 tiles and are placed on the surface. They automatically connect with adjacent pipe units or pipe interfaces in up to four directions at the same time. There is no way to make adjacent regular pipes **not** connect up, which means they you need to space apart pipelines that contain different fluids. 
 
-Pressing LEFT BRACKET on a selected pipe will open its interface and navigating on the interface will announce which fluid type is in the pipe and its amount.
+Checking a pipe with the cursor will announce any fluids inside. You can open the pipe menu to find other fluids and their counts, although there should normally just be one type.
 
-The engineer is unable to walk over or through regular pipes, which means that it is useful to move parts of long pipes underground.
+As of version 0.4, you are able to walk on pipes, which is a game feature used by some popular mods. However, nothing can be built over a pipe on the ground. You need to move pipe sections underground for that.
 
 
 # Pipe to ground / underground pipe
-Pipe to ground units are 1x1 and are also placed on the surface. They have fronts, which are the only faces where other pipes can connect, and they have backs which disappear into the ground. These pipes to ground allow you to build underground pipe segments. The underground segments must be straight and they are defined when the back faces of two pipes to ground are facing each other. Underground pipe segments are built for free and can be up to 10 tiles long and they can overlap with each other without mixing fluids. The engineer is able to walk and place other things over underground pipe segments. The underground segments can also pass under cliffs, ore patches, and water bodies without a problem.
+Pipe to ground units are 1 by 1 pipe sections that curve into the ground. They have front sides, which are the only faces where other pipes can connect, and they have back sides that disappear into the ground. These pipes to ground allow you to build underground pipe segments. The underground segments must be straight and they are defined when the back faces of two pipes to ground are facing each other. Underground pipe segments are built instantly and for free and they can be up to 10 tiles long, and they can cross over each other without mixing fluids. The engineer is able to walk and place other things over underground pipe segments. The underground segments can also pass under cliffs, ore patches, and water bodies without a problem.
 
 # Tips for setting up pipes
 * Using cursor mode is a very practical here.
-* It helps to hold the pipe in hand while the cursor is used to find the appropriate fluid input or output tile of a building. Afterwards, the pipe can be placed just outside this output.
+* It helps to hold the pipe in hand while the cursor is used to find the appropriate fluid input or output tile of a building. Afterwards, the pipe can be placed just outside this output. In version 0.4, we added a preview system when building pipe units to read out what it would connect to on its four sides, so you no longer have to directly hover over a building part.
 * When the cursor reads a pipe, its connection directions are stated, and you can continue extending a pipe by using this information.
 * If you want to transport multiple different fluids in parallel, it is best to leave two or three tiles of space in between the parallel pipes
-* Many buildings can be connected directly using their pipe interfaces instead of laying out pipes in between. The best example of this is attaching a pair of steam engines in a row, directly to the steam output of a boiler.
+* Many buildings can be connected directly side by side using their pipe interfaces instead of laying out pipes in between. The best example of this is attaching a pair of steam engines in a row, directly to the steam output of a boiler.
 
 # Offshore pump
 This water supply pump requires no fuel or electricity to operate. Its size is 2x1 and it can only be placed next to water tiles, with a fussy placement that requires a straight shore line. The pump has pipes that disappear into the water and it outputs 1200 units of water per second out of its back side, which faces away from the waterfront, through a pipe interface. Multiple offshore pumps cannot be placed directly side by side.
