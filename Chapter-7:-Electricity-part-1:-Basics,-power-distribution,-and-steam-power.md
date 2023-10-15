@@ -51,13 +51,13 @@ A single steam engine can produce 900 kilowatts of power, which means that a sma
 
 10. Next, to prepare to place the steam engine to the North of the boiler, move to the south of the boiler.
 
-11. Grab the 3 by 5 steam engine from your inventory. 
+11. Grab the 3 by 5 steam engine from your inventory. Enable Cursor Mode so that you hold the item freely and from its center. The default rotation of the steam engine will have its steam input interfaces on its North and South edges, which are also its shorter edges.
 
-12. Enable Cursor Mode so that you hold the item freely and from its center. The default rotation of the steam engine will have its steam input interfaces on its North and South edges, which are also its shorter edges.
+12. Move the cursor to the middle North Edge tile of the boiler. You can press K to identify the part of the boiler under the cursor, and the reader should identify the correct tile as the steam output.
 
-13. Move the cursor to the middle North Edge tile of the boiler. You can press K to identify the part of the boiler under the cursor, and the reader should identify the correct tile as the steam output.
+13. Move the cursor West by 1 tile, to the northwest corner of the boiler. Now, the steam engine preview is now vertically aligned with the boiler.
 
-14. Move the cursor North by 3 tiles so that the southern half of the steam engine preview has passed above the boiler and they are now perfectly aligned end to end.
+14. Move the cursor North by 5 tiles so that the full length of the steam engine preview has passed above the boiler and they are now perfectly aligned end to end.
 
 15. Try to place the steam engine. Ideally, this should work. If not, there may be obstacles in the area north of the boiler. You can go there and check with the scanner. You can verify the alignment by seeing if the boiler steam output and the steam engine steam input tiles are side by side.
 
@@ -67,7 +67,7 @@ A single steam engine can produce 900 kilowatts of power, which means that a sma
 
 Extra steps:
 
-18. Later you can add a second steam engine above the first one, since one boiler supports two steam engines. One again with the steam engine in hand, find the northern steam interface at the north edge of the first steam engine. This time the output is also an input, since steam can pass through the engines. Move three tiles north and place the second engine. Make sure it is connected to the electric grid too by placing a small electric pole near it, north of the first electric pole.
+18. Later you can add a second steam engine above the first one, since one boiler supports two steam engines. One again with the steam engine in hand, find the northern steam interface at the north edge of the first steam engine. This time the output is also an input, since steam can pass through the engines. Move one tile west and five tiles north and place the second engine. Make sure it is connected to the electric grid too by placing a small electric pole near it, north of the first electric pole.
 
 19. On a tile directly south of the boiler, place a burner inserter facing south. Below the inserter place a chest so that you can have a large fuel supply in it to feed the boiler. Note that the inserter will not insert more than five units of fuel at a time but will keep refueling the boiler until the chest is empty. Instead of a chest, or leading to the chest, you can also add a transport belt carrying coal from a coal patch.
 
