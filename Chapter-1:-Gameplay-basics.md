@@ -120,15 +120,13 @@ You can query the item currently in hand by pressing Q. You can put it away by p
 
 
 # Deploying items (or building)
-If the item in hand is deployable, the cursor will automatically be trying to place it as a deployed entity and thus be showing a preview of the entity. Note that the graphical previews that appear in cursor mode are sometimes different from the actual previews.
+If the item in hand is deployable, the cursor will automatically be trying to place it as a deployed entity and thus be showing a preview of the entity. Note that the graphical previews that appear in cursor mode are sometimes different from the actual previews. We have added our own drawings to remedy this.
 
 Since you cannot place entities on the tile you stand on, you may need to move out of the way of machines you are trying to place on a precise spot.
 
-In walking mode, if you are facing south or east, the cursor in front of you will hold the top left corner of the entity preview. If you are facing west, it will hold the top right corner. If you are facing north, it will hold the bottom left corner. 
+In cursor mode, the entity preview is always held from the northwest corner. This also true for walking mode when you are facing south or east. If you are facing west, it will hold the north east corner. If you are facing north, it will hold the south west corner. 
 
-It is much easier to precisely place entities when in cursor mode, because you can walk out of the way and just let the cursor drop the item. Pressing K in cursor mode is helpful because it reads out the relative part of the entity that the cursor is over, or reads the coordinates of the cursor, and states the dimensions of the preview object in hand.
-
-If you want to deploy a new entity exactly next to the output of an already-placed entity, cursor mode is again helpful because you can use it to locate the output tile of the already-placed entity and count tiles to place the second entity.
+It is much easier to precisely place entities when in cursor mode, because you can walk out of the way and just let the cursor drop the item. Pressing K in cursor mode is helpful because it reads out the relative part of the entity that the cursor is hovering over. Over empty tiles, it reads the coordinates of the cursor, and states the dimensions of the preview object in hand. You can use this information to align buildings before you place them. Afterward, nudging is an option too for most buildings.
 
 # Build lock mode (available in version 0.3.1 and after)
 If you press CONTROL + B with an item in hand, it will enable build lock mode, where the game will try to build an entity every time the player or cursor is moved. This is useful for when you want to build repeating structures such as pipes or rails. Switching in or out of cursor mode or emptying your hand automatically disables build lock mode, and you can also do so by pressing CONTROL + B again. Note that you cannot use this mode during smooth walking mode.
@@ -136,7 +134,7 @@ If you press CONTROL + B with an item in hand, it will enable build lock mode, w
 # Rotating and nudging
 Some deployed entities can be rotated, such as mining drills. You can rotate the entity preview of an item held in hand by 90 degrees by pressing R. Similarly, you can rotate an entity on the ground by selecting it with the cursor and pressing R. The reader will announce the current rotation of the entity after every press.
 
-To nudge an entity by one tile, select it with the cursor and then press CONTROL + SHIFT + DIRECTION, where the direction is one of W A S D. Note that nudging bypasses normal placement checks and may cause entities to overlap.
+To nudge an entity by one tile, select it with the cursor and then press CONTROL + SHIFT + DIRECTION, where the direction is one of W A S D. Note that nudging bypasses some of the normal building checks and may cause some entities to overlap.
 
 
 # Cursor shortcut 1: The quickbar
