@@ -37,9 +37,17 @@ Select a belt unit and press LEFT BRACKET to open the interface. This will read 
 
 
 # Building tips for transport belts
-If you need a long and straight transport belt, you can stand on the belt start, rotate the belt item in hand to face the direction you want, and then enable build lock mode with CONTROL + B. The belt will be placed on every tile you step off from. While doing this, if you decide to decide direction, make sure to also rotate the item in hand to face the same direction.
+* If you need a long and straight transport belt, you can stand on the belt start, rotate the belt item in hand to face the direction you want, and then enable build lock mode with CONTROL + B. The belt will be placed on every tile you step off from. While doing this, if you decide to decide direction, make sure to also rotate the item in hand to face the same direction.
 
-If you want to build a belt corner or sideloading junction, building in cursor mode makes it much easier to keep track of which unit is where on the ground. In version 0.4, we added belt junction information to the belt building preview as well.
+* If you want to build a belt corner or sideloading junction, building in cursor mode makes it much easier to keep track of which unit is where on the ground. In version 0.4, we added belt junction information to the belt building preview as well.
+
+* You can guarantee lanes not mixing on a belt if you used no sideloading and be careful about where inserters deposit onto the belt.
+
+* You can use sideloading to guarantee that items on a belt end up on a particular lane. While the nearer lane is easy to pour onto directly, you can reach the further lane by using some inserters, which will place only onto the further lane.
+
+* You can do sophisticated item management with belts when you use inserters and splitters and chests.
 
 
 # [Next page: "Chapter 6: Fluid handling part 1: Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6%3A-Fluid-handling-part-1%3A-Fluid-behavior-and-pipes)
+
+# [See also: Chapter 10: Transport belts part 2: Underground belts and splitters](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10%3A-Transport-belts-part-2%3A-Underground-belts-and-splitters)
