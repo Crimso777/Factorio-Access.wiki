@@ -37,6 +37,25 @@ For information about how to install the mod and a summary of the controls, read
 
 For information about the game itself and mod features, this wiki is a source written specifically for players without sight. As an alternate information source, you can use the [official Factorio wiki](https://wiki.factorio.com/). You can also join us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP) to ask questions.
 
+# Frequently Asked Questions
+Q: What is the development timeline? A: Development is slow overall due to the time constraints of our volunteers but we aim to have at least partial support for all main features before the middle of 2024.
+
+Q: Do I have to pay to use the mod? A: The mod is and always will be free. The game itself costs $35 on [Factorio.com](https://github.com/LevFendi/Factorio-Access/blob/main/www.factorio.com) and prices can vary per country on Steam.
+
+Q: Does this mod work with the steam version? 
+A: Not yet, however if you buy the game on Steam or another seller, you can use your product key to redeem the standalone version on factorio.com
+
+Q: Does this mod work with the demo? 
+A: No, in fact no mods work with the demo.
+
+Q: Can this mod run the game's tutorials? 
+A: No, but there is in-game help via item descriptions, while this page, our own wiki, and the official wiki can provide info and guidance. The mod now also comes with demo maps that show working systems.
+
+Q: My game crashed, what gives? 
+A: This mod is currently still in early access. Bugs are normal and expected. Please post about it in the issues channel of Discord. Autosave should generally restore your progress.
+
+Q: Can I contribute to this project? 
+A: Generally, playtesting and feedback from players is always welcome. You can also make suggestions for or assist in writing our wiki pages. Coding assistance from experienced modders would be appreciated. You can talk to us on Discord to discuss details.
 
 # Wiki chapters overview
 
