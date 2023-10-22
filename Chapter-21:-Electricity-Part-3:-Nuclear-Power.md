@@ -51,4 +51,10 @@ A steam turbine is a super steam engine. It has the same size and pipe layout, b
 * 40MW with a single reactor requires: 4 electric mining drills, 1 centrifuge, 1 reactor, 4 heat exchangers, and 7 steam turbines.
 * 160MW with a reactor pair requires: 8 electric mining drills, 2 centrifuges, 2 reactors, 16 heat exchangers, and 28 steam turbines.
 
+# Nuclear fuel reprocessing
+Nuclear fuel reprocessing is a recipe for centrifuges that allows you to recover some uranium-238 from used up uranium fuel cells. To start using this recipe, you need to unlock a production science technology with the same name. The recipe is useful because there is not much else you can do with the used up fuel cells and it decreases the need to do more mining. 
+
+# Kovarex Enrichment Process
+This centrifuge recipe is expensive to unlock with production science technology but it is quite useful. It allows you to convert some uranium-238 into uranium-235 so that you can get more of the rare uranium faster. However, to start using this recipe you need a stock pile of fourty units of uranium-235, which are used to make the recipe work and are refunded when the crafting cycle finishes. Kovarex enrichment is not necessary in order to do nuclear power, but it makes it a lot easier to support a large number of nuclear reactors.
+
 # [Next Page: None yet]()
