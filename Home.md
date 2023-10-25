@@ -68,3 +68,5 @@ In addition, we have some non-chapter pages that cover other information about t
 # [See also 2: Early Game Milestones](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
 # [See also 3: Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
 # [See also 4: Demo Maps](https://github.com/Crimso777/Factorio-Access/wiki/Demo-Maps)
+# [Link to Beta Main Page](https://github.com/LevFendi/Factorio-Access/)
+# [Link to Mod Main Page](https://github.com/Crimso777/Factorio-Access/)
