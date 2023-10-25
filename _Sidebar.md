@@ -55,3 +55,7 @@
 [[Chapter 22: Armor Equipment and Guns]]
 
 [[Chapter X: Future topics]]
+
+[Beta Main Page](https://github.com/LevFendi/Factorio-Access/)
+
+[Mod Main Page](https://github.com/Crimso777/Factorio-Access/)
