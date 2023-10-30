@@ -51,6 +51,11 @@ A steam turbine is a super steam engine. It has the same size and pipe layout, b
 * 40MW with a single reactor requires: 4 electric mining drills, 1 centrifuge, 1 reactor, 4 heat exchangers, and 7 steam turbines.
 * 160MW with a reactor pair requires: 8 electric mining drills, 2 centrifuges, 2 reactors, 16 heat exchangers, and 28 steam turbines.
 
+# Technique: Easy nuclear power plant layout: Columns
+A very easy way to design a nuclear plant is to put down all the elements in columns from left to right. For example, let's demonstrate with a single reactor, 40 megawatt nuclear plant. On the first column you have the reactor, which you can feed and empty with inserters and chests. On the second column you have a heat pipe that runs along the side of the reactor and is about 13 tiles long. On the third column you have 4 heat exchangers placed side by side, but it is good to have a gap of 1 tile between each of them so that you can fit electric poles. As the fourth column, you can place two steam turbines end to end, at the output of each heat exchanger. Finally, add electric poles to reach every steam turbine and add a water source to the heat exchanger row and your power plant is ready to go! Optionally, add a 5th column of storage tanks after the heat turbines so that you can store steam to partially prevent the reactor from overheating and wasting fuel.
+
+This design is not practical for a reactor group bigger than 1 by 3.
+
 # Nuclear fuel reprocessing
 Nuclear fuel reprocessing is a recipe for centrifuges that allows you to recover some uranium-238 from used up uranium fuel cells. To start using this recipe, you need to unlock a production science technology with the same name. The recipe is useful because there is not much else you can do with the used up fuel cells and it decreases the need to do more mining. 
 
