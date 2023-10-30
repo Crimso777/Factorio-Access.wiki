@@ -1,15 +1,15 @@
 # Factorio Access Unique Features
-Some features of the Factorio Access mod are unique to it. In general, the mod design aims to keep the experience as vanilla as possible and so these unique features are meant to be alternatives to the vanilla features that depend on vision. Vanilla Factorio players may have trouble following Factorio Access players as they use these features because they are not accompanied by visual interfaces. All such unique features are or will be listed and explained on this page. 
+Some features of the Factorio Access mod are unique to it. In general, the mod design aims to keep the experience as vanilla as possible and so these unique features are meant to be alternatives to the vanilla features that depend on vision. All such unique features are or will be listed and explained on this page. Note that some of these features have custom sounds and visualizations of their own so that they can be identified more easily.
 
 # General
 ## Custom Factorio Launcher
 Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports map creation, savegame loading, and multiplayer setup. It is smoother to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher also facilitates the in-game vocalizer.
 
 ## Extra item info
-Pressing the L key when examining an item in the character menu reads a short description of it. This feature is thanks to the team writing and integrating the short descriptions for every item. The feature is meant to provide the kind of information that is normally obtained through visual observation.
+Pressing the L key when examining an item in the character menu reads a short description of it. This feature is thanks to the team writing and integrating the short descriptions for every item. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior.
 
 ## Universal belt immunity
-This feature make players not get moved by belts by default. The mod relies on the player location being fixed for some of its features. Also, this change prevents the unnecessary confusion related to being moved by a belt that you did not notice.
+This feature make players not get moved by belts by default instead of doing it using special in game equipment. The mod relies on the player location being constant for some of its features. Also, this change prevents the unnecessary confusion related to being moved by a belt that you did not notice.
 
 ## Walking over pipes and under single-tile electric poles.
 Walking on pipes is already a feature in some popular Factorio mods, and it saves the player from a lot of trouble when building pipe systems. We believe that this mod would greatly benefit from it too. Meanwhile, walking past one-tile electric poles is already possible in smooth walking mode and so we wanted to make it easy to do in every walking mode.
