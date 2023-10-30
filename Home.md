@@ -1,20 +1,22 @@
 # Wiki intro
 
-Welcome to the Factorio Access wiki! This wiki is being written by the mod developers to introduce the game from the context of the mod. Like the mod, the wiki is a work in progress but we aim to include pages for everything supported in the game as we add it. 
+Welcome to the Factorio Access wiki! This wiki is being written by the mod developers to introduce the game in the context of the mod. Like the mod, the wiki is a work in progress but we aim to include pages for everything supported in the game. 
 
-This wiki home page offers an overview about the game, the mod, and the wiki. You can navigate between wiki entries by jumping between headings on the pages, and you can navigate between pages using the links on page or from the contents table on the right hand sidebar. The first twelve wiki chapters are written in the order of encountering their topics in the game, while later chapters are a little more mixed because the game progression becomes less linear and we have been adding new pages as we bring support to new features.
+This wiki home page offers an overview about the game, the mod, and the wiki. You can navigate between wiki entries by jumping between headings on the pages, and you can navigate between pages using the links on page or from the contents table on the right hand sidebar. The first twelve wiki chapters are written in the order of encountering their topics in the game, while later chapters are a little more mixed because the game progression becomes less linear and we have been adding new pages as we bring support to new features our of order.
 
 
 # Factorio intro
 
-Factorio is a game where you build your own factory piece by piece. You assume the role of an engineer whose spaceship has crashlanded onto an alien planet called Nauvis. There are various ores, trees, rocks, and lakes around you. In addition, sometimes there are dispersed communities of large alien ground insects collectively known as “biters”.
+Factorio is a game where you build your own factory piece by piece. You assume the role of an engineer whose spaceship has crashlanded onto an alien planet called Nauvis. There are various natural resources like ores, trees, rocks, and lakes around you. In addition, sometimes there are dispersed communities of large alien ground insects collectively known as “biters”.
 
-Your ultimate goal is to build yourself a new rocket so that you can leave the planet. However, your engineering database does not have the technology available for building a rocket. In fact, you have hardly any technologies available to you at all! Therefore, you will first have to set up some self-sufficient research labs and unlock all the technologies you need, one by one.
+Your ultimate goal is to build yourself a new rocket so that you can leave the planet. However, your engineering database is missing the technology available for building a rocket. In fact, you have hardly any technologies available to you at all! Therefore, you will first have to set up some self-sufficient research labs and unlock all the technologies you need, while you gather and process the resources you need for that.
 
-The good news is that you are a very skilled engineer who can craft a lot of things quickly by hand, and you also know enough basic crafting recipes to get your first lab running.
+The good news is that you are a very skilled engineer who can craft a lot of things quickly by hand, and you also know enough basic crafting recipes to get your first few machines up and running. The first thing you will need to do is to mine some resources by hand and start smelting up some metals. You can have coal-burning machines that you can use to acquire more coal in a self-sufficient way. Later you can build your first electric power system, which will support your first research labs. As you do research, you will unlock new technologies that will help you branch out your production abilities and automate further research.
 
-The first thing you will need to do is to mine some metals and start smelting them. You have some fuel burning machines available to you at the start, and a steady coal supply would be useful. You will need to gather some resources and do some crafting by hand. This way you can build your first electric power system, which will support your first research labs. As you do research, you will unlock new technologies that will help you automate the production of further research, and other technologies that will unlock new mechanics.
+Factorio is played from a top-down perspective on a mostly flat two dimensional world. Especially when enemies are in peaceful mode or are turned off, you can play the game at your own pace, and gradually you put together sprawling systems that do tons of cool things all by themselves. The game has very good sound design, but it also has a lot of features that rely on vision, which is where the Factorio Access mod comes in.
 
+# Factorio Access intro
+Factorio Access is a free and open source modification that reads the world and behavior inside Factorio so that it can be played without needing any sight at all. The mod is written using the official Factorio modding API, which allows us to access most of its features with ease. The mod follows a philosophy of keeping the original experience of the game as much as possible, and so the focus primarily is to give information that would usually be provided visually, while you do the building and planning and everything else the same way. The mod also has some unique features, but each of them is meant substitutes for a vision based feature . You can read more about these in the Unique Features page.
 
 # Mod accessibility overview - October 2023
 
