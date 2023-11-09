@@ -1,0 +1,19 @@
+# About other mods
+The Factorio community has created many mods using the API tools used to build the Access mod. Most of these mods are likely to require writing additional code to make accessible or may have code that is incompatible with the Access mod unless we make big changes. This makes supporting other mods a low priority for us while some key parts of the main game still need to be made more accessible. 
+
+However, a few mods require little or no additions to make compatible and are also already useful in Factorio Access. On this page we are putting together a working list of them. For now, we only have AAI Containers & Warehouses.
+
+# AAI Containers & Warehouses 
+A mod by Earendel. A set of containers in the Factorio style with multiple options for inventory sizes. They are bigger in size and capacity than regular chests. They require steel and sometimes concrete and circuits concrete to make and they are researched individually.
+
+# How to install a compatible mod
+1. Download the zip file for this mod from our compatible mods folder linked below.
+2. Unzip the file to get a single folder that contains all the mod content.
+3. Move this folder into the "mods" folder under the main Factorio folder. It will be placed next to the FactorioAccess folder that is sitting in here.
+
+# Removing a mod
+You can remove a mod by deleting its folder, but this will also delete the modded content from your save game. It might also damage your save game if the mod is complex and changes a lot of things when installed.
+
+# [Compatible mods download page (Click here)](https://drive.google.com/drive/folders/1iQZDan_CWOuCy7YPEr68tjZWh301ropt?usp=drive_link)
+
+# [Return to Homepage](https://github.com/Crimso777/Factorio-Access/wiki)
