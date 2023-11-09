@@ -4,7 +4,7 @@ The Factorio community has created many mods using the API tools used to build t
 However, a few mods require little or no additions to make compatible and are also already useful in Factorio Access. On this page we are putting together a working list of them. For now, we only have AAI Containers & Warehouses.
 
 # AAI Containers & Warehouses 
-A mod by Earendel. A set of containers in the Factorio style with multiple options for inventory sizes. They are bigger in size and capacity than regular chests. They require steel and sometimes concrete and circuits concrete to make and they are researched individually.
+A mod by Earendel. A set of containers in the Factorio style with multiple options for inventory sizes. They are bigger in size and capacity than regular chests. They require steel and sometimes concrete and circuits to craft them, and they are researched individually.
 
 # How to install a compatible mod
 1. Download the zip file for this mod from our compatible mods folder linked below.
