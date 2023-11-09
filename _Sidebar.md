@@ -8,6 +8,8 @@
 
 [[Factorio Access Unique Features]]
 
+[[Compatible Other Mods]]
+
 [[Demo Maps]]
 
 [[Chapter 1: Gameplay basics]]
