@@ -7,8 +7,8 @@ However, a few mods require little or no additions to make compatible and are al
 A mod by Earendel. A set of containers in the Factorio style with multiple options for inventory sizes. They are bigger in size and capacity than regular chests. They require steel and sometimes concrete and circuits to craft them, and they are researched individually.
 
 # How to install a compatible mod
-1. Download the zip file for this mod from our compatible mods folder linked below.
-2. Unzip the file to get a single folder that contains all the mod content.
+1. Download the zip file for this mod from our compatible mods download page linked below.
+2. Unzip the file to get a single folder that contains all of the mod's content.
 3. Move this folder into the "mods" folder under the main Factorio folder. It will be placed next to the FactorioAccess folder that is sitting in here.
 
 # Removing a mod
