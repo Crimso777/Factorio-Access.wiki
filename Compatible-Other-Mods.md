@@ -8,7 +8,7 @@ However, a few mods require little or no additions to make compatible and are al
 By Earendel. A set of containers in the Factorio style with multiple options for inventory sizes. They are bigger in size and capacity than regular chests. They require steel and sometimes concrete and circuits to craft them, and they are researched individually.
 
 ## AAI Loaders
-By Earendel. These machines are added to the end of a transport belt and they load them into a machine or chest or train wagon at full speed. The currently available version is expensive to craft but it works without maintenance or power costs.
+By Earendel. These machines are added to the end of a transport belt and they load them into a machine or chest or train wagon at full speed. The currently available version is expensive to craft but it works without maintenance or power costs. Note that a bug related to this mod will be resolved in Beta 0.4.6.
 
 ## Void Chest Plus
 By Optera. Everything you move into this chest either by hand or via inserters is gone forever. Useful for getting rid of unwanted byproducts.
