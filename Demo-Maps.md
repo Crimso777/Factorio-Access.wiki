@@ -27,7 +27,7 @@ This map uses the same geography as Map 1 but a Main Bus base has been built ins
 This description will be extended.
 
 # Demo Map 3: More Systems
-* Work in progress!
+* This is an extended version of Map 1. This is a demo map with nuclear power, rocket silo, advanced oil processing, and other stuff. Assembling machines are not to scale and some science packs and items were obtained by cheats. The point of the map is to show working examples of the systems.
 
 # [Map download page link (Click here)](https://drive.google.com/drive/folders/1g3ILlCV3rBsMPf767YXrRRk25iXP8WVA?usp=sharing)
 
