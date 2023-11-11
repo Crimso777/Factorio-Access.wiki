@@ -1,10 +1,18 @@
 # About other mods
 The Factorio community has created many mods using the API tools used to build the Access mod. Most of these mods are likely to require writing additional code to make accessible or may have code that is incompatible with the Access mod unless we make big changes. This makes supporting other mods a low priority for us while some key parts of the main game still need to be made more accessible. 
 
-However, a few mods require little or no additions to make compatible and are also already useful in Factorio Access. On this page we are putting together a working list of them. For now, we only have AAI Containers & Warehouses.
+However, a few mods require little or no additions to make compatible and are also already useful in Factorio Access. On this page we are putting together a working list of them. 
 
-# AAI Containers & Warehouses 
-A mod by Earendel. A set of containers in the Factorio style with multiple options for inventory sizes. They are bigger in size and capacity than regular chests. They require steel and sometimes concrete and circuits to craft them, and they are researched individually.
+# List of Compatible Mods
+## AAI Containers & Warehouses 
+By Earendel. A set of containers in the Factorio style with multiple options for inventory sizes. They are bigger in size and capacity than regular chests. They require steel and sometimes concrete and circuits to craft them, and they are researched individually.
+
+## AAI Loaders
+By Earendel. These machines are added to the end of a transport belt and they load them into a machine or chest or train wagon at full speed. The currently available version is expensive to craft but it works without maintenance or power costs.
+
+## Void Chest Plus
+By Optera. Everything you move into this chest either by hand or via inserters is gone forever. Useful for getting rid of unwanted byproducts.
+
 
 # How to install a compatible mod
 1. Download the zip file for this mod from our compatible mods download page linked below.
