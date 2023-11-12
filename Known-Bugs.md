@@ -1,4 +1,4 @@
-This page is for keeping an occasionally updated list of known bugs or issues. This will help to explain unexpected behavior and keep track of things to fix or improve.
+This page is for keeping an occasionally updated list of known bugs or issues (for the Beta version). This will help to explain unexpected behavior and keep track of things to fix or improve.
 
 - Nudging bugs
   * Nudged buildings might illegally overlap with each other.
