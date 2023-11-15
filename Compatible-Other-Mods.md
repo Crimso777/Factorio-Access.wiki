@@ -16,11 +16,11 @@ By Optera. Everything you move into this chest either by hand or via inserters i
 
 # How to install a compatible mod
 1. Download the zip file for this mod from our compatible mods download page linked below.
-2. Unzip the file to get a single folder that contains all of the mod's content.
-3. Move this folder into the "mods" folder under the main Factorio folder. It will be placed next to the FactorioAccess folder that is sitting in here.
+2. Move this zip file into the "mods" folder under the main Factorio folder. It will be placed next to the FactorioAccess folder that is sitting in here.
+3. All done!
 
 # Removing a mod
-You can remove a mod by deleting its folder, but this will also delete the modded content from your save game. It might also damage your save game if the mod is complex and changes a lot of things when installed.
+You can remove a mod by deleting its zip file, but this will also delete the modded content from your save game. It might also damage your save game if the mod is complex and changes a lot of things when installed.
 
 # [Compatible mods download page (Click here)](https://drive.google.com/drive/folders/1iQZDan_CWOuCy7YPEr68tjZWh301ropt?usp=drive_link)
 
