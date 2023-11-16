@@ -2,15 +2,15 @@
 
 [[Home]]
 
+[[Factorio Access Unique Features]]
+
+[[Demo Maps]]
+
 [[Optional preset map: Compass Valley]]
 
 [[Early Game Milestones]]
 
-[[Factorio Access Unique Features]]
-
 [[Compatible Other Mods]]
-
-[[Demo Maps]]
 
 [[Known Bugs]]
 
