@@ -67,12 +67,14 @@ Chapters 1 and 2 introduce the basics of the game such as how inventories work, 
 
 In addition, we have some non-chapter pages that cover other information about the mod, such as our recommended map called Conpass Valley, or pages that discuss early game milestones, example maps, and unique features of the mod.
 
-# [Start main pages: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
-# [See also 1: Optional preset map: Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map:-Compass-Valley)
-# [See also 2: Early Game Milestones](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
-# [See also 3: Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
-# [See also 4: Demo Maps](https://github.com/Crimso777/Factorio-Access/wiki/Demo-Maps)
-# [See also 5: Compatible Other Mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
-# [See also 6: Known Bugs](https://github.com/Crimso777/Factorio-Access/wiki/Known-Bugs)
+# [Start main chapters: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
+
+# See also
+## [A1: Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
+## [A2: Optional preset map: Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map:-Compass-Valley)
+## [A3: Demo Maps](https://github.com/Crimso777/Factorio-Access/wiki/Demo-Maps)
+## [A4: Early Game Milestones](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
+## [A5: Compatible Other Mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
+## [A6: Known Bugs](https://github.com/Crimso777/Factorio-Access/wiki/Known-Bugs)
 # [Link to Beta Main Page](https://github.com/LevFendi/Factorio-Access/)
 # [Link to Mod Main Page](https://github.com/Crimso777/Factorio-Access/)
