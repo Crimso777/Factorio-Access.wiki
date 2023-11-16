@@ -4,9 +4,9 @@
 
 [[Factorio Access Unique Features]]
 
-[[Demo Maps]]
-
 [[Optional preset map: Compass Valley]]
+
+[[Demo Maps]]
 
 [[Early Game Milestones]]
 
