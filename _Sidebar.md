@@ -12,6 +12,8 @@
 
 [[Demo Maps]]
 
+[[Known Bugs]]
+
 [[Chapter 1: Gameplay basics]]
 
 [[Chapter 2: Resources and mining]]
