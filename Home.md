@@ -20,6 +20,8 @@ Factorio Access is a free and open source modification that reads the world and 
 
 The mod is also steadily developing its support for multiplayer and it is being designed to be versatile so that players with different levels of vision can enjoy playing together seamlessly. 
 
+The mod has the main version that has development on pause and the beta version that has ongoing development.
+
 # Mod accessibility overview - November 2023
 
 In the beta release of version 0.4, all of the gameplay basics are accessible and you are able to complete the main objective of launching rockets. Work still needs to be done in order to include some optional but iconic features of the game as well as increasing quality of life. Here are more details:
@@ -70,7 +72,7 @@ In addition, we have some non-chapter pages that cover other information about t
 
 # [Start main chapters: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
 
-# See also
+# Other Wiki Pages List
 ## [A1: Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
 ## [A2: Optional preset map: Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map:-Compass-Valley)
 ## [A3: Demo Maps](https://github.com/Crimso777/Factorio-Access/wiki/Demo-Maps)
