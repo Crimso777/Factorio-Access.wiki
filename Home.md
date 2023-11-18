@@ -16,23 +16,24 @@ The good news is that you are a very skilled engineer who can craft a lot of thi
 Factorio is played from a top-down perspective on a mostly flat two dimensional world. Especially when enemies are in peaceful mode or are turned off, you can play the game at your own pace, and gradually you put together sprawling systems that do tons of cool things all by themselves. The game has very good sound design, but it also has a lot of features that rely on vision, which is where the Factorio Access mod comes in.
 
 # Factorio Access intro
-Factorio Access is a free and open source modification that reads the world and behavior inside Factorio so that it can be played without needing any sight at all. The mod is written using the official Factorio modding API, which allows us to access most of its features with ease. The mod follows a philosophy of keeping the original experience of the game as much as possible, and so the focus primarily is to give information that would usually be provided visually, while you do the building and planning as usual. The mod also has some unique features, but they are meant to be alternatives to the vanilla features that are dependent on vision. You can read more about these in the Unique Features page.
+Factorio Access is a free and open source modification that reads the world and behavior inside Factorio so that it can be played without needing any sight at all. The mod is written using the official Factorio modding API, which allows us to access most of its features with ease. The mod follows a philosophy of keeping the original experience of the game as much as possible, and so the focus primarily is to give information that would usually be provided visually, while you do the building and planning as usual. The mod also has some unique features, but they are meant to be alternatives to the vanilla features that are dependent on vision. You can read more about these in the Unique Features page ([click here](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)).
 
 The mod is also steadily developing its support for multiplayer and it is being designed to be versatile so that players with different levels of vision can enjoy playing together seamlessly. 
 
-# Mod accessibility overview - October 2023
+# Mod accessibility overview - November 2023
 
-In the beta release of version 0.4, all of the gameplay basics are accessible and you are able to complete the main objective of the game. Work still needs to be done in order to include some optional but iconic features of the game as well as increasing quality of life and supporting multiplayer mode. Here are more details:
+In the beta release of version 0.4, all of the gameplay basics are accessible and you are able to complete the main objective of launching rockets. Work still needs to be done in order to include some optional but iconic features of the game as well as increasing quality of life. Here are more details:
 * All basic gameplay features are supported. Examples: navigation, crafting, building, and research.
 * Most features work the same way they do in Vanilla Factorio while the mod simply assists by providing contextual information.
-* Some features are well-supported via tools unique to the mod that are alternatives to vision-based interfaces. Examples: Scanner tool, transport belt analyzer. See the Wiki page for Unique Features for more information.
+* Some features are well-supported via tools unique to the mod that are alternatives to vision-based interfaces. Examples: Scanner tool, transport belt analyzer. See the Wiki page for Unique Features for more information ([click here](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)).
 * Some features are technically playable or partially supported but they need more work: Examples: Combat, train scheduling, multiplayer mode.
-* Some features are not yet playable but we are planning/working to add support for them. Examples: Flying robots.
+* Some features are not yet playable but we are planning/working to add support for them. Examples: Flying robots, achievements, circuit networks, blueprints.
+* In terms of compatibility with other mods, most mods require additional work to make compatible and accessible, but we have started a list of compatible mods that were tested and working with little or no preparation ([click here](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods).
 
 
 # Mod development overview
 
-Development of the mod is slow overall because the team is only a handful of part-time volunteers. We work in parallel on improving the core gameplay, adding support for new features, and fixing bugs. Recent versions of the mod are coming out as the beta version because we are releasing it without every key developer reviewing it due to time constraints. Player feedback is highly appreciated so that we can steer the development accordingly. You can discuss the game with us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP).
+Development of the mod is slow overall because the team is only a handful of part-time volunteers. We work in parallel on improving the core gameplay, adding support for new features, and fixing bugs. Recent versions of the mod are coming out as the beta version because we are releasing it without all key developers reviewing it due to time constraints. Player feedback is highly appreciated so that we can steer the development accordingly. You can discuss the game with us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP).
 
 
 # Information sources overview
@@ -44,7 +45,7 @@ For information about the game itself and mod features, this wiki is a source wr
 # Frequently Asked Questions
 Q: What is the development timeline? A: Development is slow overall due to the time constraints of our volunteers but we aim to have at least partial support for all main features before the middle of 2024.
 
-Q: Do I have to pay to use the mod? A: The mod is and always will be free. The game itself costs $35 on [Factorio.com](https://github.com/LevFendi/Factorio-Access/blob/main/www.factorio.com) and prices can vary per country on Steam.
+Q: Do I have to pay to use the mod? A: The mod is and always will be free. The game itself costs $35 on [Factorio.com](https://github.com/LevFendi/Factorio-Access/blob/main/www.factorio.com) and prices can vary per country on Steam. The game is also found on GOG and Humble Bundle.
 
 Q: Does this mod work with the steam version? 
 A: Not yet, however if you buy the game on Steam or another seller, you can use your product key to redeem the standalone version on factorio.com
