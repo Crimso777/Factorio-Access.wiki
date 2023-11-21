@@ -35,34 +35,19 @@ In the beta release of version 0.4, all of the gameplay basics are accessible an
 
 # Mod development overview
 
-Development of the mod is slow overall because the team is only a handful of part-time volunteers. We work in parallel on improving the core gameplay, adding support for new features, and fixing bugs. Recent versions of the mod are coming out as the beta version because we are releasing it without all key developers reviewing it due to time constraints. Player feedback is highly appreciated so that we can steer the development accordingly. You can discuss the game with us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP).
+Overall, updates happen a bit irregularly because the development team is a handful of volunteers contributing in our free time. We work in parallel on improving the core gameplay, adding support for new features, and fixing bugs. 
+
+The Beta branch is currently the leading branch for ongoing development. The beta state is because we are releasing the mod without all key developers reviewing it due to time constraints, but this branch has now matured enough to function as the new main branch. 
+
+In the mod development process, player feedback is highly appreciated so that we can steer the development accordingly. You can discuss the game with us on the [Factorio Access Discord server](https://discord.gg/Uw7BdZ8bFR).
 
 
 # Information sources overview
+In game, you can get description information about most items and entities by selecting them with the cursor and pressing L (by default). In addition, the default save games list includes demo maps that show various systems in action.
 
 For information about how to install the mod and a summary of the controls, read the [readme page](https://github.com/Crimso777/Factorio-Access#readme). To learn about updates and changes, read the [change log](https://github.com/Crimso777/Factorio-Access/blob/main/CHANGES.md). Note that the beta version has its own [readme page](https://github.com/LevFendi/Factorio-Access) and [changes page](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md).
 
-For information about the game itself and mod features, this wiki is a source written specifically for players without sight. As an alternate information source, you can use the [official Factorio wiki](https://wiki.factorio.com/). You can also join us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP) to ask questions.
-
-# Frequently Asked Questions
-Q: What is the development timeline? A: Development is slow overall due to the time constraints of our volunteers but we aim to have at least partial support for all main features before the middle of 2024.
-
-Q: Do I have to pay to use the mod? A: The mod is and always will be free. The game itself costs $35 on [Factorio.com](https://github.com/LevFendi/Factorio-Access/blob/main/www.factorio.com) and prices can vary per country on Steam. The game is also found on GOG and Humble Bundle.
-
-Q: Does this mod work with the steam version? 
-A: Not yet, however if you buy the game on Steam or another seller, you can use your product key to redeem the standalone version on factorio.com
-
-Q: Does this mod work with the demo? 
-A: No, in fact no mods work with the demo.
-
-Q: Can this mod run the game's tutorials? 
-A: No, but there is in-game help via item descriptions, while this page, our own wiki, and the official wiki can provide info and guidance. The mod now also comes with demo maps that show working systems.
-
-Q: My game crashed, what gives? 
-A: This mod is currently still in early access. Bugs are normal and expected. Please post about it in the issues channel of Discord. Autosave should generally restore your progress.
-
-Q: Can I contribute to this project? 
-A: Generally, playtesting and feedback from players is always welcome. You can also make suggestions for or assist in writing our wiki pages. Coding assistance from experienced modders would be appreciated. You can talk to us on Discord to discuss details.
+For information about the game itself and mod features, this wiki is a source written specifically for players without sight. As an alternate information source, you can use the [official Factorio wiki](https://wiki.factorio.com/). For live help and discussion, you can join us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP) to ask questions. Furthermore, Factorio's official forums, official discord server, and official subreddit are all good places for discussing the game. 
 
 # Wiki chapters overview
 
@@ -70,14 +55,109 @@ Chapters 1 and 2 introduce the basics of the game such as how inventories work, 
 
 In addition, we have some non-chapter pages that cover other information about the mod, such as our recommended map called Conpass Valley, or pages that discuss early game milestones, example maps, and unique features of the mod.
 
-# [Start main chapters: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
-
-# Other Wiki Pages List
+# Other wiki / main pages list
 ## [A1: Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
 ## [A2: Optional preset map: Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map:-Compass-Valley)
 ## [A3: Demo Maps](https://github.com/Crimso777/Factorio-Access/wiki/Demo-Maps)
 ## [A4: Early Game Milestones](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
 ## [A5: Compatible Other Mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
 ## [A6: Known Bugs](https://github.com/Crimso777/Factorio-Access/wiki/Known-Bugs)
-# [Link to Beta Main Page](https://github.com/LevFendi/Factorio-Access/)
-# [Link to Mod Main Page](https://github.com/Crimso777/Factorio-Access/)
+## [Beta Main Page, including controls and install instructions](https://github.com/LevFendi/Factorio-Access/)
+## [Original Mod Main Page, now outdated for Beta players](https://github.com/Crimso777/Factorio-Access/)
+
+# Frequently Asked Questions
+## Questions before you start playing
+
+### Do I have to pay to use the mod?
+The mod is and always will be free. The game itself costs $35 on [Factorio.com](https://github.com/LevFendi/Factorio-Access/blob/main/www.factorio.com). The game is also sold on Steam and on GOG and on Humble Bundle. You are able to use your steam account to login at Factorio.com and download the standalone version of the game.
+
+### Which versions of the game are supported?
+The mod works only for the Windows version of Factorio. It supports the latest update of Factorio 1.1. 
+
+### How do I install Factorio and the Access mod?
+See the instructions on the [readme page, here](https://github.com/LevFendi/Factorio-Access/).
+
+### Can I play from Steam?
+We recommend playing on the standalone version but we have added support for the Steam version recently. You need to modify the Steam settings in order to run the game. 
+
+To do this, first you need to install the mod release contents into the Steam-installed Factorio version's folder (%AppData%/Factorio). Next, run the mod's own launcher exe application to get a configuration text string that you need to copy. You then go to the properties menu for Factorio in the Steam Library. Under the general section there is the text field for Launch Options. You paste the string here and the game should then be ready for playing.
+
+### Does the mod work with the free demo of the game?
+No, in fact no mods work with the demo. On the other hand, Steam has a refund policy where you can get a refund for the game for any reason, with the conditions that you play for less than two hours in total and apply within two weeks of purchasing the game. Read more about it on Steam's [info page.](https://store.steampowered.com/steam_refunds)
+
+### What are the minimum computer requirements?
+The minimum system requirements is a 64-bit system with 4GB of RAM, DirectX 10.1 capable GPU with 512MB VRAM, dual core 3GHz processor, and at least 3GB of disk space. Generally speaking, Factorio is a very optimized game and it runs very decently on a medium grade PC, especially with the lowered graphics settings.
+
+### How do I start the game and the mod?
+To run the mod after you install it, launch it using the launcher exe file. This will open the launcher menu, which opens by saying "Hello Factorio". You can navigate the launcher menu by entering the line number you want to go to for each menu page. Depending on your choices in the launcher menu, the game will begin to run. After you exit the game, the launcher remains open and is exited separately.
+
+## Questions about gameplay
+
+### How much of the game is accessible right now?
+All basic features of the game are supported and you currently can complete the main objective of building and launching a rocket. However, some iconic optional features have partial or incomplete support. See the relevant section on this page for more details.
+
+### How does the accessible experience differ from the vanilla experience?
+The mod follows a philosophy of preserving the vanilla experience as much as possible. Therefore in general its role is to simply provide information about the world the same way visual cues and menus do. The mod also offers some unique features of its own. For more about this see the [unique features page.](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features).
+
+### What are some of the unique challenges described by sightless players?
+Because the game is focused on building machines across the world according to specific rules, players have noted that the game requires keeping mental maps or using other techniques to remember what you have built where. In addition, some patience is needed with bugs or underdeveloped features, but we have been steadily improving things thanks to feedback and continuous efforts.
+
+### How does playing with the mod work for a sighted player?
+For sighted players who prefer the vanilla experience, we have added Vanilla Mode (toggled using CONTROL + ALT + V by default). This mode is almost the same as the vanilla experience. The main difference is that many keyboard shortcuts do not work because they are still reserved for the mod functions. The other big difference is that you are restricted to rotating items in hand using SHIFT + R.
+
+### Does the mod work with the tutorials inside the game?
+No, but the mod offers its own type of tutorial content. For example, we have the demo maps, which show systems at work that you can examine. We also added in-game descriptions to most items and entities that you can check by pressing L (by default).
+
+### Where can I find help or just more info about the game?
+This wiki is a source written by the mod team specifically for the mod players. For other options, check this page's section above called "Information sources overview".
+
+### Does the mod work alongside other mods?
+In general, working alongside other mods requires the other mods to be both compatible with our mod's code and accessible for the players. For most mods, we prefer to work on supporting them after we have finished adding support for the main game. However, some mods are found to be compatible and accessible with little or no effort required. We are adding such mods to our page for [compatible other mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
+
+### Does the mod support multiplayer?
+Multiplayer gameplay is supported if all players install the same mods including this one. The Vanilla Mode setting allows for players with different levels of vision to play together with more ease. Connecting via LAN is well supported for players within the same LAN, such as the same building. Connecting via the internet is possible but difficult to setup due to matchmaking server issues: You either have to use the original graphical interface or set up port forwarding. 
+
+### Does the mod support multiple languages?
+Factorio itself supports several languages but the mod's language is mostly hardcoded in English. We are adding early-stage basic support for localization. Later on we will make localization more extensive and ask for help from volunteer translators.
+
+
+## Questions about mod development and support
+
+### I found a bug. What can I do about it?
+We appreciate bug reports from players, especially if you can reproduce the bug. Please get in contact on the Discord server, ideally on the channel for issues.
+
+### My game is crashing. What can I do about it?
+Some bugs will make the game crash, which can be identified by all sound cutting out. We are doing our best to keep these to a minimum by testing before releases. Autosave should generally prevent you from losing too much progress. Please get in contact on the Discord server to report the crash, ideally on the channel for issues. We also appreciate receiving a screenshot of the crash screen to help us with locating the error.
+
+### How is the mod development going?
+Thanks for asking. Please check this page's section above titled "mod development overview".
+
+### Is the wiki always up to date with the latest mod version?
+The wiki content follows the Beta version, which has all the new content. SirFendi is working hard to keep the wiki updated along with the new additions and changes to the mod, but there may be gaps. Feel free to make suggestions about this, and note that the change log is usually the most reliable source for up-to-date information despite being not as convenient to read as the wiki.
+
+### What is coming next for the mod, and when?
+We aim to have at least basic support for all main features before the middle of 2024. We have the following goals listed, but success will depend on time and the limitations of the API. This list is not in any order:
+* Extensive support for logistics robots and logistics chests.
+* Decent support for building with blueprints.
+* Extensive support for combat features.
+* Basic or decent support for circuit networks.
+* Improved flexibility when building train schedules.
+* Support for rail forks and better train detection, in order to build more complex railway systems.
+* Easier multiplayer set up.
+* Adding the mod to the official mod portal.
+* Automatic mod updating.
+* Extensive localization support and actual extensive localization via volunteer translators.
+* Support for requested other mods.
+
+### Will the mod have support for Factorio version 2.0 or the expansion?
+We are not sure about this because the 2.0 version and the expansion are both several months away and we need their API content to be released along with them to even start working on making them accessible.
+
+### I want to contribute to the mod project. What can I do?
+You can get in touch on our discord server about helping. There are several ways that you can help out:
+1. Playtesting and feedback from players is always welcome, especially in terms of feature discussions and bug reports.
+2. We also appreciate experienced players helping new players with questions they ask on our Discord server. 
+3. We also welcome suggestions and contributions for our wiki pages. 
+4. Later we will also be looking for volunteer translators as we add localization support for the mod.
+5. You can also contribute to the coding, especially if you are experienced with coding. Feel free to get in touch about how. 
+
+# [Start main chapters: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
