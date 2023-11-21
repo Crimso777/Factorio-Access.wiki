@@ -14,5 +14,3 @@
 * Base defense 
 
 * Circuit networks
-
-* Combinators
