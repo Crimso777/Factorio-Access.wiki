@@ -14,6 +14,10 @@
 
 [[Known Bugs]]
 
+[Beta Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
+
+[Mod Main Page, now outdated](https://github.com/Crimso777/Factorio-Access/)
+
 [[Chapter 1: Gameplay basics]]
 
 [[Chapter 2: Resources and mining]]
@@ -59,7 +63,3 @@
 [[Chapter 22: Armor Equipment and Guns]]
 
 [[Chapter X: Future topics]]
-
-[Beta Main Page](https://github.com/LevFendi/Factorio-Access/)
-
-[Mod Main Page](https://github.com/Crimso777/Factorio-Access/)
