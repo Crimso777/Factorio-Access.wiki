@@ -93,6 +93,9 @@ To run the mod after you install it, launch it using the launcher exe file. This
 
 ## Questions about gameplay
 
+### How do I start a new game?
+You first select the game options you want from the launcher menus. Later the game starts loading. The game begins with the sound of explosions (how glorious!) from your newly crashed space ship. When you here the sound cue, press TAB to start the game. You may also need to press E to close any menus that may have opened accidentally. The explosions will soften and you will be able to start walking around.
+
 ### How much of the game is accessible right now?
 All basic features of the game are supported and you currently can complete the main objective of building and launching a rocket. However, some iconic optional features have partial or incomplete support. See the relevant section on this page for more details.
 
@@ -121,13 +124,15 @@ Multiplayer gameplay is supported if all players install the same mods including
 Factorio itself supports several languages but the mod's language is mostly hardcoded in English. We are adding early-stage basic support for localization. Later on we will make localization more extensive and ask for help from volunteer translators.
 
 
-## Questions about mod development and support
+## Questions about bugs, mod development and support
 
 ### I found a bug. What can I do about it?
 We appreciate bug reports from players, especially if you can reproduce the bug. Please get in contact on the Discord server, ideally on the channel for issues.
 
 ### My game is crashing. What can I do about it?
-Some bugs will make the game crash, which can be identified by all sound cutting out. We are doing our best to keep these to a minimum by testing before releases. Autosave should generally prevent you from losing too much progress. Please get in contact on the Discord server to report the crash, ideally on the channel for issues. We also appreciate receiving a screenshot of the crash screen to help us with locating the error.
+Some bugs will make the game crash, which can be identified by all sound cutting out. When this happens, your screen gives a stack traceback data that we recommend copying either with the screen reader or with a screenshot and then sharing it with us on the Discord Server channel for issues. You can then load the main menu by pressing E, and then you can load back your last autosave by pressing E again.
+
+We are doing our best to keep these to a minimum by testing before releases. Autosave should generally prevent you from losing too much progress. We also appreciate receiving a screenshot of the crash screen to help us with locating the error.
 
 ### How is the mod development going?
 Thanks for asking. Please check this page's section above titled "mod development overview".
