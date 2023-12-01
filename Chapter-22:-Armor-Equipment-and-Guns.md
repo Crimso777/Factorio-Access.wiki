@@ -1,3 +1,4 @@
+# [Previous Page: Chapter 21: Electricity Part 3, Nuclear Power](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-21%3A-Electricity-Part-3%3A-Nuclear-Power)
 # Armor types
 While the engineer has protective personal equipment against the elements and the such, armor against enemies is something that needs to be crafted and researched. You can craft light armor pretty much immediately and it is significantly better than nothing. Later on, using steel, heavy armor can be crafted, offering nearly complete protection against small enemy physical attacks but not so much against other damage types, such as fire or acid. Higher tiers of armor offer greater protection against all types of damage. In addition, armor tiers after heavy armor also include electronic components such that they can hold armor equipment.
 
