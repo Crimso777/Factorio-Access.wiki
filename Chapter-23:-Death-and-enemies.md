@@ -1,3 +1,5 @@
+# [Previous Page: Chapter 22: Armor equipment and guns](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-22%3A-Armor-Equipment-and-Guns)
+
 # Death
 
 There are several hazards that can kill your character in Factorio. The list includes fires, explosions, trains, and several kinds of enemy attacks.
