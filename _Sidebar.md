@@ -62,4 +62,6 @@
 
 [[Chapter 22: Armor Equipment and Guns]]
 
+[[Chapter 23: Death and enemies]]
+
 [[Chapter X: Future topics]]
