@@ -39,3 +39,5 @@ For some guns, there is automatic aiming available. These include the pistol, su
 Therefore we generally recommend using submachine guns most of the time. However, if you prefer to have no guns at all to prevent accidents, you can unequip them all. In this case, and only in this case, the engineer is capable of melee combat using the pickaxe.
 
 Generally, in combat it is more effective to use multiple tools at once, such as deploying turrets to run back to before going in, installing armor equipment, and using combat capsule drones to assist you, while you enter the fight with your gun or maybe in a vehicle.
+
+# [Next Page: Chapter 23: Death and enemies](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-23:-Death-and-enemies)
