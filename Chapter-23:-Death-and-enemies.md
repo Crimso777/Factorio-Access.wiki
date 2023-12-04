@@ -1,15 +1,55 @@
 # [Previous Page: Chapter 22: Armor equipment and guns](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-22%3A-Armor-Equipment-and-Guns)
 
-# Death
+# Character health
 
-There are several hazards that can kill your character in Factorio. The list includes fires, explosions, trains, and several kinds of enemy attacks.
+Characters can be harmed by various hazards such as enemy attacks, fire and explosions, stepping onto acid, or getting hit by trains.
 
-When your character dies, you hear the game over sound and the audio otherwise ends. The death screen is one of the few screens that do not yet have built in support and so you need to use your screen reader tool to select an appropriate button and leave this menu. The options are to exit the game or to load back an earlier save point or to respawn your character.
+Your character is able to sustain some damage and heal slowly over time if not in combat. The character does not make a special sound when they receive damage, although this will be later added. When health is low, you can hear the character struggling to breath. The only way to speed up healing is to eat raw fish.
+
+The character health overall is a modest but fair amount. For example, without armor, you can survive nearly a minute of constant attack from a single small biter. However, importantly, you are unlikely to survive being hit by a train at full speed and large enemy groups or units can be lethal within a few short seconds.
+
+Armor significantly improves your resistance to all kinds of damage. For example, wearing heavy armor will make you almost completely protected from small biter attacks. However, in general you cannot be fully immune to most sources of damage. The next best thing is energy shield equipment which absorbs damage for you and restores itself using equipment grid electric power.
+
+# Character death
+
+Taking too much damage will cause death. When your character dies, you hear the game over sound and the audio otherwise ends. The death screen is one of the few screens that do not yet have built in support and so you need to use your screen reader tool to select an appropriate button and leave this menu. The options are to exit the game or to load back an earlier save point or to respawn your character.
 
 Note that if you respawn, your character's armor and equipment and inventory items will all be stored on a chracter corpse where your character died. The corpse disappears after 15 minutes. Other players are informed about the corpse coordinates and it also appears on the scanner list.
 
 # Enemies
+Enemies on the planet of Nauvis are collectively known as the biters, which is also the name of a specific enemy type. The enemies in general are giant bugs that live in hives and they are spread across the world. The four overall types of enemies are biters, spitters, worms, and spawners. You can use the enemy alert system to determine how close you are to the nearest enemy. The alert sounds like marching insects in a way. Level 1 alerts have the lowest rate and they indicate an enemy is within 100 tiles. More rapid alerts mean that you are closer and you should be careful about being attacked, unless you are in peaceful mode.
 
-Enemies in Factorio are collectively known as the biters. They are giant insects and worms that live in hives and they spread across the world. Unless you have Peaceful Mode enabled, the enemies will not tolerate you and attack when you get near them. You can use the enemy alert system (it sounds like marching) to determine how close you are to the nearest enemy. Level 1 alerts indicate an enemy is within 100 tiles and you should keep your distance.
+Enemies cannot jump over gaps or walls, but worms and spitters can shoot over walls. Enemies cannot swim and they cannot grab onto vehicles. They are quite good at finding their way around obstacles and usually they travel in groups. Enemies left alone will usually try to return to the nearest enemy group or base.
 
-More info coming soon!
+# Biters
+As the name would suggest, biters attack by running up to you and using their teeth. This means that generally you can take them down before they can reach you. However, the bigger biter types are still quite threatening because basic bullets will barely damage them and they can run faster than you.
+
+# Spitters
+These enemies spit acid at you from a distance. They don’t have great range so they need to run within range of your weapons before you are within their own attack range. However, they can shoot predictively and while moving, and so a large number of them is a significant threat. The acid also lingers on the ground for a few seconds.
+
+# Worms
+These enemies also spit acid but with greater range and a stronger acid type that lingers on the ground for longer and cause you to slow down. Worms are a lot more armored than other enemies since they are half buried in the ground, but the good news is that they never change location. This makes them essentially work like turrets.
+
+When you get nearly within range of a worm, you will hear it dig out of the ground and roar at you. Usually this also means that you are within range for the other enemies to charge at you.
+
+# Spawners
+Spawners essentially function as enemy buildings. They are meaty round structures with tendrils and popping hives on them. Unlike other enemies, they do not have greater or lesser versions: There is either a biter spawner or a spitter spawner. 
+
+Spawners will make sure a minimum number of enemies are always around them for defensive and daily purposes. If the spawners start collecting pollution or if the existig units leave the base, the spawners will work on producing more units. Activity from spawners leaves some scars on the ground.
+
+# Enemy Bases
+Usually, enemies busy around at their base areas minding their own business. The bases themselves involve a group of spawners and worms as well as a local population of biters and perhaps spitters that wander around. Like ore patches, nearby enemy bases are smaller and further ones are larger.
+
+If enemy expansion is enabled, which is true by default but false for peaceful mode and rail worlds, enemies will build new bases in empty areas, once every few minutes. This happens by a group of biters and spitters gathering up and wandering about until they find an empty spot far away from other enemy bases. Then they settle down and some of them disappear into the ground to set up spawners and call worms.
+
+# Peaceful Mode Enemy Aggression
+If you enable the peaceful mode setting when creating the world, it will significantly reduce the need for combat by making it only necessary for the offensive expansion of your bases. In peaceful mode, enemies do not attempt to build new bases and they do not attack anyone unless they get attacked first. If a player or a turret fires a shot or the such, the enemies nearby are aggravated but they do not call other enemies from far away to join them. The aggravated enemies primarily attack the structures and players that initiated the aggression and also the structures that block their paths. After destroying their targets, most of the time the aggravated enemies will return to being peaceful, but some of them could also continue a nonstop rampage where they target nearby structures.
+
+# Default Enemy Aggression
+In default settings, enemies attempt to build new bases every few hours or minutes. More importantly, they are a lot more aggressive. First of all, they will attack you if you come too close to them. They will also join in on a group of enemies already chasing you. In addition, they will come to the aid neighboring enemy bases if they are alerted. They will also attack any player or neutral object that blocks their marching path.
+
+Most importantly, enemy spawners will organize attack groups targeting your factory if they pick up air pollution from the factory. The amount of enemies prepared in attack groups is directly proportional to the amount of pollution absorbed.
+
+# Enemy evolution
+This section will be written later.
+
