@@ -16,7 +16,7 @@ Taking too much damage will cause death. When your character dies, you hear the 
 
 Note that if you respawn, your character's armor and equipment and inventory items will all be stored on a chracter corpse where your character died. The corpse disappears after 15 minutes. Other players are informed about the corpse coordinates and it also appears on the scanner list.
 
-# Enemies
+# Introduction to enemies
 Enemies on the planet of Nauvis are collectively known as the biters, which is also the name of a specific enemy type. The enemies in general are giant bugs that live in hives and they are spread across the world. The four overall types of enemies are biters, spitters, worms, and spawners. You can use the enemy alert system to determine how close you are to the nearest enemy. The alert sounds like marching insects in a way. Level 1 alerts have the lowest rate and they indicate an enemy is within 100 tiles. More rapid alerts mean that you are closer and you should be careful about being attacked, unless you are in peaceful mode.
 
 Enemies cannot jump over gaps or walls, but worms and spitters can shoot over walls. Enemies cannot swim and they cannot grab onto vehicles. They are quite good at finding their way around obstacles and usually they travel in groups. Enemies left alone will usually try to return to the nearest enemy group or base.
@@ -37,19 +37,46 @@ Spawners essentially function as enemy buildings. They are meaty round structure
 
 Spawners will make sure a minimum number of enemies are always around them for defensive and daily purposes. If the spawners start collecting pollution or if the existig units leave the base, the spawners will work on producing more units. Activity from spawners leaves some scars on the ground.
 
-# Enemy Bases
+# Enemy bases
 Usually, enemies busy around at their base areas minding their own business. The bases themselves involve a group of spawners and worms as well as a local population of biters and perhaps spitters that wander around. Like ore patches, nearby enemy bases are smaller and further ones are larger.
 
 If enemy expansion is enabled, which is true by default but false for peaceful mode and rail worlds, enemies will build new bases in empty areas, once every few minutes. This happens by a group of biters and spitters gathering up and wandering about until they find an empty spot far away from other enemy bases. Then they settle down and some of them disappear into the ground to set up spawners and call worms.
 
-# Peaceful Mode Enemy Aggression
+# Peaceful Mode enemy aggression
 If you enable the peaceful mode setting when creating the world, it will significantly reduce the need for combat by making it only necessary for the offensive expansion of your bases. In peaceful mode, enemies do not attempt to build new bases and they do not attack anyone unless they get attacked first. If a player or a turret fires a shot or the such, the enemies nearby are aggravated but they do not call other enemies from far away to join them. The aggravated enemies primarily attack the structures and players that initiated the aggression and also the structures that block their paths. After destroying their targets, most of the time the aggravated enemies will return to being peaceful, but some of them could also continue a nonstop rampage where they target nearby structures.
 
-# Default Enemy Aggression
+# Default enemy aggression
 In default settings, enemies attempt to build new bases every few hours or minutes. More importantly, they are a lot more aggressive. First of all, they will attack you if you come too close to them. They will also join in on a group of enemies already chasing you. In addition, they will come to the aid neighboring enemy bases if they are alerted. They will also attack any player or neutral object that blocks their marching path.
 
 Most importantly, enemy spawners will organize attack groups targeting your factory if they pick up air pollution from the factory. The amount of enemies prepared in attack groups is directly proportional to the amount of pollution absorbed.
 
 # Enemy evolution
-This section will be written later.
+When you first land on Nauvis, only small enemies are around. However, medium or larger enemies begin to appear from spawners as the enemies evolve over time. This is driven by three factors. Firstly, the passage of time has a small effect. Secondly, the total amount of pollution you have produced has an effect, regardless of whether the pollution reaches enemy bases. Thirdly, and most significantly, every spawner destroyed causes a significant boost in enemy evolution. 
+
+There is a planetwide evolution coefficient that affects enemy bases you have and have not visited. As evolution progresses, medium size enemies first appear as a minority in the enemy population but they slowly become the majority. Small enemies disappear from the population entirely and large enemies become the new minority.
+
+Worms in place do not evolve but newly found areas or newly formed bases will have larger worms over time. Spawners do not evolve but they gain the ability to spawn bigger enemies.
+
+# Estimated equipment requirements for different enemy sizes
+Small enemies can be taken down quite easily with a regular pistol and regular ammo. However, your fire rate may not be enough to stop a larger group of them before they can deal some serious damage. Heavy armor can keep you fairly well protected from small enemies because their attacks will only slightly make it through the armor.
+
+Medium sized enemies have more speed and health and armor and so a pistol with regular bullets is usually barely sufficient against more than one of them at a time. A large number of them would in fact be deadly unless you have at least a medium level weapon such as a submachine gun with armor piercing rounds, or at least good armor with energy shields to give you more time to shoot before you start taking serious damage.
+
+For large enemies, even a single one is deadly unless you have strong armor and strong weapons. The good news is that they usually make up a smaller part of an enemy group when they appear, at least until very late in the evolution stages.
+
+
+# Offensive combat strategies
+* Your personal weapons and armor are your most important combat equipment most of the time, because you fall back on them when all other options are exhausted. A selection of personal weapons becomes available over time but the submachine gun is a reliable balanced weapon because it has decent range and automatic aiming and its performance continues to improve as you upgrade your weapons and ammo technology. 
+* Your main personal weapon alternatives are the shotgun and the flamethrower, which at the moment are not well-supported because they are designed to fire towards the mouse cursor rather than automatic aiming. 
+* The rocket launcher is another personal weapon option that has automatic aiming for regular or highly explosive rockets. However, individual rockets, even with area damage, generally cannot keep up with an incoming swarm of enemies.
+
+
+armor equipment
+combat drones
+vehicles
+turrets
+
+
+
+
 
