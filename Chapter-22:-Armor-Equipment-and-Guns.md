@@ -41,4 +41,10 @@ Therefore we generally recommend using submachine guns most of the time. However
 
 Generally, in combat it is more effective to use multiple tools at once, such as deploying turrets to run back to before going in, installing armor equipment, and using combat capsule drones to assist you, while you enter the fight with your gun or maybe in a vehicle.
 
+# Overview of gun types
+* The pistol is the cheap and available gun you have at the start, but it becomes insufficient pretty quickly.
+* A selection of guns becomes available as you advance military technology, but the submachine gun is a reliable and balanced personal weapon that is greatly recommended, because it has decent range and automatic aiming, and its performance continues to improve as you upgrade your weapons technology and ammo technology.
+* Some alternative guns are the shotguns and the flamethrower, which at the moment are not well-supported by the mod because they are designed to fire towards the mouse cursor rather than automatic aiming. Overall, they are good at handling a large enemy group in close proximity, but they have limited range and so spitters and worms could be a problem.
+* The rocket launcher is another personal weapon option that has automatic aiming for regular or highly explosive rockets. However, individual rockets, even with area damage, generally cannot keep up with an incoming swarm of enemies. Rockets are best used for targeting worms and spawners from a distance, although that level of aiming precision is not supported by the mod.
+
 # [Next Page: Chapter 23: Death and enemies](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-23:-Death-and-enemies)
