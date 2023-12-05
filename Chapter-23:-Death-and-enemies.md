@@ -66,17 +66,11 @@ For large enemies, even a single one is deadly unless you have strong armor and 
 
 
 # Offensive combat strategies
-* Your personal weapons and armor are your most important combat equipment most of the time, because you fall back on them when all other options are exhausted. A selection of personal weapons becomes available over time but the submachine gun is a reliable balanced weapon because it has decent range and automatic aiming and its performance continues to improve as you upgrade your weapons and ammo technology. 
-* Your main personal weapon alternatives are the shotgun and the flamethrower, which at the moment are not well-supported because they are designed to fire towards the mouse cursor rather than automatic aiming. 
-* The rocket launcher is another personal weapon option that has automatic aiming for regular or highly explosive rockets. However, individual rockets, even with area damage, generally cannot keep up with an incoming swarm of enemies.
-
-
-armor equipment
-combat drones
-vehicles
-turrets
-
-
-
+* Your personal guns and armor are your most important combat equipment most of the time, because you fall back on them when all other options are exhausted. As mentioned in the previous chapter, a submachine gun is a reliable option.
+* When you have high tech armor, it is useful to craft and install combat related armor equipment modules. Notably, energy shield equipment increases your survival chances by a lot.
+* Early in the game, you unlock defender drones, which fly around you and shoot at nearby enemies for you. Defenders and other capsule-based follower robots have short lifespans based on timers, but they work very effectively as additional units in your offensive pushes. 
+* Gun turrets, while normally playing defensive roles, are very useful in offense too, because you can use them to set up little outposts to run back to when enemy numbers are too great.
+* Even though driving is weakly supported, vehicles (mainly the car and the tank) can be effective in combat without driving them. The idea would be to place one down facing the enemy base, filling it with a small amount of fuel and one stack of bullets, and slowly driving it in. You can deploy capsule drones while sitting inside, and you can use the vehicle gun at first instead of your own submachine gun because the vehicle gun shoots faster and with slightly higher range, and it also has automatic aiming. If the vehicle you are sitting in is destroyed, its inventory is lost but players are safely ejected.
+* There are other combat options such as grenades and land mines, but these options have not been made accessible.
 
 
