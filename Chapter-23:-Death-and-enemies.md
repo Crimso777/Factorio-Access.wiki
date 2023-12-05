@@ -66,6 +66,7 @@ For large enemies, even a single one is deadly unless you have strong armor and 
 
 
 # Offensive combat strategies
+* Before going on an offensive, it is practical to store away anything you will not need so that you would lose the minimal number of items in case of death. It also helps to organize your quickbar to have your most used combat items ready to go.
 * Your personal guns and armor are your most important combat equipment most of the time, because you fall back on them when all other options are exhausted. As mentioned in the previous chapter, a submachine gun is a reliable option.
 * When you have high tech armor, it is useful to craft and install combat related armor equipment modules. Notably, energy shield equipment increases your survival chances by a lot.
 * Early in the game, you unlock defender drones, which fly around you and shoot at nearby enemies for you. Defenders and other capsule-based follower robots have short lifespans based on timers, but they work very effectively as additional units in your offensive pushes. 
