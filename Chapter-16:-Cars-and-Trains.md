@@ -194,11 +194,40 @@ Pressing J allows scanning ahead to announce the rail structure ahead of the cur
 
 Factorio Access supports subautomatic travel, where a train that you are riding can travel to a faraway station by itself and wait for all passengers to get off, before resuming its normal schedule if any. This is selected from the last line of the train menu.
 
-# Fully automatic travel with instant scheduling
+# Automatic trains
+Automatic trains work by following a train schedule, which is a repeatedly followed list of train stops to go to, and the waiting conditions that need to be met in order to depart from each of them. The simplest train schedules involve simply waiting a fixed amount of time at each station and moving on.
 
-Vanilla Factorio offers visual menus for designing the schedule for an automatic train. The schedule dictates which stops to go to and what to wait for before leaving each stop. Factorio Access for now offers only instant train schedules, which are created automatically via the train menu. In an instant schedule the train travels repeatedly between every reachable train stop and waits for five minutes at each.
+As efficient as they are, automatic trains are also dangerous. They are not aware of each other or anything else along their paths and so trains may crash into each other or into a player standing on a rail. To prevent crashes, you can either have rails lines that never overlap with each other, or you can unlock and build train signals to manage your intersections and junctions. For player safety, there are automatic train alarms that play when you stand on or near a risky rail segment. You also need to be careful when driving a manual train around rail systems with automatic trains because safety features for those have not yet been implemented.
 
-Automatic trains are not aware of each other or anything else along their paths and so trains may crash into each other or into a player standing on a rail. To prevent crashes, you can either have rails lines that never overlap with each other, or you can unlock and build train signals. You also need to be careful around rail systems with automatic trains.
+Vanilla Factorio offers a graphical train schedule builder on its train menus, and this feature also includes the ability to automatically check for reachable train stations and warn the player at glance. The API is slightly more limited and so for now the two schedule building options are the semi-smart instant scheduling tool, and the manual schedule building method using train stop menus.
+
+# Train schedule building with the instant scheduler tool
+
+Vanilla Factorio offers visual menus for designing the schedule for an automatic train. The schedule dictates which stops to go to and what to wait for before leaving each stop. Factorio Access offers as a fast alternative the instant train schedules, which are created automatically via the train menu. In an instant schedule the train travels repeatedly between every reachable train stop and waits for five minutes at each. You are able to change the wait time value from the train menu. 
+
+The instant scheduler works reliably for simple rail lines that have no forks and only 2 or 3 train stops. Note that the instant scheduler is not very clever and it can only locate stations that can be reached by the train right now, and so it skips stations that are on the opposite direction to the train even if they can be reached after the train bounces back from a terminus station. If you want to build complicated train schedules and networks, you need to do so by driving to stations manually at first and then configuring the wait conditions from train stop menus.
+
+# Train schedule building at train stop menus
+
+This new and advanced method gives access to waiting conditions other than time, such as waiting for the train to be empty or have a passenger. It also allows adding to your schedule any train stop that you can manually drive to, but you do first have to manually drive to a train stop in order to add it to the schedule, despite the limited manual driving safety features. Future updates will aim to make this process smoother.
+
+To use this method, you need to park the train that you want to build the schedule for next to each applicable train stop. When the locomotive of the train is parked at the train stop with at most 1 meter of discrepancy, the train stop menu should be able to read and update the train schedule. When you open the train stop menu you are able to rename the train stop but also read or edit the train schedule entries for this train stop. You train stop menu options are the following:
+1. Rename the train stop.
+2. Read the currently applied wait condition for this stop for this train.
+3. Propose a new wait condition type. Press LEFT BRACKET here to cycle between options.
+4. For "time" or "inactivity" based waiting, propose a new wait time in seconds, which is done using PAGE UP and PAGE DOWN keys, and with larger step sizes by holding CONTROL.
+5. Propose to toggle on or off a second wait condition that we defined as "safety waiting", which makes this train wait at for 5 seconds at this train stop every time it stops here even if the main condition has been fulfilled instantly.
+6. "Select here to ADD A NEW ENTRY for this train stop, with the proposed conditions applied, for a train parked by this train stop."
+7. "Select here to UPDATE ALL ENTRIES for this train stop, with the proposed conditions applied, for a train parked by this train stop."
+8. "Select here to REMOVE ALL ENTRIES for this train stop, for a train parked by this train stop."
+
+A full list of the available waiting conditions is as follows:
+1. Time: Wait for a specific number of seconds. You can modify this in increments of 5 or 60.
+2. Inactivity: Wait for a specific number of seconds of inactivity, which is when no inserters or pumps or similar machines are interacting with the train, presumably because it is completely full or empty. This timer resets on each interaction. Again, you can modify this in increments of 5 or 60.
+3. Empty: The cargo wagons and the fluid wagons of the train are completely empty.
+4. Full: The cargo wagons and the fluid wagons of the train are completely full.
+5. Passenger present: At least one player is riding any of the train's vehicles, including those who arrived on board the train.
+6. Passenger not present: Zero players must be riding any of the train's vehicles.
 
 # Rail crossing safety
 
