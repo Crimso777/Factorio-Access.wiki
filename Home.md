@@ -68,25 +68,28 @@ In addition, we have some non-chapter pages that cover other information about t
 # Frequently Asked Questions
 ## Questions before you start playing
 
-### Do I have to pay to use the mod?
-The mod is and always will be free. The game itself costs $35 on [Factorio.com](https://github.com/LevFendi/Factorio-Access/blob/main/www.factorio.com). The game is also sold on Steam and on GOG and on Humble Bundle. You are able to use your steam account to login at Factorio.com and download the standalone version of the game.
+### Do I have to pay to use the mod and the game?
+The mod is and always will be free. The game itself costs $35 on [Factorio.com](https://github.com/LevFendi/Factorio-Access/blob/main/www.factorio.com). The game is also sold on Steam and you are able to use your Steam account to login at Factorio.com and download the regular windows version or the zip file version of the game. The game is sold also on GOG and on Humble Bundle.
 
 ### Which versions of the game are supported?
-The mod works only for the Windows version of Factorio. It supports the latest update of Factorio 1.1. 
+The mod works only for the Windows versions of Factorio, which could be the Windows zip version (recommended), or the regular Windows version, or the Steam version. The mod supports Factorio update 1.1, which is currently the latest version. We recommend installing the Windows zip version.
 
 ### How do I install Factorio and the Access mod?
 See the instructions on the [readme page, here](https://github.com/LevFendi/Factorio-Access/).
 
 ### Can I play from Steam?
-We recommend playing on the standalone version but we have added support for the Steam version recently. You need to modify the Steam settings in order to run the game. 
+We recommend playing on the Windows zip version but we have added support for the Steam version recently. You need to modify the game's Steam settings in order to run the game from there. 
 
-To do this, first you need to install the mod release contents into the Steam-installed Factorio version's folder (%AppData%/Factorio). Next, run the mod's own launcher exe application to get a configuration text string that you need to copy. You then go to the properties menu for Factorio in the Steam Library. Under the general section there is the text field for Launch Options. You paste the string here and the game should then be ready for playing.
+To do this, first you need to install the mod release contents into the Steam-installed Factorio version's folder (%AppData%/Factorio). Next, run the mod's own launcher exe application to get a configuration text string that you need to copy. You then go to the properties menu for Factorio in the Steam Library. Under the general section of this menu there is the text field for Launch Options. You paste the string here and the game should then be ready for playing. The text string itself should include the location of the mod launcher application and the term "%command%". For example, it could be: "C:\Users\user1\AppData\Roaming\Factorio\launcher.exe" %command%
 
 ### Does the mod work with the free demo of the game?
 No, in fact no mods work with the demo. On the other hand, Steam has a refund policy where you can get a refund for the game for any reason, with the conditions that you play for less than two hours in total and apply within two weeks of purchasing the game. Read more about it on Steam's [info page.](https://store.steampowered.com/steam_refunds)
 
 ### What are the minimum computer requirements?
 The minimum system requirements is a 64-bit system with 4GB of RAM, DirectX 10.1 capable GPU with 512MB VRAM, dual core 3GHz processor, and at least 3GB of disk space. Generally speaking, Factorio is a very optimized game and it runs very decently on a medium grade PC, especially with the lowered graphics settings.
+
+### Do I need a screen reader to play?
+The mod launcher is able to call the native Windows vocalizer, but a screen reader is necessary for some of the menus. We have tested and we recommend NVDA by NV Access, which is free to download.
 
 ### How do I start the game and the mod?
 To run the mod after you install it, launch it using the launcher exe file. This will open the launcher menu, which opens by saying "Hello Factorio". You can navigate the launcher menu by entering the line number you want to go to for each menu page. Depending on your choices in the launcher menu, the game will begin to run. After you exit the game, the launcher remains open and is exited separately.
@@ -105,8 +108,8 @@ The mod follows a philosophy of preserving the vanilla experience as much as pos
 ### What are some of the unique challenges described by sightless players?
 Because the game is focused on building machines across the world according to specific rules, players have noted that the game requires keeping mental maps or using other techniques to remember what you have built where. In addition, some patience is needed with bugs or underdeveloped features, but we have been steadily improving things thanks to feedback and continuous efforts.
 
-### How does playing with the mod work for a sighted player?
-For sighted players who prefer the vanilla experience, we have added Vanilla Mode (toggled using CONTROL + ALT + V by default). This mode is almost the same as the vanilla experience. The main difference is that many keyboard shortcuts do not work because they are still reserved for the mod functions. The other big difference is that you are restricted to rotating items in hand using SHIFT + R.
+### Vanilla Mode: How does playing with the mod work for a sighted player?
+For sighted players who prefer the vanilla experience, we have added Vanilla Mode (toggled using CONTROL + ALT + V by default). This mode is almost the same as the vanilla experience. The main difference is that many keyboard shortcuts do not work because they are still reserved for the mod functions. If you open an unknown menu by accident, close it by pressing E. The other big difference is that you are restricted to rotating items in hand using SHIFT + R, because the regular R key remains reserved for the mod's own cursor.
 
 ### Does the mod work with the tutorials inside the game?
 No, but the mod offers its own type of tutorial content. For example, we have the demo maps, which show systems at work that you can examine. We also added in-game descriptions to most items and entities that you can check by pressing L (by default).
@@ -118,11 +121,13 @@ This wiki is a source written by the mod team specifically for the mod players. 
 In general, working alongside other mods requires the other mods to be both compatible with our mod's code and accessible for the players. For most mods, we prefer to work on supporting them after we have finished adding support for the main game. However, some mods are found to be compatible and accessible with little or no effort required. We are adding such mods to our page for [compatible other mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
 
 ### Does the mod support multiplayer?
-Multiplayer gameplay is supported if all players install the same mods including this one. The Vanilla Mode setting allows for players with different levels of vision to play together with more ease. Connecting via LAN is well supported for players within the same LAN, such as the same building. Connecting via the internet is possible but difficult to setup due to matchmaking server issues: You either have to use the original graphical interface or set up port forwarding. 
+Multiplayer gameplay is supported if all players install the same mods including this one. The Vanilla Mode setting allows for players with different levels of vision to play together with more ease. Connecting via LAN is well supported for players within the same LAN, such as the same building. Connecting via the internet is possible but difficult to setup due to matchmaking server limitations: You either have to use the original graphical game menus when the mod launcher fails, or set up port forwarding. Everyone joining a multiplayer game needs to launch the game from the mod's launcher and use the relevant launcher menu options, although it might be possible for a sighted player with the correct mods installed to launch the game regularly and join a match from the graphical game menus. To find and join friends for multiplayer games, you can use the friends list system inside the mod launcher.
 
 ### Does the mod support multiple languages?
 Factorio itself supports several languages but the mod's language is mostly hardcoded in English. We are adding early-stage basic support for localization. Later on we will make localization more extensive and ask for help from volunteer translators.
 
+### How does the mod affect game achievements?
+We have not yet added support for achievements, although a few of them will still work by themselves. Also note that Factorio Access being installed will inevitably make your sessions count as modded sessions. Therefore in the game, the modded achievements set will be used, which is identical to the non-modded achievements set except for the modded status. Meanwhile, Steam achievements reference only the non-modded achievements set, and so unfortunately they cannot be unlocked by mod users.
 
 ## Questions about bugs, mod development and support
 
