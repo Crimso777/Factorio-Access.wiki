@@ -62,6 +62,7 @@ In addition, we have some non-chapter pages that cover other information about t
 ## [A4: Early Game Milestones](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
 ## [A5: Compatible Other Mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
 ## [A6: Known Bugs](https://github.com/Crimso777/Factorio-Access/wiki/Known-Bugs)
+## [A7: Planned Features](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features)
 ## [Beta Main Page, including controls and install instructions](https://github.com/LevFendi/Factorio-Access/)
 ## [Original Mod Main Page, now outdated for Beta players](https://github.com/Crimso777/Factorio-Access/)
 
