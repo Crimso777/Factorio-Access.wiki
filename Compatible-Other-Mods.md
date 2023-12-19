@@ -10,6 +10,9 @@ By Earendel. A set of containers in the Factorio style with multiple options for
 ## AAI Loaders
 By Earendel. These machines are added to the end of a transport belt and they load them into a machine or chest or train wagon at full speed. The currently available version is expensive to craft but it works without maintenance or power costs. Note that a bug related to this mod will be resolved in Beta 0.4.6.
 
+## Stop on Red
+By DaveMcW. This mod forces manually driven trains to stop at closed rail signals instead of ignoring them. Factorio Access Beta 0.4.8 and after include this mod in the releases by default as a rail safety feature. Note that if you keep accelerating towards the closed signal, you can overpower this safety feature.
+
 ## Void Chest Plus
 By Optera. Everything you move into this chest either by hand or via inserters is gone forever. Useful for getting rid of unwanted byproducts.
 
