@@ -8,8 +8,9 @@ These features/revisions seem to be feasible with the API and we plan to include
 * Logistic chest setups
 * Basic blueprint support (such as creating and pasting blueprints)
 * Basic circuit network support (Such as setting pumps)
-* Improved combat support for peaceful mode settings
-* Improved combat support for default settings, including pollution monitoring
+* Achievements support, including vanilla achievements and possible extra achievements unique to the mod
+* Further improved combat support for peaceful mode settings
+* Basic combat support for default settings, including pollution monitoring and turret management
 * Revised and improved warnings menu
 * Improved car driving support
 * Support for some other mods that would go along well with Factorio Access
