@@ -1,7 +1,7 @@
 This page is for keeping an occasionally updated list of known bugs or issues (for the Beta version). This will help to explain unexpected behavior and keep track of things to fix or improve.
 
 # Known Bugs List
-Last updated December 18th 2023
+Last updated December 19th 2023
 
 ## Group 1 Bugs
 We are unable to solve these issues right now due to technical limitations, but we may find a way around them eventually.
@@ -9,8 +9,8 @@ We are unable to solve these issues right now due to technical limitations, but 
 
 ## Group 2 Bugs
 We want to fix these bugs to improve the core gameplay experience.
-1. The scanner tool does not update forests correctly after cutting trees.
-2. Extending a rail after building a train stop or rail signal does not work with the appending tool. In most cases, manually placing a rail at these spots works and we have set up the error message to indicate when this should be allowed.
+1. Recently fixed in version 0.4.8: The scanner tool does not update forests correctly after cutting trees.
+2. Extending a rail after building a train stop or rail signal does not work with the appending tool. In most cases, manually placing a rail at these spots works and we in version 0.4.8 we have set up the error message to indicate when this should be allowed.
 3. The death screen has no keyboard support. Using a screen reader is required unless you prefer to close the game and reload your last save from the launcher.
 
 ## Group 3 Bugs
