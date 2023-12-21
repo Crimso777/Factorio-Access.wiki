@@ -46,9 +46,9 @@ In the mod development process, player feedback is highly appreciated so that we
 # Information sources overview
 In game, you can get description information about most items and entities by selecting them with the cursor and pressing L (by default). In addition, the default save games list includes demo maps that show various systems in action.
 
-For information about how to install the mod and a summary of the controls, read the [readme page](https://github.com/Crimso777/Factorio-Access#readme). To learn about updates and changes, read the [change log](https://github.com/Crimso777/Factorio-Access/blob/main/CHANGES.md). Note that the beta version has its own [readme page](https://github.com/LevFendi/Factorio-Access) and [changes page](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md).
+For information about how to install the mod and a summary of the keyboard controls, check out the [readme page](https://github.com/LevFendi/Factorio-Access). To learn about updates and changes, read the [changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md).
 
-For information about the game itself and mod features, this wiki is a source written specifically for players without sight. As an alternate information source, you can use the [official Factorio wiki](https://wiki.factorio.com/). For live help and discussion, you can join us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP) to ask questions. Furthermore, Factorio's official forums, official discord server, and official subreddit are all good places for discussing the game. 
+For information about the game itself and mod features, this wiki is a source written specifically for players without sight. As an alternate information source, you can use the [official Factorio wiki](https://wiki.factorio.com/). For live help and discussion, you can join us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP) to ask questions or join discussions. Furthermore, Factorio's official forums, official discord server, and official subreddit are all good places for discussing the game. 
 
 The online version of this wiki has the latest information, but we also periodically make offline copies. [Offline copies of this wiki can be downloaded here.](https://drive.google.com/drive/folders/1zq2arBICbTcvoQ94gRSYig5_lwgvpq6f?usp=sharing).
 
@@ -58,7 +58,7 @@ Chapters 1 and 2 introduce the basics of the game such as how inventories work, 
 
 In addition, we have some non-chapter pages that cover other information about the mod, such as our recommended map called Conpass Valley, or pages that discuss early game milestones, example maps, and unique features of the mod.
 
-# Other wiki / main pages list
+# Non-chapter information pages list
 ## [A1: Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
 ## [A2: Optional preset map: Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map:-Compass-Valley)
 ## [A3: Demo Maps](https://github.com/Crimso777/Factorio-Access/wiki/Demo-Maps)
