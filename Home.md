@@ -4,6 +4,7 @@ Welcome to the Factorio Access wiki! This wiki is being written by the mod devel
 
 This wiki home page offers an overview about the game, the mod, and the wiki. You can navigate between wiki entries by jumping between headings on the pages, and you can navigate between pages using the links on page or from the contents table on the right hand sidebar. The first twelve wiki chapters are written in the order of encountering their topics in the game, while later chapters are a little more mixed because the game progression becomes less linear and we have been adding new pages as we bring support to new features our of order.
 
+The online version of this wiki has the latest information, but we also periodically make offline copies. [Offline copies of this wiki can be downloaded here.](https://drive.google.com/drive/folders/1zq2arBICbTcvoQ94gRSYig5_lwgvpq6f?usp=sharing).
 
 # Factorio intro
 
@@ -48,6 +49,8 @@ In game, you can get description information about most items and entities by se
 For information about how to install the mod and a summary of the controls, read the [readme page](https://github.com/Crimso777/Factorio-Access#readme). To learn about updates and changes, read the [change log](https://github.com/Crimso777/Factorio-Access/blob/main/CHANGES.md). Note that the beta version has its own [readme page](https://github.com/LevFendi/Factorio-Access) and [changes page](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md).
 
 For information about the game itself and mod features, this wiki is a source written specifically for players without sight. As an alternate information source, you can use the [official Factorio wiki](https://wiki.factorio.com/). For live help and discussion, you can join us on the [Factorio Access Discord server](https://discord.gg/CC4QA6KtzP) to ask questions. Furthermore, Factorio's official forums, official discord server, and official subreddit are all good places for discussing the game. 
+
+The online version of this wiki has the latest information, but we also periodically make offline copies. [Offline copies of this wiki can be downloaded here.](https://drive.google.com/drive/folders/1zq2arBICbTcvoQ94gRSYig5_lwgvpq6f?usp=sharing).
 
 # Wiki chapters overview
 
