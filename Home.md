@@ -136,6 +136,18 @@ We have not yet added support for achievements, although a few of them will stil
 
 ## Questions about bugs, mod development and support
 
+### My keyboard does not have easy access to LEFT BRACKET and RIGHT BRACKET. What can I do?
+For any Q-type keyboard, it is likely that the game software has a design such that the two keys on the right of your "P" key will function as LEFT BRACKET and RIGHT BRACKET. You can also consider editing keybindings.
+
+### How do I edit keybindings?
+Option 1 is to edit the "config.ini" file located in the config folder under the main Factorio folder, or possibly the AppData folder, depending on your installation type. In the config file, you need to find the internal name of the control that you want to rename and choose the new key group. A valid keybinding can contain CONTROL, SHIFT, ALT, and/or a single other key. After editing the line for an item, make sure to remove the semicolon at the start of the line for the change to take effect. Changes will be applied when you restart the game.
+
+Option 2 is to use the graphical game settings menu of Factorio if you have the assistance for it. 
+
+Option 3 is to ask for help on Discord.
+
+In any case note that most keys already have a function because of Factorio having so many things to do.
+
 ### I found a bug. What can I do about it?
 We appreciate bug reports from players, especially if you can reproduce the bug. Please get in contact on the Discord server, ideally on the channel for issues.
 
