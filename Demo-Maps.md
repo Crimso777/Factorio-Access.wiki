@@ -25,12 +25,26 @@ Note that this base is a little compact and would be difficult (but not impossib
 # Demo Map 2: Main Bus 
 This map uses the same geography as Map 1 but a Main Bus base has been built instead of a simpler system. The main bus concept involves large centralized smelting arrays, and the bus itself is made of groups of belts running in parallel. Along the bus, several belts coming out in perpendicular branches and they feed rows of assembling machines, with each role having the same recipe repeated across it. 
 
-For this demo map, the main bus begins around -50,-30.
+The building groups of this map are as follows:
 
-This description will be extended.
+1. For this demo map, the large smelting arrays for iron, copper, and stone are south of the ore patches, with a stone brick path in between. South of the smelting arrays is another stone brick path, and South of that, the smelting and mining output belts come together to begin the main bus around the point -50,-30. 
+
+2. The first branch from the main bus starts around -50, -20, with an iron belt and a copper belt extending to the east. The north side of this branch is dedicated to producing electronic circuits, but it first produces the copper wire as an intermediate ingredient. The south side of the branch is effectively a different branch that happens to use the same ingredients. It produces automation science packs but it first produces iron gear wheels as an intermediate ingredient.
+
+3. The second branch from the main bus starts around -50, -10. It begins with the electronic circuits from the first branch being fed back in towards the main bus. South of this is a new iron plate branch going out to the east. Along this branch are several different assembling machines. Once again, intermediate ingredient recipes have been packed into the branch in order to avoid making a new branches in and out of the main bus for each recipe. The second branch produces iron gear wheels and transport belts and regular inserters using the iron plates but also by grabbing from the returning electronics circuit belt. It then uses these intermediates to produce logistics science packs at the end of the branch, which is the main goal.
+
+4. The third branch from the main bus is at -50, +12. It is the point where sulfur gets added to the bus from the west side. At this point, the bus continues to get wider as new recipes are added. In preparation for more of this, some empty belts have been added along the east side. The main bus ends shortly after the third branch but future branches for other science packs or intermediate production are meant to follow the same ideas.
+
+5. There is a steam power area at the west side of the lake once again, but this one has two rows of boiler-engine groups instead of one.
+
+6. There is a long horizontal row of labs south of the steam engines.
+
+7. Along the west side of the main bus, separated by a vertical stone brick path, there is the oil processing area. This area demonstrates the concept of a fluid bus, which follows the main bus logic with pipes instead of belts. The fluid bus begins with a horizontal row of oil refineries and pipes collecting from them. Then the pipes turn a corner and form the vertical fluid bus. There are branches of pipes leading out to rows of chemical plants that repeat the same recipe along each row.
 
 # Demo Map 3: More Systems
 * This is an extended version of Map 1. This is a demo map with nuclear power, rocket silo, advanced oil processing, and other stuff. Assembling machines are not to scale and some science packs and items were obtained by cheats. The point of the map is to show working examples of the systems.
+
+This description will be extended.
 
 # [Map download page link (Click here)](https://drive.google.com/drive/folders/1g3ILlCV3rBsMPf767YXrRRk25iXP8WVA?usp=sharing)
 
