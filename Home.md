@@ -37,7 +37,7 @@ In the beta release of version 0.4, all of the gameplay basics are accessible an
 
 # Mod development overview
 
-Overall, updates happen a bit irregularly because the development team is a handful of volunteers contributing in our free time. We work in parallel on improving the core gameplay, adding support for new features, and fixing bugs. 
+Overall, updates are released a bit irregularly because the development team is a handful of volunteers contributing in our free time. We work in parallel on improving the existing features, adding support for new features, and fixing bugs. Work priority goes to player feedback in terms of issue reports and requested features. Otherwise we pick a topic from the [planned features list](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features/).
 
 The Beta branch is currently the leading branch for ongoing development. The beta state is because we are releasing the mod without all key developers reviewing it due to time constraints, but this branch has now matured enough to function as the new main branch. 
 
@@ -144,25 +144,11 @@ Some bugs will make the game crash, which can be identified by all sound cutting
 
 We are doing our best to keep these to a minimum by testing before releases. Autosave should generally prevent you from losing too much progress. We also appreciate receiving a screenshot of the crash screen to help us with locating the error.
 
-### How is the mod development going?
-Thanks for asking. Please check this page's section above titled "mod development overview".
-
 ### Is the wiki always up to date with the latest mod version?
 The wiki content follows the Beta version, which has all the new content. SirFendi is working hard to keep the wiki updated along with the new additions and changes to the mod, but there may be gaps. Feel free to make suggestions about this, and note that the change log is usually the most reliable source for up-to-date information despite being not as convenient to read as the wiki.
 
 ### What is coming next for the mod, and when?
-We aim to have at least basic support for all main features before the middle of 2024. We have the following goals listed, but success will depend on time and the limitations of the API. This list is not in any order:
-* Extensive support for logistics robots and logistics chests.
-* Decent support for building with blueprints.
-* Extensive support for combat features.
-* Basic or decent support for circuit networks.
-* Improved flexibility when building train schedules.
-* Support for rail forks and better train detection, in order to build more complex railway systems.
-* Easier multiplayer set up.
-* Adding the mod to the official mod portal.
-* Automatic mod updating.
-* Extensive localization support and actual extensive localization via volunteer translators.
-* Support for requested other mods.
+Please see the [planned features page, here](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features/).
 
 ### Will the mod have support for Factorio version 2.0 or the expansion?
 We are not sure about this because the 2.0 version and the expansion are both several months away and we need their API content to be released along with them to even start working on making them accessible.
