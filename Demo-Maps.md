@@ -51,9 +51,14 @@ The building groups of this map are as follows:
 # Demo Map 3: More Systems
 ![fa-demo-map-3](https://github.com/Crimso777/Factorio-Access/assets/17253691/671990ed-8a48-4b2c-9873-dc64d0fa5c66)
 
-* This is an extended version of Map 1. This is a demo map with nuclear power, rocket silo, advanced oil processing, and other stuff. Assembling machines are not to scale and some science packs and items were obtained by cheats. The point of the map is to show working examples of the systems.
-
-This description will be extended.
+This is an extended version of Map 1 with new systems added. The new building groups begin along the horizontal stone brick path that is south of the railway. The groups are:
+1. Solar panels along the horizontal stone brick path south of the railway. More about solar power can be found in Chapter 15.
+2. A small nuclear power plant just south of the uranium unloading train station. It includes two centrifuges for uranium processing, a single nuclear reactor, and appropriate numbers of heat exchangers and steam turbines. More about nuclear power can be found in Chapter 21.
+3. By the west map border, an oil refinery running advanced oil processing has been added. It comes with a practical and minimal arrangement of chemical plants and assembling machines that produces lubricant, rocket fuel, solid fuel, and extra petroleum gas. This design is "The easy design" explained in Chapter 18.
+4. East of the lubricant plant is an assembling machine for electric motors, which is an important ingredient in the second half of the game.
+5. Around the electric motor assembler, there are other small assembling machine groups around for making advanced electronic circuits and processing units, which are also important ingredients in the second half of the game.
+6. East of the nuclear reactor is an empty rocket silo. More about this can be found in Chapter 20.
+7. There are also some roboports around the area. They might not do much right now because support for robots will be added later.
 
 # [Map download page link (Click here)](https://drive.google.com/drive/folders/1g3ILlCV3rBsMPf767YXrRRk25iXP8WVA?usp=sharing)
 
