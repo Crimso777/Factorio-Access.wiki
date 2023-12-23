@@ -16,6 +16,8 @@
 
 [[Planned Features]]
 
+[Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
+
 [Beta Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
 
 [Mod Main Page, now outdated](https://github.com/Crimso777/Factorio-Access/)
