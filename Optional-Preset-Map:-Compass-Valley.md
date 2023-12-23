@@ -34,6 +34,9 @@ Far to the west are more lush areas, and several large lakes.
 
 If you keep travelling further in any direction, you will find more ore patches, more oil, and also perhaps enemy structures.
 
+# Map of Compass Valley
+![fa-compass-valley](https://github.com/Crimso777/Factorio-Access/assets/17253691/977e801a-fe19-415c-afdf-08495244cb99)
+
 
 # Preset settings
 The preset game settings for new players starting on Compass Valley are the following:
