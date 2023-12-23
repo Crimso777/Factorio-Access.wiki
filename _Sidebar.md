@@ -68,4 +68,6 @@
 
 [[Chapter 23: Death and enemies]]
 
+[[Chapter 24: Pollution]]
+
 [[Chapter X: Future topics]]
