@@ -12,6 +12,7 @@ We want to fix these bugs to improve the core gameplay experience.
 1. Recently fixed in version 0.4.8: The scanner tool does not update forests correctly after cutting trees.
 2. Extending a rail after building a train stop or rail signal does not work with the appending tool. In most cases, manually placing a rail at these spots works and we in version 0.4.8 we have set up the error message to indicate when this should be allowed.
 3. The death screen has no keyboard support. Using a screen reader is required unless you prefer to close the game and reload your last save from the launcher.
+4. Structure travel mode sometimes does not detect some buildings that are next to each other.
 
 ## Group 3 Bugs
 These bugs have lower priority but need to be acknowledged nonetheless.
