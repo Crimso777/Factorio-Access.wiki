@@ -1,7 +1,7 @@
 This page is for keeping an occasionally updated list of known bugs or issues (for the Beta version). This will help to explain unexpected behavior and keep track of things to fix or improve.
 
 # Known Bugs List
-Last updated December 19th 2023
+Last updated December 24th 2023
 
 ## Group 1 Bugs
 We are unable to solve these issues right now due to technical limitations, but we may find a way around them eventually.
