@@ -6,7 +6,9 @@ In Factorio you can build and ride a variety of vehicles including cars and trai
 
 Most vehicles are driven in the same way. Place the crafted vehicle with LEFT BRACKET and insert fuel using the shortcut of taking the fuel into your hand and inserting it into the selected vehicle with CONTROL + LEFT BRACKET. 
 Enter or exit the vehicle using the ENTER key. Accelerate using the W key and brake or accelerate in reverse using the S key. Steer to the left and right using A and D.
-In addition, you can learn the vehicle's current heading, speed, and co-ordinates by pressing K, and you can get info about the vehicle using L, such as the fuel contents.
+
+In addition, you can learn the vehicle's current heading, speed, and co-ordinates by pressing K, and you can get info about the vehicle using Y.
+You can check the fuel status by pressing RIGHT BRACKET.
  
 # Cars
 A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer and is very easy to crash because of all the obstacles across the world. It is driven with W and S for forward and backward acceleration and braking. A and D are used to steer.
