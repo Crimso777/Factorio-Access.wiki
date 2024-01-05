@@ -84,11 +84,11 @@ When preparing to automate trains, you will need to unlock and place rail signal
 
 # Accessibility of Railways: Vanilla Factorio Versus Factorio Access
 
-Accessibility for trains is being developed in phases. The current phase, starting with Factorio Access Version 0.4.0, focuses on rail placement, train station and train building, and manual driving on single-line and single-train rail systems. We have also recently added subautomatic and fully automatic trains via the instant scheduler. Future additions will include more safety features and support for rail forks, one-way rails, and multi-train systems.
+Accessibility for trains has been developed in phases. As of Version 0.4.9, most features about trains have been made accessible. You can even build custom train schedules and multi-train systems. Some restrictions still exist, such as not being able to freely place regular rail signals or not being able to use circuit networks at train stations.
 
 ## Accessibility of rail placement
 
-Building a rail system start by placing down a single rail. Then, vanilla Factorio uses a rail planner tool that uses the computer mouse to draw valid rail segments. Factorio Access instead has newly developed tools:
+Building a rail system starts by placing down a single rail. Then, vanilla Factorio uses a rail planner tool that uses the computer mouse to draw valid rail segments. Factorio Access instead has newly developed tools:
 
 - Rail appending tool - Adds one more rail unit to a nearby end rail. Compatible with build lock.
 - Rail structure buildig menu - For a selected end rail, adds a correctly oriented rail structure to the open end.
@@ -97,13 +97,13 @@ Building a rail system start by placing down a single rail. Then, vanilla Factor
 
 After placing a train stop, vanilla Factorio offers visual cues about the spaces where a stopped train's wagons would be located along the station. Factorio Access has implemented a similar system for straight rails where "station spaces" are read out. These spaces are used to decide where to place inserters or pumps to load or unload a stopped train.
 
-## Accessibility of manual train driving
+## Accessibility of manual train driving (this section is outdated **)
 
 Train driving in Factorio Access has the same keyboard controls as vanilla Factorio. An additional tool provided is the rail analyzer, activated with the J key. The analyzer reads out the structures ahead along the rails, as well as the distance to them.
 
 As for avoiding other trains as you drive, Vanilla Factorio relies of visual observation of your surroundings, while Factorio Access will offer new railway safety features in the future. Meanwhile, the safest train system is a system where the rail lines have only one train each and do not overlap at all. If trains never occupy the same spot, they can never collide. A planned tool is a tool that forces the train you drive to stop at closed rail signals (while vanilla Factorio allows drivers to ignore rail signals).
 
-## Accessibility of rail signals
+## Accessibility of rail signals (this section is outdated **)
 
 Vanilla Factorio allows placing rail signals or rail chain signals freely and individually, using the mouse and visual cues. It allows you to define one way rails or design complex junctions but you have to visually analyze the rail systems carefully in order to avoid deadlocks or crashes. Factorio Access provides a simplified and restricted form of signal placement where you can place pairs of chain signals on any straight mid rail. This restriction makes deadlocks much less likely but it does not allow having one-way rails. However, there are plans to later allow building one-way bypass areas.
 
@@ -130,7 +130,7 @@ For both rails to find the same co-ordinate axes, you may need to delete and rel
 
 A rail intersection forms when two independent rail segments cross over each other. This can happen while using the rail appending tool and so it does not require placing a structure. You can have many intersections in the same area but be aware that only one train can safely pass through an intersection at a time. You need to add signals around intersections so that automatic trains can use them without crashing.
 
-## Future content: Building forks and junctions
+## Building forks and junctions (this section is outdated **)
 
 In the future, you will be able to build rail forks and junctions as structures. You need to add signals around junctions so that automatic trains can use them without crashing.
 
@@ -139,7 +139,7 @@ In the future, you will be able to build rail forks and junctions as structures.
 * When building parallel rail segments, it is recommended to have at least 4 tiles of space between them in order to leave space for infrastructure such as rail signals, connecting rails, or crossing buildings. This is automatically enforced for the rail appending tool.
 * In case of bugs, be sure to save regularly. There is a known bug related to extending rails after building a train stop on an end rail.
 
-## Future content: Building multi-train systems
+## Future content: Building multi-train systems (this section is outdated **)
 
 When you have more than one train in a rail system, you introduce the possibility for crashing trains or trains becoming deadlocked at junctions. The easiest way to prevent such issues is to have only one train for each rail line in the system, while different lines having intersections is not a problem. However, sometimes you want two rail lines to share a rail segment because they both go the same way for a while, or maybe sometimes you even want two rail lines to share the same train stop. This would mean you need to construct rail forks with the structure builder. Rail chain signals that follow the guidelines of Factorio Access will ensure that one train waits for another to leave the shared rail segments before it tries to enter. This allows train traffic to flow.
 
@@ -247,7 +247,7 @@ Rail chain signals work just like rail signals as described above, but they have
 # The rule of thumb for Factorio Access rail signals
 A train system will have no deadlocks or crashes if you add pairs of rail chain signals to every entrance and exit of every rail intersection and every rail fork. It sounds like a lot but in practice it simply means that whenever you build an intersection or fork, just make sure to add signals to every rail going in or out and you are set. This works because the extra checks of rail signals ensure that trains do not leave their station areas unless they have a clear path through the whole rail system.
 
-# Future content: When your rail system has too much traffic
+# Future content: When your rail system has too much traffic (this section is outdated **)
 If your trains are often late because they are constantly waiting for the system to be empty, you can introduce some bypass areas along the most shared rail segments of the system.
 
 
@@ -273,9 +273,7 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 
 * Behind each inserter place a chest. The cargo wagon will unload into these chests which can altogether hold more items than the wagon can, forming an item buffer. If you place inserters behind the chests and have them all output onto the same transport belt, you now have your ore belt ready to go.
 
-
 * The station is now ready.
-
 
 ## Step 2. Lay down the rails from the unloading station to the ore patch.
 
