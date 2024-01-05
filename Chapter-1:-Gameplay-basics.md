@@ -4,45 +4,52 @@
 This chapter covers the basics and the details about controls and concepts in the game. The addition of details makes the chapter exceptionally long. Therefore feel free to skip reading some sections depending on what you want to find out about.
 
 # Starting the game
-Be sure to have your screen reader running before starting the launcher. The game can be started by running launcher.exe inside the Factorio folder. This will open the custom starting menu. You can create a new savegame or continue an old one. One new game map option is our handpicked preset map known as Compass Valley, about which more info can be found on the respective wiki page. Afterwards, the game will start loading, as indicated by the Factorio music riff. 
+Be sure to have your screen reader running before starting the launcher. The game can be started by running the mod's own launcher.exe file inside the Factorio folder. This will open the custom starting menu. You can create a new savegame or continue an old one. One new game map option is our handpicked preset map known as Compass Valley, about which more info can be found on the respective wiki page. We recommend starting with Compass Valley or Peaceful or Easy settings. After selecting a preset, the game will start loading, as indicated by the Factorio music riff. 
 
-Loading time can take anywhere between 10 seconds and a few minutes, depending on your computer specs, whether the game was recently updated, and also the graphics settings. The game is ready to play when you start hearing ambient sounds.
+Loading time can take anywhere between 10 seconds and a few minutes, depending on your computer speed, on whether the game was recently updated, and also on the graphics settings. The game is ready to play when you start hearing ambient sounds, which is usually the starting cut-scene with the sound of fire and explosions. This is your recently crashed spaceship burning, but you are safely outside of it now.
 
-Every game session must start with calibration. All you have to do is first press TAB and then press SPACE. Note that calibration is no longer needed after version 0.2.0.
+You press TAB to end the cut-scene. You are now ready to run around and start interacting with entities. 
 
+# Reading the world around you
+Factorio uses a top-down view with a fixed camera. The surface of the planet is mostly flat around you, and so almost everything around can be thought of using only two dimensions. Locations and entities are referenced using compass directions, with the north always being in the "up" direction.
+
+The engineer perceives the world with their attention on one specific point at any given time. This is done using the cursor, which is a representation of their attention. When walking around, the cursor always looks at the tile in front of the engineer. However, you can make the cursor move to other points of interest temporarily. For this, you can use Cursor Mode, which moves only the cursor, while the engineer stands in place. Alternatively, you can make the cursor jump directly to nearby or distant entities identified by the engineer's scanner tool.
+
+The world is divided by the navigation system into a grid of square tiles, each about a meter wide. Every tile has coordinates. The zero, zero, point of this grid is the tile you start the game on, just below the crashed spaceship. You can use the grid by pressing "K". This will report the cursor's coordinates, which usually is the tile that you are currently facing or the position of the entity just identified by the entity scanner. 
+
+# Walking around
+The engineer can walk around using "W" "A" "S" "D" keys, with "W" walking to the North. There are different walking modes available. By default, you walk in telestep mode, where the engineer walks one tile per key tap. If you tap a new direction key, the engineer turns around accordingly but does not take a step until you tap it again. As you walk or turn, the cursor always moves over to the tile in front of you and announces what is there. This way you can find entities around you. You can walk over most tiles, such as dirt or grass. Telestep Mode announces the type of terrain on the tile in front of you unless there is something more interesting there to announce, such as an entity.
+
+You can toggle your walking mode by pressing "CONTROL + W". Some players prefer to use smooth walking for most of the time.
+
+The other walking mode is smooth walking. In this mode, the engineer runs around freely while taking audible steps. The cursor continues to stay in front of the engineer at all times but it now it announces only entities and not terrain tiles. Smooth walking allows breaking out of grid alignment, which lets the engineer squeeze through between buildings and step around smaller entities. It also makes it possible to miss small entities that you are running toward.
+
+In addition to walking, the engineer is able to move around by driving or riding vehicles, or using the teleporter tool.
 
 # Entities
 The surface of the planet is covered in entities. Most of them are natural entities such as trees and rocks, but the engineer can add their own artificial entities such as machines. Most entities are fixed in place such that they can only be picked up as items or destroyed. Moving entities can include fish, vehicles, robots, or enemies (if enabled). Apart from entities, the surface of the planet has various terrain types such as dirt, grass, or sand.
 
-
-# Items
-Everything you do in Factorio is related to items. You either need to acquire them, store them, move them, place them, process them, or use them. Entities with inventories, such as chests or machines, can hold items. 
-
-Examples of items include pieces of wood or ore, but also deployable buildings such as drills or inserters. Thanks to video game logic or perhaps space age technology, even huge buildings can exist in the convenient form of hand-sized item entities that can be held in a fairly large player inventory. Item entities can be dropped on the floor by pressing Z when holding them and they can be picked up by pressing F when standing near them. Individual item entities can also be moved by transport belts and held by inserters.
-
-Inside inventories, most item types can "stack", meaning that several of them can be put into a single item slot before the slot is full. 
-
-Some items can also be deployed as regular entities, like machines carried in the inventory being placed down as machine entities.
-
-
-# Navigation
-The engineer can perceive the world using either the cursor, which is a representation of their attention, or by running the scanner, which is a smart tool that they carry on them at all times. The scanner tool identifies and reports entities within a medium distance. 
-
-The world is divided by the navigation system into a grid of square tiles, each about a meter wide. Every tile has coordinates. The zero, zero point of this grid is the tile you start on, just below the crashed spaceship. Pressing K will report the cursor coordinates, which usually is the tile that you are currently facing. Every entity has coordinates on the navigation grid. These coordinates can be used to locate entities or calculate distances between them. 
-
-The engineer can walk around using W A S D. By default, this is in telestep mode, where the engineer turns or walks one tile per tap. As you walk, the cursor always moves to the tile in front of you and announces what is there. This way you can find entities around you. When you turn to a new direction, the cursor looks at the tile in front of you once again. You can walk over most tiles, such as dirt or grass. You will be warned about tiles that you cannot walk onto. 
-
-You can toggle between different walking modes by pressing CTRL + W. Mode 1 is the telestep mode previously described. Mode 2 is like telestep mode but the engineer takes full steps instead of hopping. Mode 3 is smooth walking, where the engineer will move similarly to in a sighted game. The player will be notified if they run into something, but otherwise will not be notified of entities they are passing. It is very fast, and also it allows squeezing past inserters and electric poles! Many instructions in the wiki assume you use Mode 1 or Mode 2 by default. 
-
-Other navigation options exist as well, such as teleporting to the location of the cursor, fast travel between user-defined fast travel points, and BStride navigation between factory buildings.
-
-
 # The entity scanner
-The engineer's portable scanner identifies and reports nearby entities and always has enough power to work. Run the scanner by pressing END. This will index all entities within about 1000 tiles. The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the list ordering. You can cycle through different entity types on the list using PAGE UP and PAGE DOWN and you can switch between different instances of the same entity type using SHIFT + PAGE UP or SHIFT + PAGE DOWN. You can reread the currently selected entity by pressing HOME. 
+The engineer's portable scanner tool identifies and reports nearby and distant entities. It always has enough power to work but it does not run continuously. You can run the scanner by pressing END. This will take a moment to index all entities within about 2500 tiles and create the scanner list for you to browse. ***
+
+The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the list ordering. You can cycle through different entity types on the list using PAGE UP and PAGE DOWN and you can switch between different instances of the same entity type using SHIFT + PAGE UP or SHIFT + PAGE DOWN. You can reread the currently selected entity by pressing HOME. 
 
 If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you press N or SHIFT + N, you can cycle between the scanner list sorting formats: distance mode and counter mode. 
 
 In cursor mode, teleport the cursor to the selected entity by pressing CONTROL + HOME. Outside of cursor mode the same key shortcut can be used to teleport your character to the selected entity.
+
+# Cursor mode
+Normally, the cursor moves with you and hovers on the tile you are facing. However, sometimes it is more useful to move the cursor without moving yourself. You can do this by switching to Cursor Mode by pressing I. The cursor will begin where it last was, but now pressing W A S D moves the cursor instead of you. 
+
+While the detached cursor can move as far away as you want, most cursor-based interactions with entities can only happen within the reach of the engineer, which is approximately 8 tiles. The cursor can be returned back to the engineer by pressing J and you can switch back to walking mode by pressing I.
+
+Cursor Mode is useful for times like when you want to manually scan an area near you, such as when locating which corner of a building has an output interface. The mode also helps when you want to precisely place down a machine in hand, or to interact with entities you cannot directly reach due to having obstacles in the way.
+
+
+# Large cursors for area scanning
+By default the cursor selects one tile at a time, but in cursor mode, it can be resized to scan larger areas. The size can be changed with CONTROL + I and with CONTROL + SHIFT + I.
+
+This new entry needs to be expanded!
 
 # Fast travel
 The fast travel feature allows you to define and name points in the world that you can teleport to whenever you want. 
@@ -59,25 +66,16 @@ Manually interacting with an entity almost always requires first selecting it wi
 
 For a selected entity, number of interactions may be possible such as reading its coordinates, opening its inventory, mining / collecting it, or moving items quickly into or out of it with cursor shortcuts. Most interactions require the engineer to be either next to the entity, or within reach, which is about 8 tiles.
 
-To attempt to mine or pick up an entity, press and hold X. It may take a few seconds to pick up an entity and a sound cue is heard during the mining and when the engineer is successful.
+To attempt to mine or pick up an entity, press and hold X. It may take a few seconds to pick up an entity and a sound cue is heard during the mining and when the engineer is successful. This automatically adds the picked up items into your inventory.
 
 To get the coordinates of the entity press K, which gives the cursor coordinates.
 
-For entities with interfaces, press LEFT BRACKET to open the interface and E to close it. The interfaces provide further information and interaction options. Often, the interfaces includes an inventory.
+For entities with interfaces, press LEFT BRACKET to open the menu interface and E to close it. The interfaces provide further information and interaction options. Usually, the interfaces includes some type of inventory that relates to items.
 
+# Items
+Everything you do in Factorio is about items. You either need to acquire them, drop them, store them, move them, deploy them, process them, or use them. Entities with inventories, such as chests or machines, can also store or process items. Some machines can move items from place to place, such as transport belts, inserters, and vehicles.
 
-# Cursor mode
-Normally, the cursor moves with you and hovers on the tile you are facing. However, sometimes it is more useful to move the cursor without moving yourself. You can do this by switching to Cursor Mode by pressing I. The cursor will begin where it last was, but now pressing W A S D moves the cursor instead of you. 
-
-While the detached cursor can move as far away as you want, most cursor-based interactions with entities can only happen within the reach of the engineer, which is approximately 8 tiles. The cursor can be returned back to the engineer by pressing J and you can switch back to walking mode by pressing I.
-
-Cursor Mode is useful for times like when you want to manually scan an area near you, such as when locating which corner of a building has an output interface. The mode also helps when you want to precisely place down a machine in hand, or to interact with entities you cannot directly reach due to having obstacles in the way.
-
-
-# Modular cursor
-By default the cursor selects one tile at a time, but in cursor mode, it can be resized to scan larger areas. The size can be changed with CONTROL + I and with CONTROL + SHIFT + I.
-
-This new entry needs to be expanded!
+Examples of items include pieces of wood or ore, but also deployable buildings such as drills or inserters. Thanks to video game logic, or perhaps space age technology, even huge buildings can exist in the convenient form of small item entities that can be held in hand, and in your fairly large player inventory. When inside inventory slots, most items can "stack", meaning that several of them can be put into a single item slot before the slot is full. The stack sizes are usually 50 to 200 for small items and 1 to 5 for large items. 
 
 # Inventory
 The engineer has a fairly large inventory that can hold thousands of items. Press E to open the inventory at any time. 
