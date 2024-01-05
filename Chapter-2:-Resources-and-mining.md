@@ -10,7 +10,9 @@ There are desert regions and grassy forest regions as well as dirt areas in betw
 You are able to significantly modify the landscape across the planet by mining the ores, cutting the trees, and removing or covering the other features when you have the tools and resources to do so. Be aware that the creatures may not particularly appreciate this.
 
 # Terrain tiles
-Individual terrain tiles might be areas of grass, areas of sand/desert, or areas of dirt. Grass and sand are almost never adjacent to each other, and they instead have gradients of various dirt types in between. The most sandy dirt is Dirt 1 and the most grassy dirt is Dirt 7 and values in between are in between. Meanwhile, the most sparse grass is Grass 4 and the most lush grass is Grass 1. This knowledge can help with navigation. For example, if you know you have mostly sand to the east and mostly grass to the west, the current dirt or grass number under you can give you a sense of where you are in between the two regions. You can also pave over the terrain with tiles of stone bricks or various kinds of concrete.
+Individual terrain tiles might be areas of grass, areas of sand/desert, or areas of dirt. Grass and sand are almost never adjacent to each other, and they instead have gradients of various dirt types in between. The most sandy dirt is Dirt 1 and the most grassy dirt is Dirt 7 and values in between are in between. Meanwhile, the most sparse grass is Grass 4 and the most lush grass is Grass 1. This knowledge can help with navigation. For example, if you know you have mostly sand to the east and mostly grass to the west, the current dirt or grass number under you can give you a sense of where you are in between the two regions. 
+
+You can also pave over the terrain with tiles of stone bricks or various kinds of concrete. Check Chapter 19 or the link at the bottom of this page for more about this.
 
 # Resources on Nauvis
 Resources that you can collect include wood from trees, water from lakes, stone and coal and various metal ores from appropriate ore patches, and oil from pools. Also, sunlight can be used to generate power.
