@@ -77,7 +77,7 @@ For a selected entity, there might be several possible interactions:
 * You can copy its settings by pressing "SHIFT + RIGHT BRACKET".
 * You can paste settings onto it by pressing "SHIFT + LEFT BRACKET".
 * You can shoot at it (not recommended) by pressing "C".
-* You can try to mine it or pick it up by holding "X".
+* You can try to mine it or pick it up by holding "X". Other mining options are available too, check Chapter 2.
 * You can collect all relevant items from inside it by pressing "CONTROL + LEFT BRACKET"
 * You can move items quickly into or out of it with other cursor shortcuts. Most interactions require the engineer to have the entity within reach, which is about 10 tiles.
 
