@@ -18,8 +18,8 @@ Resources that you can collect include wood from trees, water from lakes, stone 
 # Ores
 Ores can be found in large patches on the ground. Ore can be mined by hand or using a mining drill, and sometimes these patches are covered by trees. Ore patches can be directly next to one other, but their ore tiles will never mix. Some ores can be smelted in furnaces.
 
-# Mining
-Ores can be mined by hand at ore patches, one piece at a time. You can mine by pressing X when standing on an ore patch. Meanwhile, some ores can be collected alternatively from mining large rocks. As a third option, ores can be mined using mining drills, which include the smaller and slower burner mining drills and the larger and faster electric mining drills. While manual mining is necessary at the start of the game, one tends to transition to automated mining at a large scale using mining drills. See Chapter 3 for more about mining drills.
+# Mining ores
+Ores can be mined by hand at ore patches, one piece at a time. You can mine by pressing "X" when standing on an ore patch. Meanwhile, some ores can be collected alternatively from mining large rocks. As a third option, ores can be mined using mining drills, which include the smaller and slower burner mining drills and the larger and faster electric mining drills. While manual mining is necessary at the start of the game, one tends to transition to automated mining at a large scale using mining drills. See Chapter 3 for more about mining drills.
 
 # Iron
 Iron ore can be smelted in furnaces to get iron plates, which are the key raw material for crafting almost anything. Smelting five iron plates yields one steel plate, and steel is needed for a lot of things too. In Factorio, you can never have enough iron.
@@ -48,13 +48,13 @@ Lakes of water come in all shapes and sizes on Nauvis. Water can be extracted in
 
 You can’t pass through water bodies, except for shallow water, which does not appear with default settings.
 
-# Tree
-Trees can be found alone or in groups of varying sizes. They absorb the pollution created by machines. They can easily be chopped (by mining them) to give you wood (by pressing X when right next to them) but there is no way to plant or restore trees. Wood can be used directly as burner device fuel, and it is needed for some basic recipes. Cutting trees leaves behind stumps, which are automatically cleared away if a building is placed over them. Along with live trees, there can also be fallen trees and dead tree trunks around, which are also sources for wood.
+# Trees and forests
+Trees can be found alone or in groups of varying sizes, defined by the scanner tool as "forests". They absorb the pollution created by machines. They can easily be chopped to give you wood but there is no way to plant or restore trees. Wood can be used directly as a fuel, and it is needed for some basic crafting recipes. Cutting trees leaves behind tree stumps, which fade away in time. In addition to live trees, there can also be fallen trees and dead tree trunks around, which are also sources for wood.
 
-When clearing a large area of trees, it is easier to switch to smooth walking mode via CTRL + W and then walking in a chosen direction and holding down X. This will make the engineer mine everything they encounter as they walk around, which in this case would be stopping to chop down every tree they encounter. If the engineer chops in straight lines. After making a pass, you can switch to tele-step or step mode via CTRL + W, to move one tile over, switch back , and clear in the other direction. You should be able to clear-cut large areas that way.
+The scanner tool does not detect individual trees but only forests that have more than a handful of trees in them. When you reach a forest, you can walk up to a tree and chop it down by holding "X". Individual trees can be found using Cursor Mode and Area Scanning. Also, you can clear away all trees and tree stumps within 5 tiles of you by activating area mining by pressing "SHIFT + X".
 
-# Rock
-Rocks can be found in some areas. They can be mined to give you large amounts of stone at once. Huge rocks also give you good amounts of coal, which can help a lot at the start of the game.
+# Rocks
+Rocks can be found in some areas. They can be mined to give you large amounts of stone at once. Huge rocks also give you good amounts of coal, which can help a lot at the start of the game. You can mine rocks by holding "X". Also, you can clear away all rocks within 5 tiles of you by activating area mining by pressing "SHIFT + X".
 
 # Spaceship wreckage pieces
 A few spaceship wreckage pieces are scattered around the crash site of the main spaceship wreck. They are safe to approach after the audible burning ends, and mining them (with X) will clear them away. Some larger pieces contain salvageable resources such as iron plates. Many players like to keep the main spaceship wreck as a landmark.
@@ -64,6 +64,18 @@ Apart from natural resources, the surface of the planet also contains cliffs, sm
 
 # Cliffs
 Cliffs can be found around the world, sometime making long ridges. Cliffs have no use apart from being natural barriers that cannot be mined or fallen from. This can be helpful when building defenses but they can get in the way of construction. Cliffs in an area can be removed using cliff explosives, which are unlocked sometime after oil processing.
+
+# Area mining and obstacle clearing
+Area mining is a unique feature in Factorio Access that mines or collects certain entities within 5 tiles of you so that you do not need to lose time with searching around for them individually. You activate area mining by pressing "SHIFT + X". The result depends on what entity you have in hand or what entity is at the cursor.
+* If you are holding the instant mining tool (see the next section), everything that can be mined or collected within 5 tiles will be. 
+* If you have selected a rail, all the rails and rail signals within 7 tiles will be collected.
+* For all other cases, entities deemed as obstacles within 5 tiles will be collected or removed. This includes trees, rocks, items on the ground, and remnants such as tree stumps or scorch marks.
+* No form of area mining works on mining more than one piece of ore at a time.
+
+# The instant mining tool
+The instant mining tool, also known as the "cut paste tool", is for rapidly mining or collecting everything, except for ores. You take the tool into your hand by pressing "CONTROL + X". Everything the cursor touches will be mined instantly, except for ores. You can put the tool away by pressing "SHIFT + Q". This will not place it in your inventory, but it will still be available when needed again.
+
+The purpose of this tool is to speed up the manual deconstruction of a large factory area in case you want to do some major remodeling. Something similar is available in vanilla Factorio when you hold down the mining button and drag the cursor over everything.
 
 # [See also: Chapter 19: "Landscaping and Paving Tiles"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19%3A-Landscaping-and-Paving-Tiles)
 # [Next page: "Chapter 3: Burner devices and some starting items"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Burner-devices-and-some-starting-items)
