@@ -21,6 +21,8 @@ Chests are 1 by 1 crate-like entities that have no specific rotation. They provi
 
 Chests cannot be moved until they are picked up and they can only be picked up when empty. If you attempt to pick up a chest with items, the items in it will be transferred to you inventory first, but if your inventory fills you'll be unable to pick it up. If a chest is destroyed, all the items inside are lost. 
 
-It is possible to restrict the inventory size of a chest, which is useful for controlling automatically filled chests. When the chest inventory is open, press PAGE UP or PAGE DOWN to increase or decrease the limit by 1. Hold shift while pressing to increase or decrease by 5. Hold CONTROL while pressing to increase or decrease by the maximum amount.
+# Locking chest slots, inventory bar, or inventory restricting
+
+It is possible to restrict the inventory size of a chest, which is useful for controlling automatically filled chests. When the chest inventory is open, press "PAGE UP" or "PAGE DOWN" to increase or decrease the limit by 1. Hold "SHIFT" while pressing to increase or decrease by 5. Hold "CONTROL" while pressing to increase or decrease by the maximum amount.
 
 # [Next page: "Chapter 4: Inserters part 1: Inserter logic and burner inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-4%3A-Inserters-part-1%3A-Inserter-logic-and-burner-inserters)
