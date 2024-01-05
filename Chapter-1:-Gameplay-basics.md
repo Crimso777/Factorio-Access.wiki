@@ -13,7 +13,7 @@ You press TAB to end the cut-scene. You are now ready to run around and start in
 # Reading the world around you
 Factorio uses a top-down view with a fixed camera. The surface of the planet is mostly flat around you, and so almost everything around can be thought of using only two dimensions. Locations and entities are referenced using compass directions, with the north always being in the "up" direction.
 
-The engineer perceives the world with their attention on one specific point at any given time. This is done using the cursor, which is a representation of their attention. When walking around, the cursor always looks at the tile in front of the engineer. However, you can make the cursor move to other points of interest temporarily. For this, you can use Cursor Mode, which moves only the cursor, while the engineer stands in place. Alternatively, you can make the cursor jump directly to nearby or distant entities identified by the engineer's scanner tool.
+The engineer perceives the world with their attention on one specific point at any given time. This is done using the cursor, which is a representation of their attention. When walking around, the cursor always checks the tile in front of the engineer. However, you can make the cursor move to other points of interest temporarily. For this, you can use Cursor Mode, which moves only the cursor, while the engineer stands in place. Alternatively, you can make the cursor jump directly to nearby or distant entities identified by the engineer's scanner tool.
 
 The world is divided by the navigation system into a grid of square tiles, each about a meter wide. Every tile has coordinates. The zero, zero, point of this grid is the tile you start the game on, just below the crashed spaceship. You can use the grid by pressing "K". This will report the cursor's coordinates, which usually is the tile that you are currently facing or the position of the entity just identified by the entity scanner. 
 
@@ -43,96 +43,101 @@ By default, entries in the scan list are sorted by distance to the engineer's po
 The scan list can also be filtered so that it lists only a specific category of entries, such as listing only buildings, or only enemies. You can change the filter category by pressing "CONTROL + PAGE UP" and "CONTROL + PAGE DOWN".
 
 # Cursor mode
-Normally, the cursor moves with you and hovers on the tile you are facing. However, sometimes it is more useful to move the cursor without moving yourself. You can do this by switching to Cursor Mode by pressing I. The cursor will begin where it last was, but now pressing W A S D moves the cursor instead of you. 
+Normally, the cursor is checking the tile in front of the engineer. However, sometimes it is more useful to move the cursor without moving the engineer. You can do this by switching to Cursor Mode by pressing "I". The cursor will begin where it last was, but now pressing "W" "A" "S" "D" moves only it. You can also use the arrow keys for this. 
 
-While the detached cursor can move as far away as you want, most cursor-based interactions with entities can only happen within the reach of the engineer, which is approximately 8 tiles. The cursor can be returned back to the engineer by pressing J and you can switch back to walking mode by pressing I.
+Cursor mode is useful for tasks like exploring how buildings are positioned in an area without having to worry about moving the engineer in between them. The mode also helps when you want to precisely place down a machine in hand, or to interact with entities you cannot directly reach due to having obstacles in the way.
 
-Cursor Mode is useful for times like when you want to manually scan an area near you, such as when locating which corner of a building has an output interface. The mode also helps when you want to precisely place down a machine in hand, or to interact with entities you cannot directly reach due to having obstacles in the way.
-
-
-# Large cursors for area scanning
-By default the cursor selects one tile at a time, but in cursor mode, it can be resized to scan larger areas. The size can be changed with CONTROL + I and with CONTROL + SHIFT + I.
-
-This new entry needs to be expanded!
+The detached cursor can move as far away as you want, but most cursor-based interactions with entities can only happen within the reaching distance of the engineer, which is about 10 tiles. The cursor can be returned back to the engineer by pressing "J" or the engineer can be teleported to the cursor position by pressing "SHIFT + T". Pressing "K" will give the cursor coordinates and "SHIFT + K" will give the relative distance and direction for the cursor position. You can switch out of Cursor Mode by pressing "I".
 
 
-# Teleporting
+# Area scanning with large cursors
+In Cursor Mode, the cursor size can be increased by pressing "SHIFT + I" and decreased by pressing "CONTROL + I". When the cursor size is larger than the default of 1, the cursor is used for area scanning. The area scan counts the entities that fall within the cursor area (based on their anchor points) and then lists the entities found, sorted by count. In addition it scans for paved tiles and water tiles.
 
+# Teleporting and fast travel
+You can teleport to the cursor position by pressing "SHIFT + T". This is useful for cases like teleporting to a scan list entry. You cannot teleport while in a vehicle or when a menu is open. If the target location is not somewhere that you can stand, the nearest valid location will be the new target.
 
-# Fast travel
-The fast travel feature allows you to define and name points in the world that you can teleport to whenever you want. 
+You can also teleport to fast travel locations, which are locations that you can select and name as you please.
 
-Press V to open the fast travel menu. 
+Press "V" to open the fast travel menu. Press "W" and "S" to navigate the fast travel points list, and press "A" and "D" to navigate list options, such as renaming a point, deleting a point, or creating a new point. When creating a new point, the cursor location will be selected and you will be prompted to type in the travel point name and press "ENTER" to submit it.
 
-Press W and S to navigate defined points and press A and D to navigate options such as renaming a point, deleting a point, or creating a new point. 
-
-It is useful to set up fast travel to areas you want to revisit frequently, such as your power generation area or storage area.
+It is useful to set up fast travel to areas you want to revisit frequently, such as your power generation area or storage area. Teleporting is a feature unique to Factorio Access, meant as the alternative to vision-based path finding across an area with several obstacles.
 
 
 # Interacting with entities
-Manually interacting with an entity almost always requires first selecting it with the cursor, which is normally held in front of the engineer's face and represents their attention. When the cursor identifies an entity, it is considered to be selected. The name of the entity is read out immediately, and you can also get more information such its status by pressing RIGHT BRACKET.
+Manually interacting with an entity almost always requires first finding it with the cursor, by walking up to the entity, or using the scanner tool or Cursor Mode. When the cursor identifies an entity, it is considered to be selected. The name of the entity is read out immediately and some basic information. 
 
-For a selected entity, number of interactions may be possible such as reading its coordinates, opening its inventory, mining / collecting it, or moving items quickly into or out of it with cursor shortcuts. Most interactions require the engineer to be either next to the entity, or within reach, which is about 8 tiles.
+For a selected entity, there might be several possible interactions:
+* You can check further information about the entity, such its status, by pressing "RIGHT BRACKET".
+* You can read its written description by pressing "Y".
+* You can read its coordinates by pressing "K".
+* You can check its distance from you by pressing "SHIFT + K".
+* In Cursor Mode, you can read the exact part of an entity under the cursor when you press "K", such as the southwest corner or the north edge. 
+* You can open its menu by pressing "LEFT BRACKET".
+* You can switch between its different sectors using "TAB" and "SHIFT + TAB".
+* You can copy its settings by pressing "SHIFT + RIGHT BRACKET".
+* You can paste settings onto it by pressing "SHIFT + LEFT BRACKET".
+* You can shoot at it (not recommended) by pressing "C".
+* You can try to mine it or pick it up by holding "X".
+* You can collect all relevant items from inside it by pressing "CONTROL + LEFT BRACKET"
+* You can move items quickly into or out of it with other cursor shortcuts. Most interactions require the engineer to have the entity within reach, which is about 10 tiles.
 
-To attempt to mine or pick up an entity, press and hold X. It may take a few seconds to pick up an entity and a sound cue is heard during the mining and when the engineer is successful. This automatically adds the picked up items into your inventory.
+When mining an entity, it may take a few seconds to pick up the entity and a sound cue is heard during the mining, and also when the mining finishes. This automatically adds the picked up items into your inventory.
 
-To get the coordinates of the entity press K, which gives the cursor coordinates.
-
-For entities with interfaces, press LEFT BRACKET to open the menu interface and E to close it. The interfaces provide further information and interaction options. Usually, the interfaces includes some type of inventory that relates to items.
+Most entity interactions involve opening its menu, which requires the entity to be within reach, about 10 tiles. Menu options are usually related to items.
 
 # Items
 Everything you do in Factorio is about items. You either need to acquire them, drop them, store them, move them, deploy them, process them, or use them. Entities with inventories, such as chests or machines, can also store or process items. Some machines can move items from place to place, such as transport belts, inserters, and vehicles.
 
-Examples of items include pieces of wood or ore, but also deployable buildings such as drills or inserters. Thanks to video game logic, or perhaps space age technology, even huge buildings can exist in the convenient form of small item entities that can be held in hand, and in your fairly large player inventory. When inside inventory slots, most items can "stack", meaning that several of them can be put into a single item slot before the slot is full. The stack sizes are usually 50 to 200 for small items and 1 to 5 for large items. 
+Examples of items include pieces of wood or ore, but also deployable buildings such as drills or inserters. Thanks to video game logic, or perhaps space age technology, even huge buildings can exist in the convenient form of small item entities that can be held in hand, and in your fairly large player inventory. When inside inventory slots, most items can "stack", meaning that several of them can be put into a single item slot before the slot is full. The stack sizes are usually 50 to 200 for small items and 1 to 5 for large items. Stacks can also be partially filled.
 
 # Inventory
-The engineer has a fairly large inventory that can hold thousands of items. Press E to open the inventory at any time. 
+The engineer has a fairly large inventory that can hold up to thousands of items. It is composed of a grid of slots that is 10 wide and at least 20 high. Any slot can take any item stack, but only one stack at a time. Press "E" to open the inventory menu, which will immediately select and read the first slot. You can move along slots with "W" "A" "S" "D". Each slot will announce the name of the item in it, maybe give some details, and then give a count of how many units the item stack has. When you reach the end of an inventory row, the cursor cycles back to the start of the same row. Therefore you need to move the cursor in two directions to cover the whole inventory.
 
-It is a grid of slots that is 10 wide and about 20 high, with every slot taking up one type of item at a time. Items you have will always fill into the slots in a sorted order, starting from the top left. 
+For the selected item slot, you have a few options. 
+* You can press "K" to get the row and column number for this slot. 
+* You can press "Y" to read the item's description, which begins with its deployed sized, if applicable. 
+* You can take the item into your hand by pressing "SHIFT + LEFT BRACKET". This makes the cursor hold the item.
+* You can assign the item to a quickbar slot (explained in a later section) by pressing "CONTROL" and the appropriate number key.
+* If in the inventory menu itself, you can try to equip the item by pressing "SHIFT + LEFT BRACKET".
+* If in a building menu, you can smart-insert the item stack into the building by pressing "SHIFT + LEFT BRACKET".
+* More options will be implemented regarding other features.
 
-You can move along slots with W A S D. Each slot will announce the item in it, give some details, and a count. Note that continuously pressing D will make you cycle through only the top row.
+The game always keeps the player inventory sorted with specific rules. For example, items will start filling in from the first row at the top. When a slot becomes empty, every slot after it shifts back to close the gap. Also, if you have multiple stacks of the same item, they will always be side by side except when the end of one row carries over to the start of the next row. Items are sorted according to their categories, which are further explained in a later section, and within the categories they have a particular order as well, based on a hidden sorting number for each item type.
 
-A limited number of each item can stack into the same slot, so items you have a lot of will take up multiple slots. Different items have different stack sizes, such as ores having 50 and metal plates having 100.
-
-When selecting an item, you can press L to read its description. If the item can be placed, you will first here the dimensions of its entity, such as 2x2. 
-
-You can take a selected item in your hand by pressing LEFT BRACKET. The item in hand will now occupy the cursor. If you try to take a different item, the item already in hand will return to the inventory. Be sure to close the inventory when you have picked up an item by pressing E again.
-
+The inventory menu is also the menu where you can do specific actions such as checking your weapons and armor equipment, or switching to the crafting menu.
 
 # Entity inventories
-Non-player entities in the game can have inventories too. For example, chests can hold lots of different items of any type, while machines tend to have inventory slots reserved for items with special functions, like a furnace having one slot each for the ore input, smelted output, and fuel.
+Non-player entities in the game can have inventories too. For example, chests can hold lots of different items of any type, while machines tend to have different inventory types that have slots reserved for items with special functions, like a furnace having one slot each for the input ore, the output smelted item, and the fuel item.
  
-An entity inventory is opened along with its interface by selecting it with the cursor and pressing LEFT BRACKET. Entity inventories can be navigated using W A S D. When the entity inventory is open, you can switch between it and the engineer's inventory using TAB. Sometimes an entity has multiple inventories in its interface, such as a separate one for module slots, and again one can cycle through them using TAB.
+An entity inventory is opened along with its interface by selecting it with the cursor and pressing "LEFT BRACKET". Entity inventories can be navigated using "W" "A" "S" "D". Often times, an entity has multiple inventories, with each representing a different sector of a building. You can cycle between the different sectors of a building, as wells as the player inventory, by pressing "TAB" or "SHIFT + TAB".
 
-Selected items can be picked up to your hand using LEFT BRACKET. Then you can put them into a selected slot by pressing LEFT BRACKET or you can move them into your own inventory by pressing SHIFT + Q. You can also use various smart inserting techniques to quickly and easily interact with entity inventories.
+Selected items in a building inventory can be picked up to your hand using "LEFT BRACKET". Then you can put them into a selected slot somewhere else by pressing "LEFT BRACKET", or you can move them into your own inventory by pressing "SHIFT + Q". You can also use various smart inserting techniques to quickly and easily interact with entity inventories.
 
-
-# Inventory shortcut 1: Smart inserting items between open inventories
-The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item in one inventory, you press SHIFT + LEFT BRACKET and the item's stack will automatically move to an applicable slot in the other inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot and you can smart insert the furnace's smelted output into your inventory. If there are no applicable slots due to reasons such as the destination slots being full, the selected item stack empties as much as possible and then it does not move.
-
-
-# Inventory shortcut 2:-Bulk stack transfer between open inventories. 
-When you have a building inventory open, pressing CONTROL + LEFT BRACKET for a selected item in an inventory will cause an attempt to transfer the entire supply of this item to the other inventory. Non-transferred items will remain in their original inventory. Similarly, pressing CONTROL + RIGHT BRACKET will try to transfer half of the entire supply of the selected item.
+# Item transfer shortcuts
+## 1: Smart inserting items between open inventories.
+The easiest way to move items between player and entity inventories is via smart inserting. When you select an appropriate item in one inventory, you press "SHIFT + LEFT BRACKET" and the item's stack will automatically move to an applicable slot in the other entity's inventory. For example, you can smart insert coal from your inventory into a furnace fuel slot, or you can smart-insert ammo from a chest directly into your ammo slots. If there are no applicable slots for smart inserting, due to reasons such as the destination slots being full, the selected item stack transfers as much as possible and then it stops.
 
 
-# Inventory shortcut 3:-Inventory transfer between open inventories. 
-When you have a building inventory open and select an empty slot, pressing CONTROL + LEFT BRACKET will cause an attempt to transfer the full contents of the selected inventory into the other inventory. This is useful for easily filling up labs and assembling machines with everything applicable from your own inventory instead of searching for items individually. Non-transferred items will remain in their original inventory. Similarly, pressing CONTROL + RIGHT BRACKET on an empty slot will try to transfer half of the entire supply of every item.
+## 2: Bulk stack transfer between open inventories. 
+When you have a building inventory open, pressing "CONTROL + LEFT BRACKET" for a selected item in an inventory will cause an attempt to transfer the entire supply of this item to the other inventory. Non-transferred items will remain in their original inventory. Similarly, pressing "CONTROL + RIGHT BRACKET" will try to transfer half of the entire supply of the selected item.
+
+
+## 3: Full inventory transfer between open inventories. 
+When you have a building inventory open and select an empty slot, pressing "CONTROL + LEFT BRACKET" will cause an attempt to transfer the full contents of the selected inventory into the other inventory. This is useful for easily filling up labs and assembling machines with everything applicable from your own inventory instead of searching for the applicable items individually. Non-transferred items will remain in their original inventory. Similarly, pressing "CONTROL + RIGHT BRACKET" on an empty slot will try to transfer half of the entire supply of every item.
 
 
 # Items in hand
-The item in hand is held by the cursor. Usually an item comes to hand by picking it out of an inventory using LEFT BRACKET, or by using a shortcut. 
+The item in hand is held by the cursor. Usually an item comes to hand by picking it out of an inventory using "LEFT BRACKET", or by using a quickbar shortcut. 
 
-You can query the item currently in hand by pressing Q. You can put it away by pressing SHIFT + Q and it is returned to the inventory.
+You can query the item currently in hand by pressing "Q". You can put it away by pressing "SHIFT + Q" and it is returned to the inventory. If the player inventory menu is open (by itself), you can also press "CONTROL + Q" to put away the item stack in hand and locate it from its inventory slot.
 
 
-# Deploying items (or building)
-If the item in hand is deployable, the cursor will automatically be trying to place it as a deployed entity and thus be showing a preview of the entity. Note that the graphical previews that appear in cursor mode are sometimes different from the actual previews. We have added our own drawings to remedy this.
+# Building or deploying items
+If the item in hand is deployable, the cursor will automatically be trying to place it as a deployed entity and thus be showing a preview of the entity. This will make it read out preview information. Note that the graphical previews that appear in preview mode do not match the vanilla cursor preview locations, and so the mod draw its own footprints of the mod placement preview locations.
 
-Since you cannot place entities on the tile you stand on, you may need to move out of the way of machines you are trying to place on a precise spot.
+In cursor mode, the entity preview is always held from the northwest corner. This also true for trying to place the entity while walking, but only when you are facing south or east. If you are facing west, it will hold the north east corner so that the preview extends to the west from you. If you are facing north, it will hold the south west corner so that the preview extends to the north from you. 
 
-In cursor mode, the entity preview is always held from the northwest corner. This also true for walking mode when you are facing south or east. If you are facing west, it will hold the north east corner. If you are facing north, it will hold the south west corner. 
-
-It is much easier to precisely place entities when in cursor mode, because you can walk out of the way and just let the cursor drop the item. Pressing K in cursor mode is helpful because it reads out the relative part of the entity that the cursor is hovering over. Over empty tiles, it reads the coordinates of the cursor, and states the dimensions of the preview object in hand. You can use this information to align buildings before you place them. Afterward, nudging is an option too for most buildings.
+It is much easier to precisely place entities when in cursor mode, because you can walk out of the way and just let the cursor drop the item. Pressing "K" in cursor mode is helpful because it reads out the relative part of any other entity that the cursor is hovering over. Over empty tiles, it reads the coordinates of the cursor, and states the dimensions of the preview object in hand. You can use this information to align buildings before you place them. Afterward, nudging is an option too for most buildings.
 
 # Build lock mode (available in version 0.3.1 and after)
 If you press CONTROL + B with an item in hand, it will enable build lock mode, where the game will try to build an entity every time the player or cursor is moved. This is useful for when you want to build repeating structures such as pipes or rails. Switching in or out of cursor mode or emptying your hand automatically disables build lock mode, and you can also do so by pressing CONTROL + B again. Note that you cannot use this mode during smooth walking mode.
@@ -172,12 +177,12 @@ Items that do not fit will stay in your inventory.
 
 
 # Cursor shortcut 4: The picker tool
-If the cursor is hovering over a machine and you have more of the same machine in your inventory, you can grab in hand the stack in your inventory by pressing SHIFT + Q.
+If the cursor is hovering over a machine and you have more of the same machine in your inventory, you can grab in hand the stack in your inventory by pressing "SHIFT + Q".
 
-The picker tool also has a couple unique shortcuts. For example if you select ore on the ground and press SHIFT + Q you will automatically get a mining drill in hand from the inventory.
+The picker tool also has a couple unique shortcuts. For example if you select ore on the ground and press "SHIFT + Q" you will automatically get a mining drill in hand from the inventory.
 
 
-# Cursor shortcut 5: Copy entity settings
+# Cursor shortcut 5: Copying and pasting entity settings
 When the cursor is over an entity and your hand is empty, copy entity settings with SHIFT + RIGHT BRACKET, and paste the settings on another entity with SHIFT + LEFT BRACKET. The best examples of this feature is copying the recipe from one assembling machine to another, or copying the filter setting from one filter inserter to another. You can hear sound cues when settings are copied and pasted, although the game currently will not explicitly tell you what changes after a paste action.
 
 
