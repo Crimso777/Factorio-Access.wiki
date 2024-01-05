@@ -80,4 +80,4 @@ The instant mining tool, also known as the "cut paste tool", is for rapidly mini
 The purpose of this tool is to speed up the manual deconstruction of a large factory area in case you want to do some major remodeling. Something similar is available in vanilla Factorio when you hold down the mining button and drag the cursor over everything.
 
 # [See also: Chapter 19: "Landscaping and Paving Tiles"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19%3A-Landscaping-and-Paving-Tiles)
-# [Next page: "Chapter 3: Burner devices and some starting items"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Burner-devices-and-some-starting-items)
+# [Next page: "Chapter 3: Furnaces, mining drills, and chests"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3%3A-Furnaces%2C-mining-drills%2C-and-chests)
