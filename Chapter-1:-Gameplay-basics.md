@@ -139,8 +139,14 @@ In cursor mode, the entity preview is always held from the northwest corner. Thi
 
 It is much easier to precisely place entities when in cursor mode, because you can walk out of the way and just let the cursor drop the item. Pressing "K" in cursor mode is helpful because it reads out the relative part of any other entity that the cursor is hovering over. Over empty tiles, it reads the coordinates of the cursor, and states the dimensions of the preview object in hand. You can use this information to align buildings before you place them. Afterward, nudging is an option too for most buildings.
 
-# Build lock mode (available in version 0.3.1 and after)
-If you press CONTROL + B with an item in hand, it will enable build lock mode, where the game will try to build an entity every time the player or cursor is moved. This is useful for when you want to build repeating structures such as pipes or rails. Switching in or out of cursor mode or emptying your hand automatically disables build lock mode, and you can also do so by pressing CONTROL + B again. Note that you cannot use this mode during smooth walking mode.
+# Build lock mode
+If you press "CONTROL + B" with an item in hand, it will enable build lock mode, where the game will try to build an entity every time the player or cursor is moved. This is useful for when you want to build repeating structures such as pipes or rails or transport belts. Switching in or out of cursor mode or emptying your hand automatically disables build lock mode, and you can also do so by pressing "CONTROL + B" again.
+
+Build lock mode has some special cases for certain items:
+* If you have a rail in hand, build lock mode will constantly try to append rails around you. This will fail about half of the time if you are walking in a straight line but it will still extend the rail as desired.
+* If you have a transport belt type in hand and if you are NOT in Cursor mode, changing your direction will automatically change the building direction in hand so that the belt will follow you along. However, the game will fail to build the belt corners automatically, so you will need to go back and add them yourself.
+* If you have a small electric pole or a big electric pole in hand, the game will place them down with big gaps as you run so that they connected at maximum allowed distance. This lets you carry power far away easily but there are gaps between the poles.
+* If you have a medium electric pole or a substation in hand, the game will place them down with connected coverage so that they produce a continuously powered space behind you as you run. Normally medium electric poles can reach further but it would cause coverage gaps.
 
 # Rotating and nudging
 Some deployed entities can be rotated, such as mining drills. You can rotate the entity preview of an item held in hand by 90 degrees by pressing R. Similarly, you can rotate an entity on the ground by selecting it with the cursor and pressing R. The reader will announce the current rotation of the entity after every press.
