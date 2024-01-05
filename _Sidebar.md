@@ -26,7 +26,7 @@
 
 [[Chapter 2: Resources and mining]]
 
-[[Chapter 3: Burner devices and some starting items]]
+[[Chapter 3: Furnaces, mining drills, and chests]]
 
 [[Chapter 4: Inserters part 1: Inserter logic and burner inserters]]
 
