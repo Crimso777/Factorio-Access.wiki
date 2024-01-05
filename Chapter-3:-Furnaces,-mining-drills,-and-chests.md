@@ -21,8 +21,13 @@ Chests are 1 by 1 crate-like entities that have no specific rotation. They provi
 
 Chests cannot be moved until they are picked up and they can only be picked up when empty. If you attempt to pick up a chest with items, the items in it will be transferred to you inventory first, but if your inventory fills you'll be unable to pick it up. If a chest is destroyed, all the items inside are lost. 
 
-# Locking chest slots, inventory bar, or inventory restricting
+# Chest inventories versus player inventories
+Chest inventories and player inventories have some important differences:
+* The player inventory always keeps itself sorted and puts all the empty spaces to the bottom. The chest inventory does not sort itself at all and you can mix the item stacks and empty spaces as you please.
+* The player inventory has a row length of 10 and chest inventories have a row length of 8, which matches the capacity of every chest being a multiple of 8. While in vanilla Factorio chest inventory row length is 10, we made this adjustment for the Access mod so that moving up and down the rows will not sometimes skip over multiple rows at once due to the last row being incomplete.
+* Player inventories do not support locked slots but chests inventories do.
 
-It is possible to restrict the inventory size of a chest, which is useful for controlling automatically filled chests. When the chest inventory is open, press "PAGE UP" or "PAGE DOWN" to increase or decrease the limit by 1. Hold "SHIFT" while pressing to increase or decrease by 5. Hold "CONTROL" while pressing to increase or decrease by the maximum amount.
+# Locking chest slots (also called inventory bar or inventory restricting)
+It is possible to restrict the inventory size of a chest, which is useful for preventing the overfilling of automatically filled chests. When the chest inventory is open, press "PAGE UP" or "PAGE DOWN" to increase or decrease the limit by 1. Hold "SHIFT" while pressing to increase or decrease by 5. Hold "CONTROL" while pressing to increase or decrease by the maximum amount.
 
 # [Next page: "Chapter 4: Inserters part 1: Inserter logic and burner inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-4%3A-Inserters-part-1%3A-Inserter-logic-and-burner-inserters)
