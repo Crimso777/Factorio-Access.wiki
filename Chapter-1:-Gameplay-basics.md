@@ -30,13 +30,17 @@ In addition to walking, the engineer is able to move around by driving or riding
 The surface of the planet is covered in entities. Most of them are natural entities such as trees and rocks, but the engineer can add their own artificial entities such as machines. Most entities are fixed in place such that they can only be picked up as items or destroyed. Moving entities can include fish, vehicles, robots, or enemies (if enabled). Apart from entities, the surface of the planet has various terrain types such as dirt, grass, or sand.
 
 # The entity scanner
-The engineer's portable scanner tool identifies and reports nearby and distant entities. It always has enough power to work but it does not run continuously. You can run the scanner by pressing END. This will take a moment to index all entities within about 2500 tiles and create the scanner list for you to browse. ***
+The engineer's portable scanner tool identifies and reports nearby and distant entities. It always has enough power to work but it does not run continuously. You can run the scanner by pressing END. This will take a moment to scan and index all entities within about 2500 tiles and create the scan list for you to browse. You can go up and down the entries on this list by pressing "PAGE UP" and "PAGE DOWN" and you can re-check the current entry by pressing "HOME". The "UP" and "DOWN" arrow keys can be used for this as well but not in Cursor Mode. When you read a scan entry, your cursor automatically jumps to the listed position. This allows you to explore around the scanned position in Cursor Mode or to teleport to the position by pressing "SHIFT + T".
 
-The entity distances will update as you walk around but you will need to scan again to find new entities and refresh the list ordering. You can cycle through different entity types on the list using PAGE UP and PAGE DOWN and you can switch between different instances of the same entity type using SHIFT + PAGE UP or SHIFT + PAGE DOWN. You can reread the currently selected entity by pressing HOME. 
+Every entry in the scan list represents an entity that existed at that specific position at the time of scanning. Therefore moving or destroyed entities will be listed incorrectly. 
 
-If you hold CONTROL you can cycle through entity categories instead to filter the scan results list. If you press N or SHIFT + N, you can cycle between the scanner list sorting formats: distance mode and counter mode. 
+If there are multiple instances of the same entity, they will be all listed in the same entry in the scan list, so that every time you go up or down the scan list, it will read a new type of entry. When you want to switch between different instances of the same entry, such as finding different forests, use "SHIFT + PAGE UP" and "SHIFT + PAGE DOWN".
 
-In cursor mode, teleport the cursor to the selected entity by pressing CONTROL + HOME. Outside of cursor mode the same key shortcut can be used to teleport your character to the selected entity.
+Some entities have special rules for being organized in the scan list. For example, resource entities such as ore patches, forests, and water bodies, are always listed as aggregate entities. One instance of an aggregate entity represents an entire area filled with the relevant resource, such as an entire lake or entire ore patch, and the reported position for an aggregate entity is usually the position of the closest edge.
+
+By default, entries in the scan list are sorted by distance to the engineer's position at the time of scanning. If you move after completing a scan, the relative distance of an entry according to your current position will change and remain correct, but the reference position used for sorting the list will not change. You can refresh the reference position by scanning again from your new position or by pressing "SHIFT + N" to re-sort. You can also sort scan list entries by number instead of distance, by pressing "N", meaning that the entities counted the most will be listed first.
+
+The scan list can also be filtered so that it lists only a specific category of entries, such as listing only buildings, or only enemies. You can change the filter category by pressing "CONTROL + PAGE UP" and "CONTROL + PAGE DOWN".
 
 # Cursor mode
 Normally, the cursor moves with you and hovers on the tile you are facing. However, sometimes it is more useful to move the cursor without moving yourself. You can do this by switching to Cursor Mode by pressing I. The cursor will begin where it last was, but now pressing W A S D moves the cursor instead of you. 
@@ -50,6 +54,10 @@ Cursor Mode is useful for times like when you want to manually scan an area near
 By default the cursor selects one tile at a time, but in cursor mode, it can be resized to scan larger areas. The size can be changed with CONTROL + I and with CONTROL + SHIFT + I.
 
 This new entry needs to be expanded!
+
+
+# Teleporting
+
 
 # Fast travel
 The fast travel feature allows you to define and name points in the world that you can teleport to whenever you want. 
