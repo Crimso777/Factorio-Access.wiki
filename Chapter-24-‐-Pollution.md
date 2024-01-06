@@ -17,4 +17,4 @@ Burner machines are big polluters. For electrical machines, the amount of pollut
 
 # Pollution reduction strategies
 
-# Next page: [Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Crimso777/Factorio-Access/wiki/Worker-robots-part-2-%E2%80%90-Logistics-networks)
+# Next page: [Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-25-%E2%80%90-Worker-robots-part-2-%E2%80%90-Logistics-networks)
