@@ -267,5 +267,5 @@ When looking at progress in general terms, while there is limited consensus abou
 
 
 
-# [Next page: "Chapter 2 - Resources and mining"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2---Resources-and-mining)
+# [Next page: "Chapter 2 - Resources and mining"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2-%E2%80%90-Resources-and-mining)
 # ["See also: Early Game Milestones"](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
