@@ -4,11 +4,15 @@
 # Obtaining and transporting oil
 Oil is extracted from the ground using pumpjacks, which can only be built on top of oil pools that are found already exposed in oil fields. Every oil pool has a yield percentage which translates to how much oil is extracted in each cycle of the pumpjack. This yield decreases as the pool gets drained, but it never reaches zero, meaning that you are guaranteed a trickling supply of crude oil in the late game, although usually it becomes inefficient enough for you to seek additional oil fields.
 
-Unlike all the starting ores, oil fields are located far from the crash site by design. Therefore, the first challenge with oil processing is arranging the logistics to get it back to your base. There are three main options available for transporting oil: Building a long pipeline, building a long train line, or building a long transport belt. Alternatively, you may prefer to do your oil processing by the oil field itself, although this would mean having transport various oil products back to the base instead of just crude oil. 
+Unlike all the starting ores, oil fields are located far from the crash site by design. Therefore, the first challenge with oil processing is arranging the logistics to get it back to your base. There are three main options available for transporting oil: Building a long pipeline, building a long train line, or building a long transport belt. Alternatively, you may prefer to do your oil processing by the oil field itself, although this would mean having to transport various oil products back to the base instead of just crude oil. 
 
-The oil pipeline option is generally the cheapest one. For the pipeline, a single pipe with no pumps on it is sufficient at the start. In order to keep the oil flow high, it is recommended to use long stretches of underground pipes as much as possible, because underground segments do not count towards the pressure drop that occurs as pipes get longer. Afterward, if needed, occasional pumps can be added along the pipeline. For a train line, oil can be transported in fluid wagons, or put in steel barrels that go into cargo wagons. The train line can be automatic or manual. For the transport belt, the oil must be put in steel barrels.
+The oil pipeline option is generally the cheapest one. For the pipeline, a single pipe with no pumps on it is sufficient at the start. In order to keep the oil flow high, it is recommended to use long stretches of underground pipes as much as possible, because underground segments do not count towards the pressure drop that occurs as pipes get longer. Afterward, if needed, occasional pumps can be added along the pipeline. 
 
-The second main challenge with obtaining oil is getting power to your oil fields in order to make the pumpjacks work. One option for this is to have long power lines running alongside your pipeline or train line, which is quite doable with big electric poles. The other option is to generate power locally at the oil fields. Solar panels are quite feasible in this use case because even when they don't work at night, they tend to be enough to keep your oil supply going. Alternatively, you can turn some of the local oil into solid fuel to run a local steam engine plant.
+The train line is usually the most effective option. For a train line, oil can be transported in fluid wagons, or put in steel barrels that go into cargo wagons. The train driving can be automatic or manual. 
+
+The transport belt option is generally not worth it compared to the pipeline option, because the oil must be put in steel barrels and the empty barrels must be transported back.
+
+The second main challenge with obtaining oil is getting power to your oil fields in order to make the pumpjacks work. There are several possible solutions to this. One option for this is to have long power lines running alongside your pipeline or train line, which is quite doable with big electric poles. Otherwise, you need to generate power at the oil fields. Solar panels are quite feasible in this use case because even when they don't work at night, they tend to be enough to keep your oil supply going. Alternatively, you can turn some of the local oil into solid fuel to run a local steam engine plant. Or, as a more unusual alternative, you can transport coal or steam to the oil field via train and run some generators there.
 
 
 # Oil processing overview
@@ -16,11 +20,11 @@ Oil processing in Factorio begins at the oil refinery building, which can do eit
 
 
 # Oil refinery
-The oil refinery is a 5x5 building that consumes a lot of power (around half a steam engine's worth). It consists of several pipes, tanks, and a smokestack that blasts out black smoke during operation. It has two input pipes on its back with a tile of space between them and three output pipes along its front, with a tile of space in between adjacent outputs. A single oil refinery has decent production rates in general, but as with anything else in Factorio, it is useful to have multiple of them.
+The oil refinery is a 5 by 5 building that consumes a lot of power (around half of one steam engine's capacity per refinery). It consists of several pipes, tanks, and a smokestack that blasts out black smoke during operation. It has two input pipes along its back wall with a tile of space between them and three output pipes along its front wall, with a tile of space in between adjacent outputs. A single oil refinery has decent production rates in general, but as with anything else in Factorio, it is useful to have multiple of them.
 
 
 # Chemical plant
-A chemical plant is a 3x3 building that works just like an assembling machine, but it involves chemical processes that can input and/or output fluids via pipes. The building has a large storage tank, various pipes, and a smokestack that blasts out smoke while the building is operating. Its two input pipes are along its back with one tile of space in between them, and its two output pipes are similarly across its front with a tile of space in between them. The building consumes half as much power as an oil refinery. For chemical plant recipes, the input pipe for each fluid is at a fixed corner of the building that cannot be swapped, although the building can be rotated to face four directions. Apart from making oil products, chemical plants are also useful for cracking purposes after unlocking advanced oil processing.
+A chemical plant is a 3 by 3 building that works just like an assembling machine, but it involves chemical processes that can input and/or output fluids via pipes. The building has a large storage tank, various pipes, and a smokestack that blasts out smoke while the building is operating. Its two input pipes are along its back with one tile of space in between them, and its two output pipes are similarly across its front with a tile of space in between them. The building consumes half as much power as an oil refinery. For chemical plant recipes, the input pipe for each fluid is at a fixed corner of the building that cannot be swapped, although the building can be rotated to face four directions. Apart from making oil products, chemical plants are also useful for cracking purposes after unlocking advanced oil processing.
 
 
 # Basic oil products
@@ -33,12 +37,12 @@ Basic oil processing is the first available refinery recipe, and it turns crude 
 When compared to advanced oil processing, basic oil processing is a lot simpler to set up because it has only one input and only one output. It also uses less space. However, it produces only about half as much output for the same amount of crude oil, and it does not produce heavy oil or light oil, which are needed for later recipes. Nevertheless, you can still use basic oil processing for the majority of your petroleum gas needs throughout the game.
 
 
-# Setting up a basic oil processing area
+# Setting up basic oil processing areas
 Generally, it is practical to set up oil processing using buildings arranged in rows. Just like how one arranges rows of assembling machines with transport belts for different items around them, one can arrange rows of chemical plants and oil refineries with pipes of different fluids around them. Individual techniques for arranging machines in rows have been outlined below.
 
 A complete setup for basic oil processing can produce solid fuel, sulfur, sulfuric acid, batteries, and plastic. As ingredients, the setup needs crude oil to make the petroleum gas, water to make sulfur, coal to make plastic, and finally iron and copper plates to make sulfuric acid and batteries. In addition, a supply of empty barrels, or steel to make empty barrels, may be useful in order to transport sulfuric acid, although it can also be piped. The area also needs a good amount of space to arrange pipes and belts, with at least 20 tiles by 20 tiles to do things comfortably.
 
-As an alternative, it is possible to split up the oil processing area to make different recipes in different areas. For example, one area can make only solid fuel, sulfur and plastic; and another area can make only acid and batteries. This would lead to the main area requiring only crude oil, coal, and water. The second area would require water, sulfur, iron, copper, and perhaps barrels.
+As an alternative, it is possible to split up the oil processing area to make different recipes in different areas of the factory. For example, the first area can make only solid fuel, sulfur and plastic. The sulfur and plastic can be shipped across the factory, including the second area, which makes only acid and batteries. This would lead to the first area requiring only crude oil, coal, and water. The second area would require water, sulfur, iron, copper, and perhaps barrels.
 
 
 # Technique: Basic oil processing row
@@ -76,7 +80,7 @@ Battery plants can be placed like plastic plants, in a row with one or zero tile
 # Full Tutorial: Setting Up an area for basic oil products
 In this explanation we will start with a crude oil pipe entering the area from the north and build towards the south. The complete area requires a supply of crude oil from the north, water from the south, and then from either east or west coal, copper plates, and iron plates. The area produces sulfur, sulfuric acid, batteries, and plastic. The area needs to be at least 30 tiles high and 15 tiles wide and can be expanded to produce also explosives and solid fuel.
 
-The setup in a glance:
+The setup in summary:
 
 * Top row: Horizontal crude oil pipe
 
