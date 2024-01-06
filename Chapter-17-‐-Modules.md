@@ -1,4 +1,4 @@
-# [Previous page: Chapter 16 - "Cars and Trains"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16---Cars-and-Trains)
+# [Previous page: Chapter 16 - "Cars and Trains"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16-%E2%80%90-Cars-and-Trains)
 
 # Modules basics
 Modules are devices that can be placed inside various electric-powered machines to modify how they behave. Using modules in machines is completely optional but producing some of them is required for progression because they are ingredients for some advanced recipes. A module is universally compatible with any machine that has module slots and it will offer the same effects to any such machine, but in terms of percentages. When multiple modules are used on a machine, their effects add up linearly. 
@@ -26,4 +26,4 @@ Productivity modules are most useful when dealing with expensive recipes. Ideal 
 Beacons are module-related machines unlocked late in game. A beacon has two module slots, but it can only accept speed or efficiency modules. The beacon transmits the effects of its modules to every applicable machine within 3 tiles of it, but only at 50% strength. A beacon would be needed only after a machine's own module slots are filled up and multiple beacons can affect a machine so that the effects stack up. Beacons consume 480 kilowatts of electricity.
 
 
-# [Next page: "Chapter 18 - Oil processing part 2 - Advanced oil processing and products"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-18---Oil-processing-part-2---Advanced-oil-processing-and-products)
+# [Next page: "Chapter 18 - Oil processing part 2 - Advanced oil processing and products"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-18-%E2%80%90-Oil-processing-part-2-%E2%80%90-Advanced-oil-processing-and-products)
