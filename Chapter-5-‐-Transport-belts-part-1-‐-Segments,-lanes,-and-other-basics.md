@@ -53,4 +53,4 @@ Select a belt unit and press "LEFT BRACKET" to open the interface. This will rea
 
 # [Next page: "Chapter 6 - Fluid handling part 1 - Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6-%E2%80%90-Fluid-handling-part-1-%E2%80%90-Fluid-behavior-and-pipes)
 
-# [See also: Chapter 10 - Transport belts part 2 - Underground belts and splitters](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10-%E2%80%90-Transport-belts-part-2-%E2%80%90--Underground-belts-and-splitters)
+# [See also: Chapter 10 - Transport belts part 2 - Underground belts and splitters](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10-%E2%80%90-Transport-belts-part-2-%E2%80%90-Underground-belts-and-splitters)
