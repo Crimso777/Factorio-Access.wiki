@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 11 - Assembling machines and automated production"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11---Assembling-machines-and-automated-production)
+# [Previous page: "Chapter 11 - Assembling machines and automated production"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11-%E2%80%90-Assembling-machines-and-automated-production)
 
 
 # Note on this chapter
@@ -209,4 +209,4 @@ There are different versions of this nifty compact setup that one can try, and c
 
 
 
-# [Next page: "Chapter 13 - Fluid handling part 2 - Flow rates, storage tanks, fluid wagons, pumps, and barrels"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13---Fluid-handling-part-2---Flow-rates%2C-storage-tanks%2C-fluid-wagons%2C-pumps%2C-and-barrels)
+# [Next page: "Chapter 13 - Fluid handling part 2 - Flow rates, storage tanks, fluid wagons, pumps, and barrels"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13-%E2%80%90-Fluid-handling-part-2-%E2%80%90-Flow-rates%2C-storage-tanks%2C-fluid-wagons%2C-pumps%2C-and-barrels)
