@@ -173,4 +173,4 @@ You can get in touch on our [Discord server](https://discord.gg/Uw7BdZ8bFR) abou
 4. Later we will also be looking for volunteer translators as we add localization support for the mod.
 5. You can also contribute to the coding, especially if you are experienced with coding. Feel free to get in touch about the current development situation. 
 
-# [Start main chapters: "Chapter 1: Gameplay basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1%3A-Gameplay-basics)
+# [Start main chapters: Chapter 1: Gameplay basics](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)
