@@ -70,10 +70,8 @@
 
 [Chapter 24 - Pollution](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-24-%E2%80%90-Pollution)
 
-[Chapter 25 - Worker robots part 2 - Logistics networks]()
+[Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Crimso777/Factorio-Access/wiki/Worker-robots-part-2-%E2%80%90-Logistics-networks)
 
-[Chapter 26 - Worker robots part 3 - Blueprints]()
+[Chapter 26 - Worker robots part 3 - Blueprints](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints)
 
 [Chapter 27 - Rocket construction and the late Game](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-27-%E2%80%90-Rocket-Construction-and-the-Late-Game)
-
-[Chapter X - Future topics]()
