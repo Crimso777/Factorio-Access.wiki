@@ -1,3 +1,3 @@
-# Previous page link missing
+# Previous page: [Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-25-%E2%80%90-Worker-robots-part-2-%E2%80%90-Logistics-networks)
 # This page is still being written
-# Next page link missing
+# Next page: [Chapter 27 - Rocket construction and the late Game](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-27-%E2%80%90-Rocket-Construction-and-the-Late-Game)
