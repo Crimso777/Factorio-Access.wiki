@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 7: Electricity part 1: Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7%3A-Electricity-part-1%3A-Basics%2C-power-distribution%2C-and-steam-power)
+# [Previous page: "Chapter 7 - Electricity part 1 - Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7---Electricity-part-1---Basics%2C-power-distribution%2C-and-steam-power)
 
 
 
