@@ -1,4 +1,4 @@
-# [Previous Page: Rocket Construction and the Late Game](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-20%3A-Rocket-Construction-and-the-Late-Game)
+# [Previous Page: Chapter 20 - missing link
 
 # Nuclear Power Intro
 
@@ -62,4 +62,4 @@ Nuclear fuel reprocessing is a recipe for centrifuges that allows you to recover
 # Kovarex Enrichment Process
 This centrifuge recipe is expensive to unlock with production science technology but it is quite useful. It allows you to convert some uranium-238 into uranium-235 so that you can get more of the rare uranium faster. However, to start using this recipe you need a stock pile of fourty units of uranium-235, which are used to make the recipe work and are refunded when the crafting cycle finishes. Kovarex enrichment is not necessary in order to do nuclear power, but it makes it a lot easier to support a large number of nuclear reactors.
 
-# [Next Page: Chapter 22: Armor equipment and guns](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-22%3A-Armor-Equipment-and-Guns)
+# [Next Page: Chapter 22 - Armor equipment and guns](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-22---Armor-equipment-and-guns)
