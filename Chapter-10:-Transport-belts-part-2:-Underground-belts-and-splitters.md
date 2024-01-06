@@ -24,35 +24,38 @@ Splitters are belt-based, multi-purpose machines that allow creating complex bel
 
 And important feature of splitters is that they preserve lanes across their inputs and outputs. For example, if the input belt has items only on its right hand lane, the output belts will both have items only on the right hand lane. 
 
-# Splitter Splitting
+# Splitter splitting
 The primary usage for a splitter is evenly splitting the contents of one or two input belts onto two output belts. This way, items flowing in from one source can be sent to multiple destinations. If the two input belts have different items, the two outputs usually get a mixture of both, while respecting the original input lanes. If you set one of the outputs as the priority, the splitter will direct all items to it until it is full, which makes remaining items go to the other output. If both inputs and both outputs are being used, the function of the splitter is better described as balancing.
 
-# Splitter Merging
+# Splitter merging
 If a splitter has two input belts and one output belt, it will evenly merge the contents of the two belts, while respecting the original lanes. If a lane on the output belt is full, items moving on corresponding lane for both the input belts will stop. If you set one of the inputs as the priority, the splitter will collect all the items it can from there and it will take from the other input belt when it has space left over.
 
 An alternative to splitter merging is building sideloading belt junctions, which are simpler but they force all contents of one belt on the nearer lane of the other belt. This halves the overall throughput and mixes lanes contents.
 
 
-# Splitter Balancing
+# Splitter balancing
 A common use for splitters is balancing the item flow on two belts that are reserved for carrying the same item type. The splitter is placed on a point where the two belts are running side-by-side. From the splitter’s perspective, there are two inputs and two outputs. By taking the items equally, the splitter ensures that both inputs are being used. By distributing output items equally the splitter ensures that both outputs are being fed. Hence the belts become balanced.
 
 Balancing is necessary for the even distribution of a limited supply input resources to multiple high-demand outputs. On the other hand, it is not a problem if the output demands are low such that the output belts are backing up.
 
-Balancing with splitters is not limited to only two belts. Many in the Factorio community have been developing fancy multi-splitter combinations that allow perfectly balancing all sorts of transport belt combinations. However, perfectly even distribution is not a requirement for balancers. If you want to balance three or more belts running side by side, it is arguably enough to place one splitter connecting every neighboring pair.
+Balancing with splitters is not limited to only two belts. Many in the Factorio community have been developing fancy multi-splitter combinations that allow perfectly balancing all sorts of transport belt combinations. However, perfectly even distribution is not a requirement for balancers, and this question only becomes relevant when belts have very high traffic. If you want to balance three or more belts that are running side by side in a basic way, it is enough to place one splitter to connect every neighboring pair, and then the overflow from underused outputs will do the rest of the balancing for you. 
 
-# Lane balancing and belt compression using a splitter and a merge junction
-Generally, the lanes of a belt reserved for single item are unbalanced due to the unequal placements of input and output inserters. This is not much of a problem since an output inserter can always take from the other lane if the nearer lane is empty. However, maximizing the utilization of both lanes may be desirable for a belt with very high traffic on it such that one completely full lane is not enough capacity. This can be done using a splitter and a safe merge junction made from belts.
+# Lane balancing using a splitter and a merge junction
+Generally, the lanes of a belt that is reserved for single item are unbalanced due to the unequal placements of input and output inserters. This is not much of a problem since an inserter can always take from the other lane if the nearer lane is empty. However, maximizing the utilization of both lanes may be desirable for a belt with very high traffic on it such that one completely full lane is not enough capacity. This can be done using a splitter and a safe merge junction made from belts.
 
-Given that a splitter does not mix any of the left and right lanes for any of its belts, it will not balance them either. However, this can be achieved by combining it with a safe merge junction. To lay out how this works, first we use the splitter to divide one unbalanced input belt into two output belts with equal item amounts despite having unbalanced lanes on. Then, we make both output belts sideload onto a new belt at the safe merge junction. Since the sideloading pours two lanes into one, each lane of the new belt now has the total of the original output lanes, and like we had said before, these totals were equalized by the splitter. Therefore our final output belt has its lanes balanced.
+Given that a splitter does not mix any of the left and right lanes for any of its belts, it will not balance them either. However, this can be achieved by combining it with a safe merge junction. To lay out how this works, first we use the splitter to divide one unbalanced input belt into two unbalanced output belts that both have exactly half of the total item count of the input belt. Then, we make both output belts sideload onto a new belt at the safe merge junction. Since the sideloading pours two lanes into one, each lane of the new belt now has exactly half of the total item count of the input belt. Therefore our final output belt has its lanes balanced.
 
-We can apply lane balancing to two input belts entering the same splitter. This will repeat the lane balancing described above with double the traffic. However, we will be ending up with two input belts being combined into one output belt. If both input belts have high traffic, then the output belt will be completely filled up at both lanes. This completely filled up belt is said to have been compressed, meaning that there is no space left between items lying on the belt.
+# Belt compression using a splitter and a merge junction
+A fully compressed belt is a belt that has no gaps on it. Every stopped belt is compressed since the items on it have nowhere to go and they fill up the gaps in between them. For a flowing belt, compression is possible by squeezing the traffic of two belts into a new third belt. 
 
-# Setting Splitter Priorities
+We do this by feeding the two belts into a splitter and creating a merge junction with the splitter's two output belts. The result of this assures that half of the total input from the two input belts ends up on one output lane and vice versa. If the two input belts have enough traffic in total to sustain one output belt, this setup will ensure that the output belt is fully compressed. Meanwhile, given that we are putting two belts into one, this reduces the overall throughput of the system unless the output belt is a faster belt.
+
+# Setting splitter priorities
 You can set the input priority of a splitter by selecting it and pressing SHIFT + LEFT ARROW or RIGHT ARROW, depending on the direction you want. Pressing the same direction twice will restore the default of equal distribution. Similarly, you can set output priority using CONTROL + LEFT ARROW or RIGHT ARROW.
 
 To recap, the input priority determines which side the splitter will collect from first, and it will collect from the other side only if it has space left over. Similarly, the output priority determines which side the splitter will deliver to first, and it deliver to the other side only if it completely fills up the priority side.
 
-# Splitter Filtering
+# Splitter filtering
 Splitter filtering is a different function to all the others because it is about separating out a specific item type, rather than distributing all item types. A splitter can be set up to reserve one of its two outputs to a specific item, while all other items are directed to the other output. This is very useful for sorting out belts that have various items on them or belts that have their lanes get mixed up. 
 
 You can set the item filter by holding in hand the item you want to filter out and pressing CONTROL + LEFT BRACKET om the splitter. You can then select the filtered item output direction using CONTROL + LEFT ARROW or RIGHT ARROW.
