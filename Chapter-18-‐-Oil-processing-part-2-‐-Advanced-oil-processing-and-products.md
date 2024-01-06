@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 17: Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17%3A-Modules)
+# [Previous page: "Chapter 17 - Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17---Modules)
 
 
 
@@ -35,4 +35,4 @@ A third recipe that oil refineries offer is coal liquification, which is unlocke
 
 
 
-# [Next page: "Chapter 19: Landscaping and Paving Tiles"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19%3A-Landscaping-and-Paving-Tiles)
+# [Next page: "Chapter 19 - Landscaping and Paving Tiles"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19---Landscaping-and-Paving-Tiles)
