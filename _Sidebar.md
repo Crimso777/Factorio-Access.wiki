@@ -22,52 +22,52 @@
 
 [Mod Main Page, now outdated](https://github.com/Crimso777/Factorio-Access/)
 
-[[Chapter 1 - Gameplay basics]]
+[[Chapter 1, Gameplay basics]]
 
-[[Chapter 2 - Resources and mining]]
+[[Chapter 2, Resources and mining]]
 
-[[Chapter 3 - Furnaces, mining drills, and chests]]
+[[Chapter 3- Furnaces, mining drills, and chests]]
 
-[[Chapter 4 - Inserters part 1: Inserter logic and burner inserters]]
+[[Chapter 4- Inserters part 1: Inserter logic and burner inserters]]
 
-[[Chapter 5 - Transport belts part 1: Segments, lanes, and other basics]]
+[[Chapter 5- Transport belts part 1: Segments, lanes, and other basics]]
 
-[[Chapter 6 - Fluid handling part 1: Fluid behavior and pipes]]
+[[Chapter 6- Fluid handling part 1: Fluid behavior and pipes]]
 
-[[Chapter 7 - Electricity part 1: Basics, power distribution, and steam power]]
+[[Chapter 7- Electricity part 1: Basics, power distribution, and steam power]]
 
-[[Chapter 8 - Technology tree, labs, and science packs]]
+[[Chapter 8- Technology tree, labs, and science packs]]
 
-[[Chapter 9 - Inserters part 2: Electric inserters]]
+[[Chapter 9- Inserters part 2: Electric inserters]]
 
-[[Chapter 10 - Transport belts part 2: Underground belts and splitters]]
+[[Chapter 10-Transport belts part 2: Underground belts and splitters]]
 
-[[Chapter 11 - Assembling machines and automated production]]
+[[Chapter 11-Assembling machines and automated production]]
 
-[[Chapter 12 - Factory Building Guidance]]
+[[Chapter 12-Factory Building Guidance]]
 
-[[Chapter 13 - Fluid handling part 2: Flow rates, storage tanks, fluid wagons, pumps, and barrels]]
+[[Chapter 13-Fluid handling part 2: Flow rates, storage tanks, fluid wagons, pumps, and barrels]]
 
-[[Chapter 14 - Oil processing part 1: Transporting oil, basic oil processing, and early oil products]]
+[[Chapter 14-Oil processing part 1: Transporting oil, basic oil processing, and early oil products]]
 
-[[Chapter 15 - Electricity part 2: Larger electric poles, solar power, and accumulators]]
+[[Chapter 15-Electricity part 2: Larger electric poles, solar power, and accumulators]]
 
-[[Chapter 16 - Cars and Trains]]
+[[Chapter 16-Cars and Trains]]
 
-[[Chapter 17 - Modules]]
+[[Chapter 17-Modules]]
 
-[[Chapter 18 - Oil processing part 2: Advanced oil processing and products]]
+[[Chapter 18-Oil processing part 2: Advanced oil processing and products]]
 
-[[Chapter 19 - Landscaping and Paving Tiles]]
+[[Chapter 19-Landscaping and Paving Tiles]]
 
-[[Chapter 20 - Rocket Construction and the Late Game]]
+[[Chapter 20-Rocket Construction and the Late Game]]
 
-[[Chapter 21 - Electricity Part 3: Nuclear Power]]
+[[Chapter 21-Electricity Part 3: Nuclear Power]]
 
-[[Chapter 22 - Armor Equipment and Guns]]
+[[Chapter 22-Armor Equipment and Guns]]
 
-[[Chapter 23 - Death and enemies]]
+[[Chapter 23-Death and enemies]]
 
-[[Chapter 24 - Pollution]]
+[[Chapter 24-Pollution]]
 
-[[Chapter X - Future topics]]
+[[Chapter X-Future topics]]
