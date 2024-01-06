@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 6: Fluid handling part 1: Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6%3A-Fluid-handling-part-1%3A-Fluid-behavior-and-pipes)
+# [Previous page: "Chapter 6 - Fluid handling part 1 - Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter---Fluid-handling-part---Fluid-behavior-and-pipes)
 
 
 
