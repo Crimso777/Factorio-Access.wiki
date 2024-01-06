@@ -38,17 +38,17 @@
 
 [Chapter 8 - Technology tree, labs, and science packs](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8-%E2%80%90-Technology-tree,-labs,-and-science-packs)
 
-[Chapter 9 - Inserters part 2: Electric inserters]()
+[Chapter 9 - Inserters part 2: Electric inserters](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-9-%E2%80%90-Inserters-part-2-%E2%80%90-Electric-inserters)
 
-[Chapter 10 - Transport belts part 2: Underground belts and splitters]()
+[Chapter 10 - Transport belts part 2: Underground belts and splitters](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10-%E2%80%90-Transport-belts-part-2-%E2%80%90-Underground-belts-and-splitters)
 
-[Chapter 11 - Assembling machines and automated production]()
+[Chapter 11 - Assembling machines and automated production](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11-%E2%80%90-Assembling-machines-and-automated-production)
 
-[Chapter 12 - Factory Building Guidance]()
+[Chapter 12 - Factory Building Guidance](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12-%E2%80%90-Factory-building-guidance)
 
-[Chapter 13 - Fluid handling part 2: Flow rates, storage tanks, fluid wagons, pumps, and barrels]()
+[Chapter 13 - Fluid handling part 2: Flow rates, storage tanks, fluid wagons, pumps, and barrels](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13-%E2%80%90-Fluid-handling-part-2-%E2%80%90-Flow-rates,-storage-tanks,-fluid-wagons,-pumps,-and-barrels)
 
-[Chapter 14 - Oil processing part 1: Transporting oil, basic oil processing, and early oil products]()
+[Chapter 14 - Oil processing part 1: Transporting oil, basic oil processing, and early oil products](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-14-%E2%80%90-Oil-processing-part-1-%E2%80%90-Transporting-oil,-basic-oil-processing,-and-early-oil-products)
 
 [Chapter 15 - Electricity part 2: Larger electric poles, solar power, and accumulators](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15-%E2%80%90-Electricity-part-2-%E2%80%90-Larger-electric-poles,-solar-power,-and-accumulators)
 
