@@ -1,4 +1,4 @@
-# [Previous Page: Chapter 26 missing link
+# Previous Page: [Chapter 26 - Worker robots part 3 - Blueprints](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints)
 
 # Entering the Late Game
 For the sake of this wiki, the late game in Factorio can be considered to begin when you finish researching the rocket silo. Since this research requires 1000 units each of the five main science packs, it puts your production capabilities to the test.
@@ -30,5 +30,5 @@ When you aim to go larger than a couple thousand SPM, as some mad lads do, your 
 Megabase building strategies may require features such as automatic multi-train systems or flying robots. Some of these features are currently not supported by Factorio Access, but megabasing with existing tools would be possible.
 
 
-# [Next Page: Chapter 28 missing link
+# Next Page: Chapter 28 is not written yet
 
