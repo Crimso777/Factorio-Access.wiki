@@ -1,28 +1,32 @@
 # [Previous page: "Chapter 15: Electricity part 2: Larger electric poles, solar power, and accumulators"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15%3A-Electricity-part-2%3A-Larger-electric-poles%2C-solar-power%2C-and-accumulators)
 
 
-# Vehicles in general
-In Factorio you can build and ride a variety of vehicles including cars and trains. They are powered by burner fuels, like coal, that are consumed to make vehicles accelerate. More processed fuels offer bonuses to the acceleration and top speed of burner vehicles. Picking up the vehicles deletes partially consumed fuels.
+# Burner vehicles in general
+In Factorio you can build and ride a variety of vehicles including cars and trains. They are powered by burner fuels, like coal, which are consumed while the vehicles are accelerating, but not when idle. More processed fuels offer bonuses to the acceleration and top speed of burner vehicles.
 
-Most vehicles are driven in the same way. Place the crafted vehicle with LEFT BRACKET and insert fuel using the shortcut of taking the fuel into your hand and inserting it into the selected vehicle with CONTROL + LEFT BRACKET. 
-Enter or exit the vehicle using the ENTER key. Accelerate using the W key and brake or accelerate in reverse using the S key. Steer to the left and right using A and D.
+Vehicles can carry items in their cargo slots and their fuel slots. Trying to pick up a vehicle will empty out its slots first, and then the vehicle itself, but any partially burned fuel item will be lost.
 
-In addition, you can learn the vehicle's current heading, speed, and co-ordinates by pressing K, and you can get info about the vehicle using Y.
-You can check the fuel status by pressing RIGHT BRACKET.
+Most vehicles are managed and driven using the following controls: 
+* Place down the vehicle with "LEFT BRACKET" and insert fuel into it, using the cursor shortcut of taking the fuel item stack into your hand and inserting it into the selected vehicle with "CONTROL + LEFT BRACKET". 
+* Enter or exit the vehicle using the "ENTER" key. 
+* When driving, accelerate forward or brake in reverse using the "W" key, and accelerate in reverse or brake when going forward using the "S" key. 
+* When driving, steer to the left and right using the "A" and "D" keys.
+* Check the vehicle's current heading, speed, and co-ordinates by pressing "K".
+* Check extra info about the vehicle using "Y". 
+* Check the health and fuel status of the vehicle by pressing "RIGHT BRACKET".
  
 # Cars
-A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer and is very easy to crash because of all the obstacles across the world. It is driven with W and S for forward and backward acceleration and braking. A and D are used to steer.
+A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer and is very easy to crash because of all the obstacles across the world. It is driven with "W" and "S" for forward and backward acceleration and braking. "A" and "D" are used to steer.
 
-The car has a machine gun on its roof that fires faster and farther compared to a handheld submachine gun. You can add ammo to the car the same way you add fuel. The car's trunk has 80 inventory slots of storage and inserters can interact with a car as with a chest. It can also be moved on top of transport belts.
+The car has a machine gun on its roof that fires faster and farther compared to a handheld submachine gun. You can add ammo to the car the same way you add fuel. The car's trunk has 80 inventory slots of storage and inserters can interact with a car as with a chest. The car can also be moved around on top of transport belts.
  
-Colliding with objects is a common concern when driving cars, whether accidental or intentional. Both the car and the object collided with may take damage. The damage is dependent on the speed of the car and the health of the target; small biters and trees can be safely rammed but colliding with big biters can easily destroy the vehicle and its contents. If the car is destroyed, its inventory is destroyed with it, though the player gets ejected and not killed.
- 
-
-
+Colliding with objects is a common concern when driving cars, whether accidental or intentional. Both the car and the object it collided with may take damage. The damage is dependent on the speed of the car and the health of the target; small biters and trees can be safely rammed but colliding with big biters can easily destroy the vehicle and its contents. If the car is destroyed, its inventory is destroyed with it, but the player gets ejected without harm.
 
 # Trains Introduction: What can you do with railways and trains?
 
-Trains in Factorio are used for transporting passengers, items, and fluids. For example, one of the most popular use for trains is transporting oil from distant wells over to your oil processing area. Similarly, you can transport ore from distant mines, or carry intermediate products from one part of a large factory to another part. Meanwhile, rails as items need to be crafted for some science packs. Apart from that, the usage of trains is entirely optional because you can use transport belts and pipes instead.
+Trains in Factorio are used for transporting passengers, items, and fluids. For example, one of the most popular use for trains is transporting oil from distant wells over to your oil processing area. Similarly, you can transport ore from distant mines, or carry intermediate products from one part of a large factory to another part. Nevertheless, using trains is completely optional, because you can use transport belts and pipelines instead. However, trains offer some advantages that are discussed below.
+
+Trains can also be used in combat to some extent, because they do a lot of impact damage and they can carry some advanced heavy weapons.
 
 # Comparing trains and transport belts
 
@@ -38,13 +42,15 @@ Pipelines are cheaper than rails and they can go underground to avoid obstacles.
 
 # Trains Overview: Main Steps for Railway Building
 
-When you want to build a railway system, the first thing you need to do is to unlock the relevant technology of "railway". It is available after unlocking "Logistics 2" and "Engine". To build train stops, you will also need to unlock "Automated rail transportation" which is available immediately after "railway".
+When you want to build a railway system, the first thing you need to do is to unlock the relevant technology of "Railway". It is available after unlocking "Logistics 2" and "Engine". To build train stops, you will also need to unlock "Automated rail transportation" which is available immediately after "Railway".
 
-Secondly, you should think about which rail lines you want, as in where you want trains to go, such as from a mine area to a furnace area. You will need to have rails placed along the whole way and you would probably need train stations at both ends of a rail line.
+Secondly, you should think about which rail lines you want to have, as in where you want trains to go, such as from a mine area to a furnace area. You will need to have rails built along the whole way and you would probably need train stations at both ends of a rail line.
 
-Thirdly, you will need to consider obstacles along the way. Perhaps you will need to cut down or go around some trees or move some transport belt segments underground.
+Thirdly, you will need to consider obstacles along the way. Perhaps you will need to cut down or go around some trees or move some transport belt segments underground. Trains do not have tunnels or bridges, so you similarly need to remove or go around any cliffs or water. Check Chapter 19 about that. 
 
-The fourth step is crafting your parts. For every rail line, you will need two locomotives, at least one cargo wagon, two train stops, and probably lots of rails.
+As a fourth step, you need to consider other train lines that are on your path. You may need to build a rail crossing intersection, or perhaps you can create rail forks so that some rails segments are shared by multiple trains routes, although this might require getting into rail signals.
+
+The fifth step is crafting your parts. For every rail line, you will need two locomotives, at least one cargo wagon, two train stops, and probably lots of rails.
 
 Next, you begin placing rails. First a single rail is placed down, and then you can use the rail appending tool and structure building tool to extend out the rails until you reach the destination.
 
