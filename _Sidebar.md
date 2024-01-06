@@ -22,9 +22,9 @@
 
 [Mod Main Page, now outdated](https://github.com/Crimso777/Factorio-Access/)
 
-[Chapter 1, Gameplay basics](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)
+[Chapter 1 - Gameplay basics](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)
 
-[Chapter 2, Resources and mining](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2-%E2%80%90-Resources-and-mining)
+[Chapter 2 - Resources and mining](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2-%E2%80%90-Resources-and-mining)
 
 [Chapter 3 - Furnaces, mining drills, and chests](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3-%E2%80%90-Furnaces,-mining-drills,-and-chests)
 
@@ -50,15 +50,15 @@
 
 [Chapter 14 - Oil processing part 1: Transporting oil, basic oil processing, and early oil products]()
 
-[Chapter 15 - Electricity part 2: Larger electric poles, solar power, and accumulators]()
+[Chapter 15 - Electricity part 2: Larger electric poles, solar power, and accumulators](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15-%E2%80%90-Electricity-part-2-%E2%80%90-Larger-electric-poles,-solar-power,-and-accumulators)
 
-[Chapter 16 - Cars and Trains]()
+[Chapter 16 - Cars and Trains](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16-%E2%80%90-Cars-and-Trains)
 
-[Chapter 17 - Modules]()
+[Chapter 17 - Modules](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17-%E2%80%90-Modules)
 
-[Chapter 18 - Oil processing part 2: Advanced oil processing and products]()
+[Chapter 18 - Oil processing part 2: Advanced oil processing and products](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-18-%E2%80%90-Oil-processing-part-2-%E2%80%90-Advanced-oil-processing-and-products)
 
-[Chapter 19 - Landscaping and Paving Tiles]()
+[Chapter 19 - Landscaping and Paving Tiles](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19-%E2%80%90-Landscaping-and-Paving-Tiles)
 
 [Chapter 20 - Worker robots part 1 - Roboports and basic services]()
 
