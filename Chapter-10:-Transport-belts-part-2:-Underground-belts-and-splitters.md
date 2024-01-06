@@ -62,6 +62,36 @@ You can set the item filter by holding in hand the item you want to filter out a
 
 Note that for a filtering splitter, if one output is full, then the other output will be blocked too because of items having nowhere to go. This is in contrast with other splitter operations, where one output backing up does not cause a problem.
 
+# Transport belt questions and answers
+
+## What options are there for putting items on or off belts?
+Almost all types of adding or removing items from a belt can only be done with inserters. Here are the exceptions:
+* Mining drills can drop their outputs onto a belt directly.
+* The engineer can pick up items from belts directly (hold the "F" key) or place items onto a belt directly (hold the "Z" key over the belt with the item stack in hand).
+* Several mods including some compatible mods for Factorio Access allow using loaders, which are machines that make belts directly flow into buildings or vehicles.
+
+## What is belt traffic?
+This refers to how much transport capacity is being demanded from the belt. It is determined by overall amount of items being removed from the belt. It does NOT refer to how full the belt is right now.
+
+## What options are there for combining two belts?
+You have many options:
+* You can make one belt sideload onto the other belt although this halves the throughput of the belt being poured, and you are forcing 3 lanes in total into 1 lane.
+* You can pour the two belts into a safe merge junction and create a third belt. This ensures that the contents of the two belts do not mix with each other. This forces the two lanes of each input belt into one lane of the output belt, and can reduce the overall throughput unless the third belt is a faster belt type.
+* You can input the two belts into a splitter machine. If you take only one output from the splitter, then the contents of the input belts will be combined. However note that the lanes will be preserved: The left side input lanes will add up in the left side output lane and vice versa.
+
+## What options are there for splitting one belt into two or more belts?
+You have 2 options for this:
+* The best way to do this is to feed the belt into a splitter machine and to take two output belts from it. The output belts can head off in opposite directions or one of the output belts can continue in the direction of the input belt. Adding more splitters to the output belts will give you further output belts as needed. 
+* You can also use inserters to take some of the items from one belt and load place onto a new belt. It is likely for the inserter to be either too fast or too slow for this job and the two belts will probably not be balanced.
+
+## Can belt lanes be simply ignored?
+If you keep only one type of item on a belt and if the belt has low traffic, then the lanes can be ignored entirely. When there is high traffic, you may want to review your sideloading junctions so that both lanes of the belt is being used.
+
+## Is it better if a belt is kept full or empty?
+A belt that is full overall means that it has more input overall than output overall. This is generally a good target to aim for when designing a factory so that empty belts can be used as a way to alert you that an input stream has been disrupted. Another advantage of aiming for full belts is that it allows for splitters along the belt to reroute excess items from one full output to another output if the full output is not being consumed at the moment.
+
+## How do I make two belts pass over each other without mixing them?
+You need to move one or both of the overlapping belt segments underground. 
 
 
 # [Next page: "Chapter 11: Assembling machines and automated production"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11%3A-Assembling-machines-and-automated-production)
