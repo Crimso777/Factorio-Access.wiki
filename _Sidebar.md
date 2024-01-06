@@ -44,7 +44,7 @@
 
 [Chapter 11 - Assembling machines and automated production](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11-%E2%80%90-Assembling-machines-and-automated-production)
 
-[Chapter 12 - Factory Building Guidance](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12-%E2%80%90-Factory-building-guidance)
+[Chapter 12 - Factory building guidance](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12-%E2%80%90-Factory-building-guidance)
 
 [Chapter 13 - Fluid handling part 2: Flow rates, storage tanks, fluid wagons, pumps, and barrels](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-13-%E2%80%90-Fluid-handling-part-2-%E2%80%90-Flow-rates,-storage-tanks,-fluid-wagons,-pumps,-and-barrels)
 
@@ -52,28 +52,28 @@
 
 [Chapter 15 - Electricity part 2: Larger electric poles, solar power, and accumulators](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15-%E2%80%90-Electricity-part-2-%E2%80%90-Larger-electric-poles,-solar-power,-and-accumulators)
 
-[Chapter 16 - Cars and Trains](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16-%E2%80%90-Cars-and-Trains)
+[Chapter 16 - Cars and trains](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16-%E2%80%90-Cars-and-Trains)
 
 [Chapter 17 - Modules](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17-%E2%80%90-Modules)
 
 [Chapter 18 - Oil processing part 2: Advanced oil processing and products](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-18-%E2%80%90-Oil-processing-part-2-%E2%80%90-Advanced-oil-processing-and-products)
 
-[Chapter 19 - Landscaping and Paving Tiles](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19-%E2%80%90-Landscaping-and-Paving-Tiles)
+[Chapter 19 - Landscaping and paving tiles](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19-%E2%80%90-Landscaping-and-Paving-Tiles)
 
 [Chapter 20 - Worker robots part 1 - Roboports and basic services]()
 
-[Chapter 21 - Electricity Part 3: Nuclear Power]()
+[Chapter 21 - Electricity part 3: Nuclear power](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-21-%E2%80%90-Electricity-Part-3-%E2%80%90-Nuclear-Power)
 
-[Chapter 22 - Armor Equipment and Guns]()
+[Chapter 22 - Armor equipment and guns](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-22-%E2%80%90-Armor-equipment-and-guns)
 
-[Chapter 23 - Death and enemies]()
+[Chapter 23 - Death and enemies](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-23-%E2%80%90-Death-and-enemies)
 
-[Chapter 24 - Pollution]()
+[Chapter 24 - Pollution](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-24-%E2%80%90-Pollution)
 
 [Chapter 25 - Worker robots part 2 - Logistics networks]()
 
 [Chapter 26 - Worker robots part 3 - Blueprints]()
 
-[Chapter 27 - Rocket Construction and the Late Game]()
+[Chapter 27 - Rocket construction and the late Game](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-27-%E2%80%90-Rocket-Construction-and-the-Late-Game)
 
 [Chapter X - Future topics]()
