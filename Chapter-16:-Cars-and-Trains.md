@@ -158,6 +158,15 @@ In practice, the bypass zone is supposed to replace a part of the long two-way r
 
 At the bypass junction a regular two-way rail splits and/or merges into a pair of parallel one-way rails. The one-way exit rail of the bypass junction is the only place in the mod (for now) that allows regular rail signals and one-way rails, because the bypass system is a reliable way to use their advantages without causing any deadlocks.
 
+## Rail signal logic explained
+Rail signals (and rail chain signals) work by splitting rail systems into signal blocks. Every time you place a rail signal or a pair of them onto a rail unit, all the rails in front of the unit become one signal block and all the rails behind the unit become the other block. The other ends of the newly divided signal blocks are defined by either end rails or by other rail signals.
+
+Every signal block can be filled by only one train at a time, while one train can fill multiple blocks at the same time if it is touching them all. The key behavior for signals is that when the block in front of a rail signal is full, the rail signal will automatically become closed. Every automatic train checks the rail signals before passing them and trying to enter their rail blocks. This allows for trains to wait for blocks to be empty before trying to go in, and that in turn means that trains can share rail blocks by going one at a time without crashing into each other.
+
+The above explanation works for both rail signals and rail chain signals. However, rail chain signals have the additional feature of checking the signals at the other ends of their rail blocks in addition to monitoring their own rail blocks. This means that if all the signals at the other end of the chain signal's rail block are closed, the chain signal itself will close too and thus pretend like its block is full. These kinds of checks make sure that trains do not enter an important area with multiple blocks, unless it is certain that it will be able to get out. This massively helps with preventing deadlocks, which occur when trains get stuck waiting for each other in a loop that cannot solve itself.
+
+Based on the above explanation, if we consider how Factorio Access almost exclusively uses rail chain signals, this shows that the entire rail system is being treated as an important area, except for the end rail segments where usually the train stops are placed. This allows a lot of safety checks but also it causes a lot of waiting and that is why rail bypasses are useful.
+
 ## Recommended practices for rail building
 * Pairs of rail chain signals need to be placed on every rail segment before and after every fork and intersection.
 * When building parallel rail segments, it is recommended to have at least 4 tiles of space between them in order to leave space for infrastructure such as rail signals, connecting rails, or crossing buildings. This is automatically enforced for the rail appending tool.
@@ -252,22 +261,9 @@ A full list of the available waiting conditions is as follows:
 
 # Rail crossing safety
 
-This feature has been partially developed. Crossing over rails is notorious in Factorio because if you are not careful, you can get squashed by an automatic train, and this happens a lot. Usually you have to rely on visual observations, or you can use circuit systems or mods to design safe rail crossings.
+Crossing over rails is notorious in Factorio because if you are not careful, you can get squashed by an automatic train, and this happens a lot. Usually you have to rely on visual observations, or you can use circuit systems or mods to design safe rail crossings.
 
 In Factorio Access, there is the rail crossing alarm tool with 3 alert levels. The slow beep means a train moving somewhere within 200 tiles. The fast beep means an automatic train within 100 tiles is heading towards your general direction. Finally, the frantic fast alarm bells mean that you need to get off that rail ASAP!
-
-# Rail signal logic
-Rail signals (and rail chain signals) work by splitting rail systems into signal blocks. Every time you place a rail signal or a pair of them, all the rails in front become one signal block and all the rails behind become the other block. The other ends of the newly divided blocks are defined by either end rails or by other rail signals.
-
-Every signal block can be filled by only one train at a time, while a long train can fill multiple blocks at once if it is touching them all. The key behavior is that when the block in front of a rail signal is full, the rail signal will automatically become closed. Every automatic train checks the rail signals at the edge of a block before trying to enter it. This allows for trains to wait for blocks to be empty before trying to go in, and that in turn means that trains can share rail blocks by going one at a time without crashing into each other.
-
-Rail chain signals work just like rail signals as described above, but they have the additional feature of checking the signals ahead of them in addition to their own blocks. These kinds of checks make sure that trains do not enter an area with multiple blocks unless it is sure that it will be able to get out. This massively helps with preventing deadlocks, which occur when trains get stuck waiting for each other in a loop that cannot solve itself.
-
-# The rule of thumb for Factorio Access rail signals
-A train system will have no deadlocks or crashes if you add pairs of rail chain signals to every entrance and exit of every rail intersection and every rail fork. It sounds like a lot but in practice it simply means that whenever you build an intersection or fork, just make sure to add signals to every rail going in or out and you are set. This works because the extra checks of rail signals ensure that trains do not leave their station areas unless they have a clear path through the whole rail system.
-
-# Future content: When your rail system has too much traffic (this section is outdated **)
-If your trains are often late because they are constantly waiting for the system to be empty, you can introduce some bypass areas along the most shared rail segments of the system.
 
 
 # Tutorial: Building a Basic Railway
