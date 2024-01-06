@@ -1,3 +1,4 @@
+# Previous page: [Chapter 23 - Death and enemies](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-23-%E2%80%90-Death-and-enemies)
 # This chapter is still being written.
 
 # Pollution
@@ -15,3 +16,5 @@ Burner machines are big polluters. For electrical machines, the amount of pollut
 # Pollution and enemies
 
 # Pollution reduction strategies
+
+# Next page: [Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Crimso777/Factorio-Access/wiki/Worker-robots-part-2-%E2%80%90-Logistics-networks)
