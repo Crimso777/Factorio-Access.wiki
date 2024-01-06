@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 9: Inserters part 2: Electric inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-9%3A-Inserters-part-2%3A-Electric-inserters)
+# [Previous page: "Chapter 9 - Inserters part 2: Electric inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-9---Inserters-part-2---Electric-inserters)
 
 
 
@@ -94,4 +94,4 @@ A belt that is full overall means that it has more input overall than output ove
 You need to move one or both of the overlapping belt segments underground. 
 
 
-# [Next page: "Chapter 11: Assembling machines and automated production"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11%3A-Assembling-machines-and-automated-production)
+# [Next page: "Chapter 11 - Assembling machines and automated production"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-11---Assembling-machines-and-automated-production)
