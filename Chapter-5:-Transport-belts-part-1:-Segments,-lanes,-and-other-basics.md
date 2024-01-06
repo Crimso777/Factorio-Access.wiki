@@ -24,8 +24,10 @@ Carrying more than two types of items on a belt is possible but not popular. Whe
 # Belt corners
 A corner is formed automatically when you place a belt unit such that you have the end unit of one segment pointing at the start unit of another segment. This arrangement uniquely restructures the receiving belt unit: It becomes curved so that items go around corner while they preserve their lanes. The lanes on the corners run at different speeds such that items on both lanes go around the corner at the same time despite covering different distances. This does mean that one lane at the corner is moving much faster than the other. This temporary speed-up means that slow inserters at belt corners might fail at grabbing any items.
 
+
 # Belt sideloading junctions
 As mentioned previously, items never fall off the end of a belt segment. The exception is when a belt ends at the side of another belt's middle section. This makes the ending belt pour onto the other belt from one side, hence the name sideloading. For the pouring belt, items on both lanes are emptied. For the receiving belt, all the items fill onto only the belt lane that is closer to the pouring belt. Since the contents of both pouring lanes are poured onto the same receiving lane, the lanes end up mixing. When the belt system is crowded, the items being poured wait for the items that were already on the belt before dropping. Due to this behavior, half of a belt being poured waits for its other half as two lanes get forced onto one, which effectively halves the overall carrying speed of the belt being sideloaded.
+
 
 # Safe merging belt junctions
 If a belt unit is being sideloaded from both sides, it is said to be double sideloaded. If, additionally, the belt unit is at the start of its segment, meaning that there is no belt unit feeding into it from the back, then this is a special kind of junction that is said to merge safely. It is safe because you have the two pouring belts sideloading onto different lanes and no other belts from the back add to the lanes, meaning that the lanes certainly do not mix.
