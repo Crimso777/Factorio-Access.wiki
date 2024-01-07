@@ -1,7 +1,5 @@
 # [Previous page: Chapter 19 - Landscaping and paving tiles](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19-%E2%80%90-Landscaping-and-Paving-Tiles)
 
-# Note: This chapter is partially written.
-
 # Introduction to worker robots
 Worker robots are flying robots that assist you with managing items and construction work. They are not necessary for completing the game but you can do handy things with them. Logistic robots assist with tasks like personal inventory management, simplified assembling machine setups, item transport, and mall building. Construction robots assist with tasks like automated repairing, rebuilding ghosts of destroyed buildings, and using blueprints to copy and paste building arrangements.
 
