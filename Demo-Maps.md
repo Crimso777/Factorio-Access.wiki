@@ -60,6 +60,13 @@ This is an extended version of Map 1 with new systems added. The new building gr
 6. East of the nuclear reactor is an empty rocket silo. More about this can be found in Chapter 20.
 7. There are also some roboports around the area. They might not do much right now because support for robots will be added later.
 
+# Sandbox Map
+This is a map where you can design your factory areas, or just play around, with minimal restrictions. On this map you have all technology unlocked and you can craft almost every recipe by hand without needing any ingredients and with zero time delay. This map also has no enemies or cliffs. The forests spread far apart, and there is just one lake in the middle. The ore patches are extra rich and many more can be found further out.
+
+The starting area of this map has a few special buildings. There an infinite electric energy interface that provides several gigawatts of power for free. There are also infinity pipes to supply endless amounts of fluids. There is also the infinity chest, which will delete anything you put in it. You can use the picker tool to obtain more of these special buildings. You can copy paste building settings onto the newly built ones.
+
+You can save multiple versions of the sandbox map by renaming your save game.
+
 # [Map download page link (Click here)](https://drive.google.com/drive/folders/1g3ILlCV3rBsMPf767YXrRRk25iXP8WVA?usp=sharing)
 
 # [Return to Homepage](https://github.com/Crimso777/Factorio-Access/wiki)
