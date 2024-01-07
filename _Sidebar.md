@@ -4,7 +4,7 @@
 
 [[Factorio Access Unique Features]]
 
-[[Optional preset map: Compass Valley]]
+[Optional preset map - Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
 
 [[Demo Maps]]
 
