@@ -14,6 +14,8 @@ Roboports are robotic buildings that can store, dispatch, coordinate, and rechar
 
 Roboports consume a lot of power while recharging robots and they can charge only 4 at a time, while other robots get in a queue for charging.
 
+Two roboports can merge their networks if they are within less than 50 tiles of each other.
+
 # Personal roboports
 A personal roboport is a type of armor equipment that can dispatch construction robots around you. It does not connect with other roboports but it can work in the same area as them. The robots used by your personal roboports always dispatch from and return to your main inventory. This equipment does not support logistic robots and it has two charging ports, and a capacity for 10 construction robots. It requires a good deal of power being generated from your armor equipment for it to work.
 
