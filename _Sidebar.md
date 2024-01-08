@@ -2,19 +2,19 @@
 
 [[Home]]
 
-[[Factorio Access Unique Features]]
+[A1 - Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
 
-[Optional preset map - Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
+[A2 - Optional preset map - Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
 
-[[Demo Maps]]
+[A3 - Demo Maps](https://github.com/Crimso777/Factorio-Access/wiki/Demo-Maps)
 
-[[Early Game Milestones]]
+[A4 - Early Game Milestones](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
 
-[[Compatible Other Mods]]
+[A5 - Compatible Other Mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
 
-[[Known Bugs]]
+[A6 - Known Bugs](https://github.com/Crimso777/Factorio-Access/wiki/Known-Bugs)
 
-[[Planned Features]]
+[A7 - Planned Features](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features)
 
 [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
