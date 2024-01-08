@@ -1,8 +1,6 @@
 This occasionally updated page is for summarizing the development outlook for the mod. It does not include everything and there is no particular order but it helps to explain what to expect.
 
-Last updated December 22nd 2023.
-
-## Group 1 Features
+## Group 1 Features - Last updated 22nd December 2023
 These features/revisions seem to be feasible with the API and we plan to include them eventually. The details of how they will work are relatively clear. 
 * Personal logistic requests 
 * Logistic chest requests
