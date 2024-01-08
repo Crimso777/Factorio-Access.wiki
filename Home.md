@@ -45,7 +45,7 @@ In the mod development process, player feedback is highly appreciated so that we
 
 
 # Information sources overview
-In game, you can get description information about most items and entities by selecting them with the cursor and pressing L (by default). In addition, the default save games list includes demo maps that show various systems in action.
+In game, you can get description information about most items and entities by selecting them with the cursor and pressing "Y" (by default). In addition, the default save games list includes demo maps that show various systems in action.
 
 For information about how to install the mod and a summary of the keyboard controls, check out the [readme page](https://github.com/LevFendi/Factorio-Access). To learn about updates and changes, read the [changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md).
 
@@ -117,7 +117,7 @@ Because the game is focused on building machines across the world according to s
 For sighted players who prefer the vanilla experience, we have added Vanilla Mode (toggled using CONTROL + ALT + V by default). This mode is almost the same as the vanilla experience. The main difference is that many keyboard shortcuts do not work because they are still reserved for the mod functions. If you open an unknown menu by accident, close it by pressing E. The other big difference is that you are restricted to rotating items in hand using SHIFT + R, because the regular R key remains reserved for the mod's own cursor.
 
 ### Does the mod work with the tutorials inside the game?
-No, but the mod offers its own type of tutorial content. For example, we have the demo maps, which show systems at work that you can examine. We also added in-game descriptions to most items and entities that you can check by pressing L (by default).
+No, but the mod offers its own type of tutorial content. For example, we have the demo maps, which show systems at work that you can examine. We also added in-game descriptions to most items and entities that you can check by pressing "Y" (by default).
 
 ### Where can I find help or just more info about the game?
 This wiki is a source written by the mod team specifically for the mod players. For other options, check this page's section above called "Information sources overview".
