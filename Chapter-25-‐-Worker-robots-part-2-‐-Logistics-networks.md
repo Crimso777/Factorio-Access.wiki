@@ -16,7 +16,10 @@ Ultimately when comparing belts and bots, you should consider which advantages a
 # Logistic chest types
 This section is still being written.
 ## Storage chests (yellow)
-Storage chests are where the robots take items that need to be collected but do not have a destination. They are also where robots collect from first, when an item is requested from the network (although there is an exception that will be explained later). In particular, items that end up in player trash slots usually go to storage chests.
+Storage chests are where the robots take items that need to be collected but do not have a destination set. These chests are also where robots collect from first, when an item is requested from the network (although there is an exception that will be explained later). In particular, items that end up in player trash slots usually go to storage chests. With all these properties considered, it is generally a good idea to set up a central storage area where you keep a good number of storage chests. If all the storage chests in a logistic network are full, this will raise an alert and disrupt the network from working. Therefore you usually want plenty of storage chests as well as some type of system or policy for emptying the network storage once in a while.
+
+A storage chest can have an item filter. When this item filter is set, logistic robots will not be allowed to dump other item types into this chest. However, they will not try to remove the other types of items from the chest just because the filter has been set, instead they will take out other item types only when requested, which is the normal behavior. In addition, the filter makes logistic robots generally prefer to dump the filter item type into this chest rather than other chests, but this will not immediately come into effect. because if there is already another logistic storage chest that has no filter set but is partially filled with the filter item, the robots will prefer to fill up that chest first. 
+
 ## Passive provider chests (red)
 ## Active provider chests (purple)
 ## Requester chests (blue)
