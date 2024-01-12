@@ -16,6 +16,7 @@ Ultimately when comparing belts and bots, you should consider which advantages a
 # Logistic chest types
 This section is still being written.
 ## Storage chests (yellow)
+Storage chests are where the robots take items that need to be collected but do not have a destination. They are also where robots collect from first, when an item is requested from the network (although there is an exception that will be explained later). In particular, items that end up in player trash slots usually go to storage chests.
 ## Passive provider chests (red)
 ## Active provider chests (purple)
 ## Requester chests (blue)
