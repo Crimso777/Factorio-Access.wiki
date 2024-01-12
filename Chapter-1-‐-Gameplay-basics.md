@@ -106,7 +106,7 @@ The engineer has a fairly large inventory that can hold up to thousands of items
 For the selected item slot, you have a few options. 
 * You can press "K" to get the row and column number for this slot. 
 * You can press "Y" to read the item's description, which begins with its deployed sized, if applicable. 
-* You can take the item into your hand by pressing "SHIFT + LEFT BRACKET". This makes the cursor hold the item.
+* You can take the item into your hand by pressing "LEFT BRACKET". This makes the cursor hold the item.
 * You can assign the item to a quickbar slot (explained in a later section) by pressing "CONTROL" and the appropriate number key.
 * If in the inventory menu itself, you can try to equip the item by pressing "SHIFT + LEFT BRACKET".
 * If in a building menu, you can smart-insert the item stack into the building by pressing "SHIFT + LEFT BRACKET".
