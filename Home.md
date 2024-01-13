@@ -83,9 +83,7 @@ The mod works only for the Windows versions of Factorio, which could be the Wind
 See the instructions on the [readme page, here](https://github.com/LevFendi/Factorio-Access/).
 
 ### Can I play from Steam?
-We recommend playing on the Windows zip version but we have added support for the Steam version recently. You need to modify the game's Steam settings in order to run the game from there. 
-
-To do this, first you need to install the mod release contents into the Steam-installed Factorio version's folder (%AppData%/Factorio). Next, run the mod's own launcher exe application to get a configuration text string that you need to copy. You then go to the properties menu for Factorio in the Steam Library. Under the general section of this menu there is the text field for Launch Options. You paste the string here and the game should then be ready for playing. The text string itself should include the location of the mod launcher application and the term "%command%". For example, it could be: "C:\Users\user1\AppData\Roaming\Factorio\launcher.exe" %command%
+We recommend playing on the Windows zip version because it is easier to set up, but we have added support for the Steam version recently. For instructions, [check this page here](https://github.com/LevFendi/Factorio-Access/blob/main/README.md).
 
 ### Does the mod work with the free demo of the game?
 No, in fact no mods work with the demo. On the other hand, Steam has a refund policy where you can get a refund for the game for any reason, with the conditions that you play for less than two hours in total and apply within two weeks of purchasing the game. Read more about it on Steam's [info page.](https://store.steampowered.com/steam_refunds)
