@@ -23,20 +23,27 @@ Passive provider chests are quite simple: Items inside them are visible to the n
 Active provider chests are quite simple, but rarely needed: They want to get emptied out as soon as possible. As soon as an item goes in, an available logistic robot will be dispatched to take out the item. If the item is needed for a logistic request at the moment, it will be used to fulfill it. Otherwise the item will go into an available logistic storage chest. Therefore an active provider chest rarely is and never should be full because it wants to dump all of its contents into logistic storage. Logistic robots never put items into these chests. 
 
 ## Storage chests (yellow)
-Storage chests are where the robots take items that need to be collected but do not have a destination set. These chests are also where robots collect from first, when an item is requested from the network (although there is an exception that will be explained later). In particular, items that end up in player trash slots usually go to storage chests. With all these properties considered, it is generally a good idea to set up a central storage area where you keep a good number of storage chests. If all the storage chests in a logistic network are full, this will raise an alert and disrupt the network from working. Therefore you usually want plenty of storage chests as well as some type of system or policy for emptying the network storage once in a while.
+Storage chests are versatile and important. Firstly, storage chests are where the robots take items that need to be collected but do not have a destination set. In particular, items that end up in player trash slots are taken to storage chests. Secondly, when an item is requested from the network, storage chests are where robots collect from first, with the exception of active provider chests (and player trash slots) because these chests already want to be emptied out immediately anyway. 
 
-A storage chest can have an item filter. When this item filter is set, logistic robots will not be allowed to dump other item types into this chest. However, they will not try to remove the other types of items from the chest just because the filter has been set, instead they will take out other item types only when requested, which is the normal behavior. In addition, the filter makes logistic robots generally prefer to dump the filter item type into this chest rather than other chests, but this will not immediately come into effect. because if there is already another logistic storage chest that has no filter set but is partially filled with the filter item, the robots will prefer to fill up that chest first. 
+It is generally a good idea to set up a central storage area where you keep a good number of storage chests. If all the storage chests in a logistic network are full, this will raise an alert and disrupt the network from functioning properly. Therefore you usually want plenty of storage chests as well as some type of system or policy for emptying the network storage every once in a while.
+
+A storage chest can have an item filter. When this item filter is set, logistic robots will not be allowed to dump other item types into this chest. However, they will NOT try to remove the other item types from the chest just because the filter has been set. Items will be removed only when they are requested, as usual. In addition, the item filter makes logistic robots generally prefer to dump the filter item type into this chest rather than other chests, but this will not immediately come into effect: If there is already another logistic storage chest that has no filter set but is partially filled with the filter item, the robots will prefer to fill up that chest first and then switch over to dumping to the filtered chest. 
 
 ## Requester chests (blue), unlocked later
-Requester chests are quite simple: They can make logistic requests, and the logistic robots will try to fulfill the requests. Any item that is dropped into these chests is no longer visible to the logistic network and robots cannot take items out of these chests. 
+Requester chests are quite simple: They can make logistic requests, and the logistic robots will try to fulfill the requests. Any item that is dropped into these chests is no longer visible to the logistic network, and robots cannot take items out of these chests. 
 
-Sometimes robots may oversupply the chests if they happen to be carrying more of an item than was requested. For example, if 1 unit is requested and the robot can carry 4 units, it will grab 4 units if available at the source and deliver all 4.
-
-Requester chests have a setting....
+Normally, requester chests can only request for items out of storage chests or provider chests. However, there is a setting that allows their requests to take from bugger chests as well. This can be toggled by pressing "CONTROL + ALT + L".
 
 ## Buffer chests (green), unlocked later
+Buffer chests are like a hybrid of requester chests and storage chests. They offer some benefits but you do not need them in order to have a functional logistic network.
+
+This section is still being written.
 
 # Setting up a logistic network
 This section is still being written.
+
+# How requests and robots get distributed during scarcity
+This section is still being written.
+Sometimes robots may oversupply the chests if they happen to be carrying more of an item than was requested. For example, if 1 unit is requested and the robot can carry 4 units, it will try to grab from the supplying chest as many units as it can instead of 1, and deliver all of them.
 
 # Next page: [Chapter 26 - Worker robots part 3 - Blueprints](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints)
