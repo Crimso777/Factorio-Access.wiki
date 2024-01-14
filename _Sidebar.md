@@ -16,6 +16,8 @@
 
 [A7 - Planned Features](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features)
 
+[A8 - Multiplayer and More Launcher Features](https://github.com/Crimso777/Factorio-Access/wiki/Launcher-Features)
+
 [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
 [Beta Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
