@@ -1,8 +1,8 @@
-# Factorio Access Unique Features
+# About Factorio Access unique features list - Last updated in December 2023
 Some features of the Factorio Access mod are unique to it. In general, the mod design aims to keep the experience as vanilla as possible and so these unique features are meant to be alternatives to the vanilla features that depend on vision. All such unique features are or will be listed and explained on this page. Note that some of these features have custom sounds and visualizations of their own so that they can be identified more easily.
 
 # General
-## Custom Factorio Launcher
+## Custom factorio launcher
 Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports map creation, savegame loading, and multiplayer setup. It is smoother to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher is also how the game connects with the vocalizer.
 
 ## Extra item info
