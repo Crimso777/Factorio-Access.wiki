@@ -1,4 +1,4 @@
-# About Demo Maps
+# About Demo Maps - Last updated early January 2024
 The demo maps are savegame files made to demonstrate concepts of the game, such as a steam power system or a main bus design. On these maps, the world size is limited to 200 by 200 tiles, and square resource patches were added by hand. The building groups are made in fairly typical ways that are also described across this wiki. You can download and then walk around on the maps to see the systems in action, especially if a research is ongoing. Autosaving and manual saving are available on the maps and you can modify them if you want to try out stuff. The original map saves can then be downloaded again.
 
 # Downloading and Playing on a Map
