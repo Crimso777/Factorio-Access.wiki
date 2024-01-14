@@ -9,7 +9,7 @@ Alternatively, you can download a demo map savegame zip file from the Google Dri
 # Demo Map 0: Compass Valley Fresh
 ![fa-compass-valley](https://github.com/Crimso777/Factorio-Access/assets/17253691/da851a6b-b090-4d4d-ac2a-df1fe026ac3e)
 
-Unlike other demo maps, Map 0 is just a fresh version of Compass Valley freeplay map that makes it easy to share. If you want to play on Compass Valley, you can also just select it from the map creation options when starting a new game at the launcher. [Here is the wiki page about Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map%3A-Compass-Valley)
+Unlike other demo maps, Map 0 is just a fresh version of Compass Valley freeplay map that makes it easy to share. If you want to play on Compass Valley, you can also just select it from the map creation options when starting a new game at the launcher. [Here is the wiki page about Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
 
 # Demo Map 1: Early Systems
 ![fa-demo-map-1-v2](https://github.com/Crimso777/Factorio-Access/assets/17253691/6bba70b1-2581-4c44-87c5-b93dabeca58c)
