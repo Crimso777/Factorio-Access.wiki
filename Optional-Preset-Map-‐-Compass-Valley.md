@@ -24,15 +24,19 @@ To the northwest, a little beyond the lake, is another large open space that als
 
 In terms of terrain, the east of the valley is dry (dirt 1 to dirt 3), with a sandy area just beyond the ore patches. Meanwhile the west half of the valley is lush grass (grass 1 to grass 3) and there is mostly sparse grass (or grass 4) to the south of the crash site and mostly a mixture of dirt variants to the north.
 
-Beyond the cliffs of the valley, far to the north-east there is the glowing lake, with uranium ore along its shores. 
+Beyond the cliffs of the valley, if you keep travelling further in any direction, you will find more ore patches, more oil, and also perhaps enemy structures. Some of the significant locations will be noted now:
 
-Far to the east, there are more dry lands, with large coal and oil deposits and a few large lakes. 
+Far to the north, there is a large iron ore patch among the trees, at +200, -300. 
 
-Far to the south is a large iron ore patch. 
+Far to the north-east there is the glowing lake, with uranium ore along its shores, at +250,-120. It is not an ideal spot for mining uranium in large amounts. Beyond this lake is an area with very many oil wells, at +400, -300.
+
+Far to the east, there are more dry lands, with large coal and oil deposits and a few large lakes. Notably, there is a large uranium ore patch at +700, +200.
+
+Far to the south is a large iron ore patch, at -70, +250. There are some stone deposits nearby to it.
 
 Far to the west are more lush areas, and several large lakes.
 
-If you keep travelling further in any direction, you will find more ore patches, more oil, and also perhaps enemy structures.
+
 
 # Map of Compass Valley
 ![fa-compass-valley](https://github.com/Crimso777/Factorio-Access/assets/17253691/977e801a-fe19-415c-afdf-08495244cb99)
