@@ -1,6 +1,6 @@
 # About launcher features - Last updated January 14th, 2024.
 
-Factorio Access uses its own launcher for managing the game and individual save files. This is because the official graphical game menus have limited OCR access because many parts rely on graphical features such as sliders or icons. The launcher is being improved alongside mod development and has a number of features itself.
+Factorio Access uses its own launcher for managing the game and individual save files. This is because the official graphical game menus have limited OCR access because many parts rely on graphical features such as sliders or icons. The launcher is being improved alongside mod development and has a number of features itself. These are explained on this page in detail.
 
 # Creating a new game
 Factorio Access supports Factorio's "Freeplay" game mode, which is the most popular by far. The launcher offers a number of game presets to choose from when creating a new game, but it also has the "Custom" option. 
