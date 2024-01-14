@@ -28,6 +28,12 @@ Storage chests are where the robots take items that need to be collected but do 
 A storage chest can have an item filter. When this item filter is set, logistic robots will not be allowed to dump other item types into this chest. However, they will not try to remove the other types of items from the chest just because the filter has been set, instead they will take out other item types only when requested, which is the normal behavior. In addition, the filter makes logistic robots generally prefer to dump the filter item type into this chest rather than other chests, but this will not immediately come into effect. because if there is already another logistic storage chest that has no filter set but is partially filled with the filter item, the robots will prefer to fill up that chest first. 
 
 ## Requester chests (blue), unlocked later
+Requester chests are quite simple: They can make logistic requests, and the logistic robots will try to fulfill the requests. Any item that is dropped into these chests is no longer visible to the logistic network and robots cannot take items out of these chests. 
+
+Sometimes robots may oversupply the chests if they happen to be carrying more of an item than was requested. For example, if 1 unit is requested and the robot can carry 4 units, it will grab 4 units if available at the source and deliver all 4.
+
+Requester chests have a setting....
+
 ## Buffer chests (green), unlocked later
 
 # Setting up a logistic network
