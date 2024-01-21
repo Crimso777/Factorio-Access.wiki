@@ -38,7 +38,7 @@ If there are multiple instances of the same entity, they will be all listed in t
 
 Some entities have special rules for being organized in the scan list. For example, resource entities such as ore patches, forests, and water bodies, are always listed as aggregate entities. One instance of an aggregate entity represents an entire area filled with the relevant resource, such as an entire lake or entire ore patch, and the reported position for an aggregate entity is usually the position of the closest edge.
 
-By default, entries in the scan list are sorted by distance to the engineer's position at the time of scanning. If you move after completing a scan, the relative distance of an entry according to your current position will change and remain correct, but the reference position used for sorting the list will not change. You can refresh the reference position by scanning again from your new position or by pressing "SHIFT + N" to re-sort. You can also sort scan list entries by number instead of distance, by pressing "N", meaning that the entities counted the most will be listed first.
+By default, entries in the scan list are sorted by distance to the engineer's position at the time of scanning. If you move after completing a scan, the relative distance of an entry according to your current position will change and remain correct, but the reference position used for sorting the list will not change. You can refresh the reference position by scanning again from your new position or by pressing "N" to re-sort. You can also sort scan list entries by number instead of distance, by pressing "SHIFT + N", meaning that the entities counted the most will be listed first.
 
 The scan list can also be filtered so that it lists only a specific category of entries, such as listing only buildings, or only enemies. You can change the filter category by pressing "CONTROL + PAGE UP" and "CONTROL + PAGE DOWN".
 
@@ -121,7 +121,7 @@ Non-player entities in the game can have inventories too. For example, chests ca
  
 An entity inventory is opened along with its interface by selecting it with the cursor and pressing "LEFT BRACKET". Entity inventories can be navigated using "W" "A" "S" "D". Often times, an entity has multiple inventories, with each representing a different sector of a building. You can cycle between the different sectors of a building, as wells as the player inventory, by pressing "TAB" or "SHIFT + TAB".
 
-Selected items in a building inventory can be picked up to your hand using "LEFT BRACKET". Then you can put them into a selected slot somewhere else by pressing "LEFT BRACKET", or you can move them into your own inventory by pressing "SHIFT + Q". You can also use various smart inserting techniques to quickly and easily interact with entity inventories.
+Selected items in a building inventory can be picked up to your hand using "LEFT BRACKET". Then you can put them into a selected slot somewhere else by pressing "LEFT BRACKET", or you can move them into your own inventory by pressing "Q". You can also use various smart inserting techniques to quickly and easily interact with entity inventories.
 
 # Item transfer shortcuts
 ## 1: Smart inserting items between open inventories.
@@ -139,7 +139,7 @@ When you have a building inventory open and select an empty slot, pressing "CONT
 # Items in hand
 The item in hand is held by the cursor. Usually an item comes to hand by picking it out of an inventory using "LEFT BRACKET", or by using a quickbar shortcut. 
 
-You can query the item currently in hand by pressing "Q". You can put it away by pressing "SHIFT + Q" and it is returned to the inventory. If the player inventory menu is open (by itself), you can also press "CONTROL + Q" to put away the item stack in hand and locate it from its inventory slot.
+You can query the item currently in hand by pressing "SHIFT + Q". You can put it away by pressing "Q" and it is returned to the inventory. If the player inventory menu is open (by itself), you can also press "CONTROL + Q" to put away the item stack in hand and locate it from its inventory slot.
 
 
 # Building or deploying items
@@ -192,10 +192,10 @@ You can insert a single item by pressing Z, a full stack of the item by pressing
 Items that do not fit will stay in your inventory.
 
 
-# Cursor shortcut 4: The picker tool
-If the cursor is hovering over a machine and you have more of the same machine in your inventory, you can grab in hand the stack in your inventory by pressing "SHIFT + Q".
+# Cursor shortcut 4: The smart pipette tool / picker tool
+If the cursor is hovering over a machine and you have more of the same machine in your inventory, you can grab in hand the stack in your inventory by pressing "Q".
 
-The picker tool also has a couple unique shortcuts. For example if you select ore on the ground and press "SHIFT + Q" you will automatically get a mining drill in hand from the inventory.
+The picker tool also has a couple unique shortcuts. For example if you select ore on the ground and press "Q" you will automatically get a mining drill in hand from the inventory.
 
 
 # Cursor shortcut 5: Copying and pasting entity settings
