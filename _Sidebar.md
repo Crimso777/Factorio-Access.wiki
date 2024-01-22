@@ -18,6 +18,8 @@
 
 [A8 - Multiplayer and More Launcher Features](https://github.com/Crimso777/Factorio-Access/wiki/Launcher-Features)
 
+[A9 - Factorio Access Cheat Sheet](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Cheat-Sheet)
+
 [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
 [Beta Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
