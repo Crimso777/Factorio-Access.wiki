@@ -1,4 +1,4 @@
-# About this page (work in progress)
+# About this page 
 The [Factorio Cheat Sheet](https://factoriocheatsheet.com/) is a wonderful community-made webpage that summarizes all kinds cool info in a concise way. Unfortunately it heavily uses icons, like the game itself. Therefore on this page we are converting this short visual guide into a short text guide. The translation is not 100% identical because we take some liberties with ordering the sections and adding extra notes.
 
 # Common Ratios
@@ -18,7 +18,7 @@ If there is no machine mixing (assemblers/chemical plants/furnaces) then ratios 
 * Note: assuming assembler 3 is used.
 * Science pack assembler ratio: 5 automation, 6 logistic, 5 military, 12 chemical, 7 production, 7 utility, 0.5 space. This gives 75 science per minute.
 * Science pack assembler ratio doubled: 10 automation, 12 logistic, 10 military, 24 chemical, 14 production, 14 utility, 1 space. This gives 150 science per minute.
-* For reference, it is completely feasible to win the game with as little as 10 science per minute because you need only a few thousand science packs in total. Between 50 and 100 science per minute is a good casual goal.
+* For reference, it is completely feasible to win the game with as little as 10 science per minute because you need only a few thousand science packs in total. Between 30 and 100 science per minute is a good casual goal.
 
 * 10 automation science requires 1 gear
 * 12 logistic science pack requires 1 inserters, 0.5 belts, 1.5 gears
