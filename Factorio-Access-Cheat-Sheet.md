@@ -52,13 +52,13 @@ If there is no machine mixing (assemblers/chemical plants/furnaces) then ratios 
 * wire = copper cable / copper wire
 
 # Belts
-* Basic transport belt carries 15 items per second (total of both lanes) and has 4 maximum underground distance
-* Fast transport belt carries 30 items per second (total of both lanes) and has 6 maximum underground distance
-* Express transport belt carries 45 items per second (total of both lanes) and has 8 maximum underground distance
-* Its common to group belts to form a [Main Bus](https://wiki.factorio.com/Tutorial:Main_bus). To learn more about the main bus concept, you can watch these YouTube playlists: [Xterminator](https://www.youtube.com/watch?v=e9LSMqCRsd0&list=PLwehwVVQirAep2XwjX1IoJR4XIqU4eUCH&index=2), [JDplays](https://www.youtube.com/watch?v=-kOxTtgHssk&list=PLnIE0W-m629dSJPPEETVY71CQhOfZ6r7W&index=8) and [Nilaus](https://www.youtube.com/watch?v=ErdHbEgJG58&list=PLV3rF--heRVu2xlDGZiRbdb7nbwzM9Vyz&index=2) .
+* Basic transport belt carries 15 items per second (total of both lanes) and has 4 maximum underground distance.
+* Fast transport belt carries 30 items per second (total of both lanes) and has 6 maximum underground distance.
+* Express transport belt carries 45 items per second (total of both lanes) and has 8 maximum underground distance.
+* It's common to group belts to form a [Main Bus](https://wiki.factorio.com/Tutorial:Main_bus). 
 * Belts and underground belt entrances/exits can be sideloaded.
-* Splitters can distribute or filter items
-* Different belt tiers can be woven
+* Splitters can distribute or filter items.
+* Different belt tiers can be woven underground.
 
 # Material Processing (Furnaces)
 * For iron ore and copper ore, 1 basic transport belt can support 48 stone furnaces both in terms of ore input and plate output.
