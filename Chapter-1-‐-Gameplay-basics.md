@@ -4,11 +4,11 @@
 This chapter covers the basics and the details about controls and concepts in the game. The addition of details makes the chapter exceptionally long. Therefore feel free to skip reading some sections depending on what you want to find out about.
 
 # Starting the game
-Be sure to have your screen reader running before starting the launcher. The game can be started by running the mod's own launcher.exe file inside the Factorio folder. This will open the custom starting menu. You can create a new savegame or continue an old one. One new game map option is our handpicked preset map known as Compass Valley, about which more info can be found on the respective wiki page. We recommend starting with Compass Valley or Peaceful or Easy settings. After selecting a preset, the game will start loading, as indicated by the Factorio music riff. 
+Be sure to have your screen reader running before starting the launcher. The game can be started by running the mod's own launcher.exe file inside the Factorio folder. This will open the custom starting menu. You can create a new savegame or continue an old one. One new game map option is our handpicked preset map known as Compass Valley, about which more info can be found on the respective wiki page. We recommend starting with Compass Valley or Peaceful settings. After selecting a preset, the game will start loading, as indicated by the brief Factorio music. 
 
 Loading time can take anywhere between 10 seconds and a few minutes, depending on your computer speed, on whether the game was recently updated, and also on the graphics settings. The game is ready to play when you start hearing ambient sounds, which is usually the starting cut-scene with the sound of fire and explosions. This is your recently crashed spaceship burning, but you are safely outside of it now.
 
-You press TAB to end the cut-scene. You are now ready to run around and start interacting with entities. 
+You press "TAB" to end the cut-scene. You are now ready to run around and start interacting with entities. Continue pressing "TAB" to verify that you hear a voice saying that you have your pistol equipped. If you do not hear a voice saying anything then the game is set up incorrectly.
 
 # Reading the world around you
 Factorio uses a top-down view with a fixed camera. The surface of the planet is mostly flat around you, and so almost everything around can be thought of using only two dimensions. Locations and entities are referenced using compass directions, with the north always being in the "up" direction.
