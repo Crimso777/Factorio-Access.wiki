@@ -23,15 +23,15 @@ The mod is also steadily developing its support for multiplayer and it is being 
 
 The mod has the main version that has development on pause and the beta version that has ongoing development.
 
-# Mod accessibility overview - Last updated January 6th, 2024
+# Mod accessibility overview - Last updated January 30th, 2024
 
-In the beta release of version 0.4, all of the gameplay basics are accessible and you are able to complete the main objective of launching rockets. Work still needs to be done in order to include some optional but iconic features of the game as well as increasing quality of life. Here are more details:
+In the beta release of version 0.7.0, all of the gameplay basics are accessible and you are able to complete the main objective of launching rockets. Work still needs to be done in order to include some optional but iconic features of the game as well as increasing quality of life. Here are more details:
 * All basic gameplay features are supported. Examples: navigation, crafting, building, and research.
 * Most features work the same way they do in Vanilla Factorio while the mod simply assists by providing contextual information.
 * Some features are well-supported via tools unique to the mod that are alternatives to vision-based interfaces. Examples: Scanner tool, transport belt analyzer. For more info about this, check the [Unique Features page](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features).
 * Some features are now well-supported but there is room for improvement. Examples: Combat in peaceful mode, train scheduling, electricity management.
-* Some features are technically playable or partially supported but they need more work: Combat in default settings, multiplayer mode, alert messages.
-* Some features are not yet playable but we are planning/working to add support for them. Examples: Flying robots, achievements, circuit networks, blueprints.
+* Some features are technically playable or partially supported but they need more work: Combat in default settings, multiplayer mode, alert messages, logistic robots.
+* Some features are not yet playable but we are planning/working to add support for them. Examples: Blueprints, circuit networks, achievements.
 * In terms of compatibility with other mods, most mods require additional work to make compatible and accessible, but we have started a list of compatible mods that were tested and working with little or no preparation ([Find the list here](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)).
 
 
