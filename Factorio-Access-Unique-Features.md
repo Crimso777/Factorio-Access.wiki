@@ -16,6 +16,9 @@ As of version 0.7.0, the mod has its own tutorial system. The tutorial gradually
 
 The mod tutorial also includes tips and tricks sections, similar to the same feature being provided visually by the game.
 
+## Demo maps
+The mod releases include some demo maps, where already built factory areas can be found and explored in detail. The demo maps are important for understanding machines in action and in correct configurations. This is similar to how official tutorial levels include some partially destroyed factory areas. In addition, this is an alternative to exchanging screenshots to explain basic designs.
+
 ## Localization
 Vanilla Factorio is very extensively localized and the mod uses the localized names of objects when it can. However, apart from the launcher and some basic interactions, the mod is only partially open to localization. This is being improved gradually, and the actual translations of mod content are being worked on by volunteers in the community. 
 
