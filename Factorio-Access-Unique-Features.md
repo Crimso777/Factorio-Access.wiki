@@ -1,4 +1,4 @@
-# About Factorio Access unique features list - Last updated in December 2023
+# About Factorio Access unique features list - Last updated February 5th, 2024
 Some features of the Factorio Access mod are unique to it. In general, the mod design aims to keep the experience as vanilla as possible and so these unique features are meant to be alternatives to the vanilla features that depend on vision. All such unique features are or will be listed and explained on this page. Note that some of these features have custom sounds and visualizations of their own so that they can be identified more easily.
 
 # General
@@ -24,9 +24,6 @@ Pressing the "Y" key when examining an item in the character menu reads a short 
 
 ## Walking over pipes and under single-tile electric poles.
 In vanilla, you cannot walk over pipes and you need to navigate around them or move parts of them underground. Since you tend to need a lot of pipes, some popular Factorio mods include making pipes walkable. We believe that this mod would greatly benefit from it too. Meanwhile, walking past one-tile electric poles is already easy in smooth walking mode, and so we wanted to make it easy to do in every walking mode, and so we removed the already-small collision boxes for them.
-
-## Electric network info tools
-The mod includes tools that point to the nearest electric pole for you. These features work as the alternative to visually searching for nearby electric poles. The mod also reads electric network data that is normally given in a graphical menu.
 
 ## Vanilla Mode
 This mode exists for players who want to use the mod to play multiplayer with friends, but also want to keep the Vanilla Factorio experience. Several mod features are disabled, such as the narrator and the mod cursor.
@@ -92,6 +89,8 @@ In vanilla mode you are able to rapidly pick up buildings using the mouse cursor
 ## Underground belt building assistance
 The mod allows building underground belt chutes without having to rotate the cursor. This clarifies the building process significantly because normally visual observation is used to build these structures easily.
 
+## Offshore pump building assistance
+In the mod, when you try to place an offshore pump near water, the game automatically find and lists valid locations, starting from those nearest to you. Upon selecting an option, the pump is automatically placed. This feature is an alternative to to the visual overlay that shows which pump placements are valid.
 
 # Menus
 Most if not all menus created for the mod draw an icon both on the player's graphical interface and above the player's character on the map. This is for easy visual following of the mod-specific menus being used.
@@ -111,15 +110,11 @@ Currently, chests in the mod have inventory row lengths of 8 so that they can be
 ## Warnings menu
 The warnings menu opens when you press "P". The menu allows navigating between buildings that are giving warnings using a list like the scanner results list. Many of the warnings match the warnings made by the game using flashing visual icons.
 
+## Electric network menu
+The mod includes tools that point to the nearest electric pole for you. These features work as the alternative to visually searching for nearby electric poles. The mod also reads electric network data from electric poles. This data is normally given in a graphical menu that opens when you click on an electric pole.
+
 ## Transport belt analyzer menu
-This tool allows reading the contents of an entire transport belt by interfacing with a single tile of it. It is able to read what items are on a transport belt's lanes, both upstream and downstream from the selected location.
-
-This feature is an alternative to visually observing the transport belt contents.
-
-## Offshore pump placement menu
-In the mod, when you try to place an offshore pump near water, the game automatically find and lists valid locations, starting from those nearest to you. Upon selecting an option, the pump is automatically placed. 
-
-This feature is an alternative to to the visual overlay that shows which pump placements are valid.
+This tool allows reading the contents of an entire transport belt by interfacing with a single tile of it. It is able to read what items are on a transport belt's lanes, both upstream and downstream from the selected location. This feature is an alternative to visually observing the transport belt contents.
 
 ## Logistic menus
 In the mod, logistic requests are managed via keyboard shortcuts per item rather than a character menu with an item selector, but we plan to add that too later on. In addition, logistic networks can be named so that they can be distinguished easily.
@@ -163,7 +158,7 @@ The mod release packages now include the mod Stop on Red by DaveMcW. The mod mak
 
 # Combat
 
-## Enemy proximity alert sound
+## Enemy proximity alerts
 Depending on how close a player is to the nearest enemy, an alert sound plays. This is an alternative to visually tracking enemies.
 
 ## Gun aim lock assist tool
@@ -176,6 +171,6 @@ These audio alerts read out damaged or destroyed building locations, as an alter
 This is an optional feature that allows rapidly reaching alert locations. It is an alternative to running straight to a location shown by visual maps.
 
 ## Area repair
-This tool allows repairing all damaged structures within a certain radius in one go. It is an alternative to walking around and individually checking every structure for whether it needs repairs.
+This tool allows repairing all damaged structures within a certain radius in one action. It is an alternative to walking around and individually checking every structure for whether it needs repairs. Repair packs are consumed as usual, except for tiny repairs being made for free.
 
 # [Return Home](https://github.com/Crimso777/Factorio-Access/wiki)
