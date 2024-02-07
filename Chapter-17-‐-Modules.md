@@ -23,7 +23,9 @@ Productivity modules have the most complex effects, but their primary benefit is
 Productivity modules are most useful when dealing with expensive recipes. Ideal buildings for adding them would be research labs and rocket silos.
 
 # Beacons
-Beacons are module-related machines unlocked late in game. A beacon has two module slots, but it can only accept speed or efficiency modules. The beacon transmits the effects of its modules to every applicable machine within 3 tiles of it, but only at 50% strength. A beacon would be needed only after a machine's own module slots are filled up and multiple beacons can affect a machine so that the effects stack up. Beacons consume 480 kilowatts of electricity.
+Beacons are module-related machines unlocked late in game. A beacon has two module slots, but it can only accept speed or efficiency modules. The beacon transmits the effects of its modules to every applicable machine within 3 tiles of it, but only at 50% strength. 
+
+Beacons are useful for adding extra speed or efficiency module boosts to machines. An example use case is a machine full of productivity modules being boosted by a speed beacon to compensate for the speed loss. A beacon would be needed only after a machine's own module slots are filled up, and multiple beacons can affect a machine so that the effects stack up. Beacons consume 480 kilowatts of electricity each.
 
 
 # [Next page: "Chapter 18 - Oil processing part 2 - Advanced oil processing and products"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-18-%E2%80%90-Oil-processing-part-2-%E2%80%90-Advanced-oil-processing-and-products)
