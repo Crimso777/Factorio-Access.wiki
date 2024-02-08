@@ -28,12 +28,8 @@ You can create a new Freeplay Mode game from the launcher. This is the most popu
 
 
 ## Details about individual map settings
-This section is still being written. A lot of these options will not make much sense to inexperienced players, but veteran players may enjoy tuning them as they wish.
+A lot of these options will not make much sense to new players, but veteran players may enjoy tuning them as they wish.
 
-# Continuing a singleplayer game
-You can load existing or imported save game files from this part of the launcher. Saved games are listed in terms of recency, with the latest on top. These games include worlds that you can rename while exiting a game session, and they also include copies of the demo maps.
-
-# Multiplayer game setup
 ## Map seed
 This is a natural number that guides the map generator for the placement of resource patches, enemy bases, and terrain features. Using the same seed will create the same map every time, in line with the adjustments determined by the other settings.
 
@@ -66,3 +62,9 @@ The attack cost modifier refers to how much pollution is needed for an enemy uni
 The minimum to damage trees refers to the pollution intensity in an area that begins the tree damaging process. The default value is 60 and it can be betwen 0 and ten thousand. The absorbed amount per damaged tree is how much pollution is removed by a tree getting damaged. The default value is 10. Note that damaged trees cannot absorb pollution as well as before and the effects are permanent.
 
 The diffusion ratio describes how quickly pollution spreads out over time. The default value is 2% and typical values are between 0% and 25%.
+
+# Continuing a singleplayer game
+You can load existing or imported save game files from this part of the launcher. Saved games are listed in terms of recency, with the latest on top. These games include worlds that you can rename while exiting a game session, and they also include copies of the demo maps.
+
+# Multiplayer game setup
+This section is still being written but you can contact us on the Discord server about it.
