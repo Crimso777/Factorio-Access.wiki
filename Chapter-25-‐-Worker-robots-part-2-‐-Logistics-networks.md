@@ -47,12 +47,20 @@ Normally, requester chests can only request for items out of storage chests or p
 ## Buffer chests (green)
 Unlocked later, with "logistic system".
 
-Buffer chests are like a hybrid of requester chests and storage chests. They offer some benefits but you do not need them in order to have a functional logistic network.
+Buffer chests are like a hybrid of requester chests and storage chests. They offer some benefits but you do not need them in order to have a functional logistic network. They can make their own requests, but other machines or the player can make requests from them.
 
 This section is still being written.
 
 # Setting up a logistic network
-This section is still being written.
+Consider the following:
+* Place one roboport to start a network. You can rename it if you wish. If you place another roboport within 50 tiles, it will join the same network.
+* Add 10 logistic robots to the roboport. You can get things going with 10 robots or less, but the typical network functions best with 100 to 1000 logistic robots.
+* Optionally, add 10 construction robots at 20 repair packs to the roboport so that the robots can do repair work for you. However, you might prefer to reserve the construction robot work to your personal roboport only, because mixing jobs between personal construction robots and network construction robots tends to be annoying because you end up waiting for a couple robots from the other side of the factory to come and do something. Therefore it is best to have either zero construction robots in your network or hundreds of them.
+* Place at least one logistic storage chest within 25 tiles of the roboport, so that you can use the network for personal logistics and for robot-assisted construction.
+* To supply the network with items, go to assembling machines producing items ready for use and replace their output chests with passive provider chests, or simply add new passive provider chests to them. This makes gets the items indexed by the network.
+* To use the network to supply an assembling machine, place a requester chest next to it. You can then set the chest requests yourself to match the ingredients of the assembling machine, or you can copy entity settings from the machine and paste the settings onto the chest for it to set its requests according to the needs and the speed of the machine. This is done by "SHIFT + RIGHT BRACKET" to copy and "SHIFT + LEFT BRACKET" to paste.
+* To make the network reach every chest that it uses, all chests must be within 25 tiles of a roboport and all roboports must be within 50 tiles of each other.
+
 
 # How requests and robots get distributed during scarcity
 This section is still being written.
