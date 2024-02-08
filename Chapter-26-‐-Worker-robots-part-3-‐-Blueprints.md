@@ -18,4 +18,11 @@ The deconstruction planner is also a tool based on selecting an area and then ap
 ## Upgrade planner
 The upgrade planner is the third tool based on selecting an area and then applying an operation to entities within the area. Entities selected by the upgrade planner get marked for upgrading, if applicable, which means that construction robots are ordered to find their higher tier versions and replace them with them and put the originals in storage. This way, the tool provides an easy way to upgrade a large area. The upgraded versions of buildings need to have the same footprint size and need to be unambiguously the higher tier versions of the buildings. For example, the upgrade planner works for inserters, transport belts, assembling machines, and stone furnaces.
 
+# Using blueprints
+## Planning out an area
+You can put down a blueprint in a new area to see if it would fit there. Or you can reserve areas for specific future constructions by putting down the relevant blueprints there.
+
+## Manually building quickly
+Consider a situation where you are building a repeating design such as a row of furnaces and their inserters. You can create and copy-paste a blueprint of a repeating part so that you lay out the whole row quickly. After checking your ghosts, you can enter cursor mode and quickly start building the blueprint using buildings from your inventory. You can either go down the row from ghost to ghost or you can use the scanner tool to quickly jump between copies of the same ghost, especially via the "HOME" key. Every time the cursor finds a ghost, you can press "Q" to use the pipette tool and get the relevant item into hand and then place it down over the ghost.
+
 # Next page: [Chapter 27 - Rocket construction and the late Game](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-27-%E2%80%90-Rocket-Construction-and-the-Late-Game)
