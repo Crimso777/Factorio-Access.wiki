@@ -7,7 +7,9 @@ All worker robots require flying robot frames in order to craft them. Crafting t
 
 Worker robots are managed by roboports, which they need to be near around for charging and coordination. Therefore you often need multiple roboports spread across factory areas. However, there are also personal roboports for construction robots that you can add to your armor equipment and carry around with you. 
 
-Worker robots also need logistic storage chests (also called yellow chests) in order to store and manage any items other than repair packs. Again, the personal roboport is an exception because the construction robots can use your character inventory instead of a logistic storage chest.
+Worker robots also generally need logistic storage chests (also called yellow chests) in order to store and manage any items other than repair packs. Again, the personal roboport is an exception because the construction robots can use your character inventory instead of a logistic storage chest.
+
+Most robot related technologies can be unlocked using chemical science packs. When you unlock construction robots, you can start using them immediately, but the personal roboport needs to be unlocked separately and then installed into an armor equipment grid that generates its own power. You can use logistic robots for personal logistics and trash as soon as you unlock them, but creating a full logistic network that has requester chests requires researching logistic networks, which requires utility science packs.
 
 # Roboports
 Roboports are robotic buildings that can store, dispatch, coordinate, and recharge worker robots. They can hold up to 7 stacks of worker robots and up to 7 stacks of repair packs. Robots are dispatched when needed, but they are limited to the space around the roboports. Logistic robots can only work within 50 tiles of a roboport and construction robots within 110 tiles. However, the robots can migrate between roboports that are connected to each other, which means that a large logistic network with several roboports can be used for various jobs around your factory.
