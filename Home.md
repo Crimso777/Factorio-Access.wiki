@@ -59,16 +59,30 @@ Chapters 1 and 2 introduce the basics of the game such as how inventories work, 
 
 In addition, we have some non-chapter pages that cover other information about the mod, such as our recommended map called Conpass Valley, or pages that discuss early game milestones, example maps, and unique features of the mod.
 
-# Non-chapter information pages list
-## [A1: Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
-## [A2: Optional preset map - Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
-## [A3: Demo Maps](https://github.com/Crimso777/Factorio-Access/wiki/Demo-Maps)
-## [A4: Early Game Milestones](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
-## [A5: Compatible Other Mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
-## [A6: Known Bugs](https://github.com/Crimso777/Factorio-Access/wiki/Known-Bugs)
-## [A7: Planned Features](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features)
-## [Beta Main Page, including controls and install instructions](https://github.com/LevFendi/Factorio-Access/)
-## [Original Mod Main Page, now outdated for Beta players](https://github.com/Crimso777/Factorio-Access/)
+# Non-chapter wiki pages
+* [A1 - Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
+
+* [A2 - Optional preset map - Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
+
+* [A3 - Demo Maps](https://github.com/Crimso777/Factorio-Access/wiki/Demo-Maps)
+
+* [A4 - Early Game Milestones](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
+
+* [A5 - Compatible Other Mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
+
+* [A6 - Known Bugs](https://github.com/Crimso777/Factorio-Access/wiki/Known-Bugs)
+
+* [A7 - Planned Features](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features)
+
+* [A8 - Multiplayer and More Launcher Features](https://github.com/Crimso777/Factorio-Access/wiki/Launcher-Features)
+
+* [A9 - Factorio Access Cheat Sheet](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Cheat-Sheet)
+
+* [A10 - About Game Sounds](https://github.com/Crimso777/Factorio-Access/wiki/About-Game-Sounds)
+
+* [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
+
+* [Beta Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
 
 # Frequently Asked Questions - Last updated January 30th, 2024
 ## Questions before you start playing
