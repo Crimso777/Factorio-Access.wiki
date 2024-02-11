@@ -12,10 +12,14 @@ When a planner is in hand, you can press "LEFT BRACKET" on an empty tile to begi
 You can cancel an ongoing selection by changing the item in hand, such as by pressing "Q" to empty the hand. You can also undo a selection right after you finish it, if you press "CONTROL + Z". For deconstruction and upgrade orders, you can also cancel a previously ordered operation on a building if you select it again and finish the selection with "RIGHT BRACKET" instead of "LEFT BRACKET".
 
 ## Deconstruction planner
-The deconstruction planner is also a tool based on selecting an area and then applying an operation to entities within the area. Entities selected by the deconstruction planner get marked for deconstruction, which means that construction robots are ordered to pick them up and put them away, as well as items that were stored inside them. This way, the tool provides an easy way to clear a large area. Machines marked for deconstruction stop working. Selected entities include player-built structures but also natural entities such as trees and rocks and cliffs. For robots to successfully remove a cliff, they need to acquire cliff explosives.
+Entities selected by the deconstruction planner get marked for deconstruction, which means that construction robots are ordered to pick them up and put them away, as well as items that were stored inside them. This way, the tool provides an easy way to clear a large area. Successful deconstruction operations require for the robots to have somewhere to take the picked up items, such as a logistic storage chest in a logistic network, or empty player inventory slots for a personal roboport.
+
+Machines marked for deconstruction stop working. Entities that can be selected for deconstruction include player-built structures but also natural entities such as trees and rocks and cliffs. For robots to successfully remove a cliff, they need to acquire cliff explosives.
+
+If you press "CONTROL + Z" to undo a deconstruction order, the deconstruction marks will be erased from buildings, and already-deconstructed buildings will be restored as ghosts so that robots can rebuild them as they were.
 
 ## Upgrade planner
-The upgrade planner is the third tool based on selecting an area and then applying an operation to entities within the area. Entities selected by the upgrade planner get marked for upgrading, if applicable, which means that construction robots are ordered to find their higher tier versions and replace them with them and put the originals in storage. This way, the tool provides an easy way to upgrade a large area. The upgraded versions of buildings need to have the same footprint size and need to be unambiguously the higher tier versions of the buildings. For example, the upgrade planner works for inserters, transport belts, assembling machines, and stone furnaces.
+Entities selected by the upgrade planner get marked for upgrading, if applicable, which means that construction robots are ordered to find their higher tier versions and replace them with them and put the originals in storage. This way, the tool provides an easy way to upgrade a large area. The upgraded versions of buildings need to have the same footprint size and need to be unambiguously the higher tier versions of the buildings. For example, the upgrade planner works for inserters, transport belts, splitters, assembling machines, and stone furnaces.
 
 
 # Blueprints
@@ -33,7 +37,6 @@ You can put down a blueprint in a new area to see if it would fit there. Or you 
 
 ## Manually building quickly with blueprints
 Consider a situation where you are building a repeating design such as a row of furnaces and their inserters. You can create and copy-paste a blueprint of a repeating part so that you lay out the whole row quickly. After checking your ghosts, you can enter cursor mode and quickly start building the blueprint using buildings from your inventory. You can either go down the row from ghost to ghost or you can use the scanner tool to quickly jump between copies of the same ghost, especially via the "HOME" key. Every time the cursor finds a ghost, you can press "Q" to use the pipette tool and get the relevant item into hand and then place it down over the ghost.
-
 
 
 # Next page: [Chapter 27 - Rocket construction and the late Game](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-27-%E2%80%90-Rocket-Construction-and-the-Late-Game)
