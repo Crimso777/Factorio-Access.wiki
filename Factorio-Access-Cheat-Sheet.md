@@ -1,7 +1,7 @@
 # About this page 
-The [Factorio Cheat Sheet](https://factoriocheatsheet.com/) is a wonderful community-made webpage that summarizes all kinds cool info in a concise way. Unfortunately it heavily uses icons, like the game itself. Therefore on this page we are converting this short visual guide into a short text guide. The translation is not 100% identical because we take some liberties with ordering the sections and adding extra notes.
+The [Factorio Cheat Sheet](https://factoriocheatsheet.com/) is a wonderful community-made webpage that summarizes all kinds of cool info such as ratios. Unfortunately it heavily uses icons, like the game itself. Therefore on this page we are converting this short visual guide into a short text guide. The translation is not 100% identical because we take some liberties with ordering the sections and adding extra notes.
 
-# Common Ratios
+# Common Crafting ratios
 List of common ratios between machines to produce various products optimally (without stalling).
 For example: To make "rails", the right ratio is 1 "iron stick" assembler feeding 2 "rail" assemblers.
 If there is no machine mixing (assemblers/chemical plants/furnaces) then ratios stay the same between assembly tiers.
@@ -71,8 +71,8 @@ If there is no machine mixing (assemblers/chemical plants/furnaces) then ratios 
 
 # Mining
 * 1 basic belt can collect from 30 electric mining drills. 
-* Burner mining drills are twice as slow.
-* Fast transport belts are twice as fast.
+* Burner mining drills are twice as slow as electric mining drills.
+* Fast transport belts are twice as fast as regular transport belts.
 
 # Basic Power
 ## Steam power
@@ -84,14 +84,14 @@ If there is no machine mixing (assemblers/chemical plants/furnaces) then ratios 
 
 ## Solar power
 * If you generate excess solar power during the day, you can fill accumulators, and then the accumulators can discharge during the night.
-* 25 solar panels and 21 accumulators guarantee a constant supply of 1 megawatt.
+* 25 solar panels and 21 accumulators guarantee a constant supply of about 1 megawatt.
 * Averaging over the day and night cycle, one solar panel supplies 42 kilowatts on average.
 * Based on the above numbers and ignoring modules, you can run 5 electric mining drills almost nonstop using 10 solar panels and 8 accumulators.
 * If you fill your mining drills with efficiency 1 modules, then you can run 23 mining drills nonstop using the same 10 solar panels and 8 accumulators.
 
 ## Nuclear power
-* 1 nuclear reactor by itself produces 40 megawatts. It needs 4 heat exchangers and 7 steam turbines, although it is easier to just connect 2 turbines to each exchanger and thus use 8 turbines in total.
-* 2 nuclear reactors placed wall to wall will activate the neighbor bonus to give 80 megawatts each, and so 160 megawatts in total. This requires 2 offshore pumps, 16 heat exchangers, and 28 steam turbines, although again you can just connect 2 turbines to each exchanger and thus use 32 turbines in total.
+* 1 nuclear reactor by itself produces 40 megawatts. It needs 4 heat exchangers and 7 steam turbines, although it is easier to just connect 2 turbines to each exchanger, and thus use 8 turbines in total.
+* 2 nuclear reactors placed wall to wall will activate the neighbor bonus to give 80 megawatts each, and so 160 megawatts in total. This requires 2 offshore pumps, 16 heat exchangers, and 28 steam turbines, although again you can just connect 2 turbines to each exchanger, and thus use 32 turbines in total.
 * 3 nuclear reactors in a row will produce 280 megawatts in total, requiring 3 offshore pumps, 28 heat exchangers, and 49 steam turbines, or 56 steam turbines using the simple design.
 * 4 nuclear reactors in a row will produce 400 megawatts in total, requiring 4 offshore pumps, 40 heat exchangers, and 69 steam turbines, or 80 steam turbines using the simple design.
 * 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 4 offshore pumps, 48 heat exchangers, and 83 steam turbines, or 96 steam turbines using the simple design.
