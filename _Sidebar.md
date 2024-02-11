@@ -20,6 +20,8 @@
 
 [A9 - Factorio Access Cheat Sheet](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Cheat-Sheet)
 
+[A10 - About Game Sounds](https://github.com/Crimso777/Factorio-Access/wiki/About-Game-Sounds)
+
 [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
 [Beta Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
