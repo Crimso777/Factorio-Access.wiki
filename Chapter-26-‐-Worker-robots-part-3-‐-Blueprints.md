@@ -3,7 +3,11 @@
 # Note: This page is still being written to include details such as keybinds.
 
 # Introduction to blueprints and planners
+## Planning tool basics
 Planning tools in Factorio are used to manage multiple buildings at the same time. They work by selecting a rectangular area such that all the buildings inside can be selected and have an operation applied, such as copying or upgrading or deconstructing. These tools are available as soon as you crash land, but they have limited usefulness until you unlock construction robots. 
+
+## Using a planning tool
+Using a planning tool requires you to take it into hand. 
 
 ## Blueprints
 Blueprints are planning tools that allow you to save and copy the layouts of factory areas. You can then keep these layouts as blueprint items in your inventory. You are able to add labels and descriptions to them as well. You can work with blueprints straight away after crash landing, for uses such as manual building with blueprints, but their usefulness increases when you have construction robots.
