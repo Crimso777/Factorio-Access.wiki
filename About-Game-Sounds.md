@@ -1,0 +1,2 @@
+Factorio has a diverse sound library. Machines in the game make unique sounds as they work, and interfaces have several utility sounds. The Factorio Access Mod re-uses some of these sounds for appropriate features so that it is consistent with the base game. On the other hand, many of the mod's unique features such as the scanner tool require unique sounds for the best experience. Therefore the mod also uses freely licensed sounds, mainly from Zapsplat.
+
