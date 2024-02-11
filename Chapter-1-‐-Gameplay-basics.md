@@ -1,7 +1,7 @@
 # [Previous page: "Home"](https://github.com/Crimso777/Factorio-Access/wiki/Home)
 
 # Note about this chapter
-This chapter covers the basics and the details about controls and concepts in the game. The addition of details makes the chapter exceptionally long. Therefore feel free to skip reading some sections depending on what you want to find out about.
+This chapter covers the basics and the details about controls and concepts in the game. You can also use the in-game tutorial by pressing "H" and following the steps. This page is more detailed. The addition of details makes this first chapter exceptionally long. Therefore feel free to skip reading some sections depending on what you want to find out about.
 
 # Starting the game
 Be sure to have your screen reader running before starting the launcher. The game can be started by running the mod's own launcher.exe file inside the Factorio folder. This will open the custom starting menu. You can create a new savegame or continue an old one. One new game map option is our handpicked preset map known as Compass Valley, about which more info can be found on the respective wiki page. We recommend starting with Compass Valley or Peaceful settings. After selecting a preset, the game will start loading, as indicated by the brief Factorio music. 
