@@ -13,7 +13,7 @@ Nuclear material in vanilla Factorio does not damage players. Nuclear power is d
 To mine uranium ore, you need an electric mining drill that is supplied with sulfuric acid through any of its pipe interfaces. The acid requires oil and iron to produce, so it likely needs to come from your oil processing area. Usually it is a good idea to connect to uranium mines with trains, where one fluid wagon carries sulfuric acid to the mine and one or more cargo wagons carry the uranium ore back. The acid can flow through mining drills, allowing one to connect their pipe networks easily. 
 
 # Processing uranium
-Uranium ore is processed inside a centrifuge. One centrifuge needs 4 electric mining drills to keep it continuously working. The refining process has a 99.3% chance to produce 1 unit of uranium-238 and a 0.7% chance to produce 1 unit of uranium-235. While the second material is rare, you only need small amounts of it anyway. In fact, one centrifuge is usually fast enough to keep one nuclear reactor continuously supplied.
+Uranium ore is processed inside a centrifuge. One centrifuge needs 4 electric mining drills to keep it continuously working. The refining process has a 99.3% chance to produce 1 unit of uranium-238 and a 0.7% chance to produce 1 unit of uranium-235. While the second material is rare, you only need small amounts of it anyway. In fact, one centrifuge is usually fast enough on average to keep one nuclear reactor continuously supplied, by you can also go for 2 centrifuges per reactor so that you rely less on chance.
 
 The processed uranium is used to make uranium fuel cells for nuclear reactors. This can be done in an assembling machine, requiring 19 units of uranium-238 and 1 unit of the rare uranium-235, and also 10 iron plates. This produces 10 fuel cells, and each cell takes exactly 5 minutes to be used up in a nuclear reactor. Reactors put out their used up fuel cells in an output slot. 
 
@@ -60,18 +60,21 @@ This design is not practical for a reactor group bigger than 1 by 3.
 Nuclear fuel reprocessing is a recipe for centrifuges that allows you to recover some uranium-238 from used up uranium fuel cells. To start using this recipe, you need to unlock a production science technology with the same name. The recipe is useful because there is not much else you can do with the used up fuel cells and it decreases the need to do more mining. 
 
 # Kovarex Enrichment Process
-This centrifuge recipe is expensive to unlock with production science technology but it is quite useful. It allows you to convert some uranium-238 into uranium-235 so that you can get more of the rare uranium faster. However, to start using this recipe you need a stock pile of fourty units of uranium-235, which are used to make the recipe work and are refunded when the crafting cycle finishes. Kovarex enrichment is not necessary in order to do nuclear power, but it makes it a lot easier to support a large number of nuclear reactors.
+This centrifuge recipe is expensive to unlock, using production science technology, but it is quite useful. It allows you to convert some uranium-238 into uranium-235 so that you can get more of the rare uranium type faster. However, to start using this recipe you need a stock pile of 40 units of uranium-235. These units are used to make the recipe work and are refunded when the crafting cycle finishes. Kovarex enrichment is not necessary in order to do nuclear power, but it makes it a lot easier to support a large number of nuclear reactors.
+
+Kovarex enrichment is not trivial to set up because of most of the output being required as input again. Furthermore, the startup requirement for 40 units of 235 usually becomes 120 units per centrifuge, because the centrifuges keep accepting more of it until they each have enough to run 3 crafting cycles. The next section offers a guide for setting it up using the splitter priority feature.
 
 # How to set up a kovarex enrichment centrifuge using belts and splitters
-The main issues with setting up Kovarex Enrichment is that it requires at least 40 units of Uranium-235 to get it started and you need to keep feeding the outputs back into the centrifuge. This setup uses splitter priority to accomplish this, but note that it will require over 120 units of Uranium-235 in total before the splitter output overflows to the storage exit, because the centrifuge keeps enough Uranium-235 to run the process 3 times before its input belt gets backed up.
+This setup uses looping belts to feed the centrifuge output back into it. Splitter priority is used to take the excess Uranium-235 out of the system when the looping belt fills up. Note that the centrifuge requires 120 units of Uranium-235 before it is full and the belt begins to fill up. The setup can fit easily inside a 15 by 15 area.
 
-1. Set up a steady input supply of uranium 235 and uranium 238 to the centrifuge. Use either a belt each or a lane each. These can be acquired via regular uranium processing.
-2. Set up a stack filter inserter to remove 235 and another one to remove 238.
-3. Behind each stack filter inserter, build a belt that loops back and feeds the centrifuge again, with a stack inserter each.
-4. For one of the looping belts, add a splitter on it somewhere. One exit of the splitter will be on loop back to the centrifuge, and the new exit needs to continue at least 1 unit forward.
-5. Set the splitter output priority so that the looping belt exit has priority.
-6. The other exit belt of the splitter will go to storage, so you can put a chest at its end, or anything else.
-7. Do the same for the other looping belt.
-8. Adding speed modules to the centrifuge is recommended, while more than 1 centrifuge is usually not needed, but possible using the same ideas.
+1. Set up a steady input supply of uranium 235 and uranium 238. Use either a belt each or a lane each. These can be acquired via regular uranium processing.
+2. Feed the centrifuge from the supply system using regular inserters so that the input is relatively slow.
+3. Set up a stack filter inserter to remove 235 and another one to remove 238.
+4. Behind each stack filter inserter, build a belt that loops back and feeds the centrifuge again, with a stack inserter each. Therefore the recycled output is fed back quickly.
+5. For one of the looping belts, add a splitter on it somewhere. One exit of the splitter will be on loop back to the centrifuge, and the new exit needs to continue at least 1 unit forward.
+6. Set the splitter output priority so that the looping belt exit has priority.
+7. The other exit belt of the splitter will go to storage, so you can put a chest at its end, or anything else.
+8. Do the same for the other looping belt.
+9. The system will begin to run when there are 40 units Uranium 235 in the centrifuge. It takes the system about 1.5 hours to become self-sufficient after that, but you can put speed modules in the centrifuge or supply more Uranium-235 at the start to make it self-sufficient faster.
 
 # [Next Page: Chapter 22 - Armor equipment and guns](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-22-%E2%80%90-Armor-equipment-and-guns)
