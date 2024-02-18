@@ -62,4 +62,16 @@ Nuclear fuel reprocessing is a recipe for centrifuges that allows you to recover
 # Kovarex Enrichment Process
 This centrifuge recipe is expensive to unlock with production science technology but it is quite useful. It allows you to convert some uranium-238 into uranium-235 so that you can get more of the rare uranium faster. However, to start using this recipe you need a stock pile of fourty units of uranium-235, which are used to make the recipe work and are refunded when the crafting cycle finishes. Kovarex enrichment is not necessary in order to do nuclear power, but it makes it a lot easier to support a large number of nuclear reactors.
 
+# How to set up a kovarex enrichment centrifuge using belts and splitters
+The main issues with setting up Kovarex Enrichment is that it requires at least 40 units of Uranium-235 to get it started and you need to keep feeding the outputs back into the centrifuge. This setup uses splitter priority to accomplish this, but note that it will require over 120 units of Uranium-235 in total before the splitter output overflows to the storage exit, because the centrifuge keeps enough Uranium-235 to run the process 3 times before its input belt gets backed up.
+
+1. Set up a steady input supply of uranium 235 and uranium 238 to the centrifuge. Use either a belt each or a lane each. These can be acquired via regular uranium processing.
+2. Set up a stack filter inserter to remove 235 and another one to remove 238.
+3. Behind each stack filter inserter, build a belt that loops back and feeds the centrifuge again, with a stack inserter each.
+4. For one of the looping belts, add a splitter on it somewhere. One exit of the splitter will be on loop back to the centrifuge, and the new exit needs to continue at least 1 unit forward.
+5. Set the splitter output priority so that the looping belt exit has priority.
+6. The other exit belt of the splitter will go to storage, so you can put a chest at its end, or anything else.
+7. Do the same for the other looping belt.
+8. Adding speed modules to the centrifuge is recommended, while more than 1 centrifuge is usually not needed, but possible using the same ideas.
+
 # [Next Page: Chapter 22 - Armor equipment and guns](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-22-%E2%80%90-Armor-equipment-and-guns)
