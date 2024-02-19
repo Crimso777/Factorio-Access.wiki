@@ -38,7 +38,7 @@ Far to the west are more lush areas, and several large lakes.
 
 
 
-# Map of Compass Valley
+# Map image of Compass Valley
 ![fa-compass-valley](https://github.com/Crimso777/Factorio-Access/assets/17253691/977e801a-fe19-415c-afdf-08495244cb99)
 
 
