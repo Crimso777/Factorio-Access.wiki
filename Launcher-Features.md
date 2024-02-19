@@ -68,3 +68,5 @@ You can load existing or imported save game files from this part of the launcher
 
 # Multiplayer game setup
 This section is still being written but you can contact us on the Discord server about it.
+
+# [Return to Homepage](https://github.com/Crimso777/Factorio-Access/wiki)
