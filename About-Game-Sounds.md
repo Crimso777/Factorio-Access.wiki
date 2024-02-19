@@ -11,3 +11,5 @@ You can play the sounds to demo them. New players may benefit from this because 
 The game's own sound files are in the OGG format, and you may need to install a program to play the sounds outside of the game. They can be found in the folders "data/base/sound" and "data/core/sound". The sound files are property of Wube and may not be redistributed.
 
 You can play the game's own sounds if you have the appropriate program, perhaps the Windows recommended one from the Windows Store. Once again, the sounds are labeled according to their purpose but there are a lot of them.
+
+# [Return to Homepage](https://github.com/Crimso777/Factorio-Access/wiki)
