@@ -97,3 +97,6 @@ If there is no machine mixing (assemblers/chemical plants/furnaces) then ratios 
 * 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 4 offshore pumps, 48 heat exchangers, and 83 steam turbines, or 96 steam turbines using the simple design.
 
 # More sections coming later.
+
+
+# [Return to Homepage](https://github.com/Crimso777/Factorio-Access/wiki)
