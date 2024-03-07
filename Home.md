@@ -21,7 +21,7 @@ Factorio Access is a free and open source modification that reads the world and 
 
 The mod is also steadily developing its support for multiplayer and it is being designed to be versatile so that players with different levels of vision can enjoy playing together seamlessly. 
 
-The mod has the main version that has development on pause and the beta version that has ongoing development.
+The mod was started by Crimso in the summer of 2022. The original repository has development on pause and the "beta" repository managed by SirFendi has ongoing development since the summer of 2023.
 
 # Mod accessibility overview - Last updated January 30th, 2024
 
