@@ -69,12 +69,22 @@ Nuclear fuel reprocessing is a recipe for centrifuges that allows you to recover
 # Kovarex Enrichment Process
 This centrifuge recipe is expensive to unlock, using production science technology, but it is quite useful. It allows you to convert some uranium-238 into uranium-235 so that you can get more of the rare uranium type faster. However, to start using this recipe you need a stock pile of 40 units of uranium-235. These units are used to make the recipe work and are refunded when the crafting cycle finishes. Kovarex enrichment is not necessary in order to do nuclear power, but it makes it a lot easier to support a large number of nuclear reactors.
 
-Kovarex enrichment is not trivial to set up because of most of the output being required as input again. Furthermore, the startup requirement for 40 units of 235 usually becomes 120 units per centrifuge, because the centrifuges keep accepting more of it until they each have enough to run 3 crafting cycles. The next section offers a guide for setting it up using the splitter priority feature.
+Kovarex enrichment is not trivial to set up because of most of the output being required as input again. Furthermore, the startup requirement for 40 units of 235 usually becomes 120 units per centrifuge, because the centrifuges keep accepting more of it until they each have enough to run 3 crafting cycles. The next sections offers guides for setting it up using the splitter priority feature or simply using chests.
 
-# How to set up a kovarex enrichment centrifuge using belts and splitters
-This setup uses looping belts to feed the centrifuge output back into it. Splitter priority is used to take the excess Uranium-235 out of the system when the looping belt fills up. Note that the centrifuge requires 120 units of Uranium-235 before it is full and the belt begins to fill up. The setup can fit easily inside a 15 by 15 area.
+# Using chests to setup a Kovarex enrichment centrifuge
+This very simple setup is a quick but you need to be careful about how much Uranium you collect from the system because otherwise you might starve it. Note that the centrifuge requires 120 units of Uranium-235 before it is full and the collection chest begins to stay full. The setup can fit easily inside a 7 by 7 area. The idea is to build a simple loop from the centrifuge to itself using three stack inserters and two chests.
 
-1. Set up a steady input supply of uranium 235 and uranium 238. Use either a belt each or a lane each. These can be acquired via regular uranium processing.
+1. Set up a steady input supply of uranium 235 and uranium 238. Use either a belt each or a belt lane each to supply them. They can be acquired via regular uranium processing.
+2. Feed the centrifuge from the supply system using regular inserters so that the input is relatively slow.
+3. At an empty corner of the cetrifuge, place a stack inserter and a chest for collecting all outputs.
+4. Place a second stack inserter that is aligned with the center of the centrifuge and is taking from the first chest and placing into a new second chest.
+5. Place the third stack inserter so that it takes from the second chest and puts into the other corner of the centrifuge, thus finishing the loop.
+6. The system is now done. The stack inserters will continuously resupply the centrifuge with its own output until the centrifuge is holding 80 units of Uranium-235 at its input slot and refuses to take more. Any excess Uranium of both types will begin to accumulate in the chest. You can collect the Uranium from here by hand but you need to make sure to leave at least 40 units of Uranium-235 inside the chest at all times so that you do not accidentally take the units that were on the way to resupplying the centrifuge.
+
+# Using belts and splitters to setup a Kovarex enrichment centrifuge
+This setup uses looping belts to feed the centrifuge output back into it. Splitter priority is used to take the excess Uranium-235 out of the system when the looping belt fills up. Note that the centrifuge requires 120 units of Uranium-235 before it is full and the belt begins to fill up. The setup can fit easily inside a 15 by 15 area. 
+
+1. Set up a steady input supply of uranium 235 and uranium 238. Use either a belt each or a belt lane each to supply them. They can be acquired via regular uranium processing.
 2. Feed the centrifuge from the supply system using regular inserters so that the input is relatively slow.
 3. Set up a stack filter inserter to remove 235 and another one to remove 238.
 4. Behind each stack filter inserter, build a belt that loops back and feeds the centrifuge again, with a stack inserter each. Therefore the recycled output is fed back quickly.
