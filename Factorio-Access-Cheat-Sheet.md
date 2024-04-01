@@ -68,6 +68,7 @@ If there is no machine mixing (assemblers/chemical plants/furnaces) then ratios 
 * Fast transport belts have double the throughput as basic belts. 
 * Steel furnaces or electric furnaces have double the speed as stone furnaces.
 * One basic belt carrying coal can refuel 666 stone furnaces.
+* 5 electric mining drills are fast enough for 8 stone furnaces making iron or copper plates, and 4 stone furnaces making stone bricks.
 
 # Mining
 * 1 basic belt can collect from 30 electric mining drills. 
