@@ -22,6 +22,18 @@ The car has a machine gun on its roof that fires faster and farther compared to 
  
 Colliding with objects is a common concern when driving cars, whether accidental or intentional. Both the car and the object it collided with may take damage. The damage is dependent on the speed of the car and the health of the target; small biters and trees can be safely rammed but colliding with big biters can easily destroy the vehicle and its contents. If the car is destroyed, its inventory is destroyed with it, but the player gets ejected without harm.
 
+# Pavement driving assistant and cruise control
+These driving features are unique to cars and tanks. Press "L" to toggle the driving assitant and press "O" to toggle cruise control.
+
+The pavement driving assistant makes the vehicle turn by itself to follow along a paved road made out of bricks or concrete. The road needs a minimum thickness of about 5 tiles, and it needs to have short diagonal segments to soften 90 any degree turns. When the car goes off a road, it stops and plays three alert beeps.
+
+Cruise control makes the car accelerate and brake by itself to maintain a specific speed. It makes driving significantly more predictable. A minimum speed of about 22 is needed for driving assistance to work and this is recommended for when you are getting used to driving. You can specify a new speed by pressing "CONTROL + O".
+
+# Object ahead alerts
+When driving a car or tank, moving towards an object creates regular alert beeps. If the beeps are faster it means that the object is closer. You can press "J" to determine which object beeped last, if you are still facing it or reversing towards it.
+
+This feature exists for trains as well and it only beeps for objects on top of rails that do not belong to the same train. If there is an object straight ahead on top of rail that is disconnected with your own rail, there may still be beeping despite no collision risk.
+
 # Trains Introduction: What can you do with railways and trains?
 
 Trains in Factorio are used for transporting passengers, items, and fluids. For example, one of the most popular use for trains is transporting oil from distant wells over to your oil processing area. Similarly, you can transport ore from distant mines, or carry intermediate products from one part of a large factory to another part. Nevertheless, using trains is completely optional, because you can use transport belts and pipelines instead. However, trains offer some advantages that are discussed below.
