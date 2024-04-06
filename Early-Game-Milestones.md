@@ -1,6 +1,6 @@
 # Early Game Milestones
 
-Since there is a lot you can do at the start of the game, one can often wonder what they should do. As some high-level guidance and an overview of what the game has in stock, we offer this unofficial list of 15 early game milestones.
+Since there is a lot you can do at the start of the game, one can often wonder what they should do. Before the mod had the tutorials built in, we offered some high-level guidance using these milestones. They can be considered as unofficial achievements. Each is connected to wiki chapters.
 
 1. No more hand mining: Have at least one mining drill for producing iron ore, copper ore, stone, and coal.
 Reference chapters: 2 and 3.
