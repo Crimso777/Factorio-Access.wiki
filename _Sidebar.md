@@ -16,7 +16,7 @@
 
 [A7 - Planned Features](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features)
 
-[A8 - Multiplayer and More Launcher Features](https://github.com/Crimso777/Factorio-Access/wiki/Launcher-Features)
+[A8 - Launcher Features and Game Setup](https://github.com/Crimso777/Factorio-Access/wiki/Launcher-Features)
 
 [A9 - Factorio Access Cheat Sheet](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Cheat-Sheet)
 
